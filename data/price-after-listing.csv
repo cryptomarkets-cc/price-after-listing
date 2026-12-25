@@ -1,0 +1,833 @@
+exchange,event,coin,published_utc,time_source,price_exchange,price_10min_before,pct_5min,pct_first_hour_high,pct_1h,pct_24h,pct_7d,pct_30d,notice
+coinbase,listing,KAVA,2023-01-18T17:26Z,exchange's status page,binance,0.922,6.9,23.6,14.3,13.1,8.2,-2.0,https://status.exchange.coinbase.com/incidents/8c0yfjwfrrbb
+binance,delisting,BEAM,2023-01-19T04:01Z,exchange's Telegram post,binance,0.1165,-2.7,0.1,-29.8,-21.8,-42.7,,https://www.binance.com/en/support/announcement/a80d47617f1046b883b5ba237d2c75a7
+bybit,listing,RPL,2023-01-19T04:41Z,exchange,binance,34.1,-1.7,-1.0,-2.2,1.3,16.0,51.9,https://announcements.bybit.com/en-US/article/new-listing-rpl-usdt-bltd8ec360971a9db92/
+bybit,listing,FXS,2023-01-20T02:44Z,exchange,binance,10.195,-0.7,4.7,3.4,6.7,-2.7,10.8,https://announcements.bybit.com/en-US/article/new-listing-fxs-usdt-blt69be8d043430ddf0/
+bybit,delisting,FCD,2023-01-25T07:42Z,exchange,bybit,0.02415,0.0,0.0,0.0,-11.6,,,https://announcements.bybit.com/en-US/article/notice-on-delisting-of-fcd-bltaeb82bd2b11b3b22/
+coinbase,listing,VOXEL,2023-02-08T16:52Z,exchange's status page,binance,0.3604,17.9,28.5,12.7,11.0,-12.0,-37.9,https://status.exchange.coinbase.com/incidents/7th7wwshytg2
+bybit,delisting,ESNC,2023-02-10T06:55Z,exchange,bybit,0.00141,-9.2,2.8,-7.1,-66.0,,,https://announcements.bybit.com/en-US/article/notice-on-delisting-of-esnc-blt9c0a438b02f2aa3e/
+binance,delisting,AION,2023-02-20T04:04Z,exchange's Telegram post,binance,0.04044,-3.9,0.1,-9.8,-26.6,-75.0,,https://www.binance.com/en/support/announcement/b461bf1f04d9456ea978f1549a31e174
+bybit,delisting,NXD,2023-03-06T04:22Z,exchange,bybit,0.000997,-1.6,-1.6,-1.6,-17.6,,,https://announcements.bybit.com/en-US/article/notice-on-delisting-of-nxd-posi-gas-driv-dfl-and-fiu-bltbd742117e4c1b566/
+bybit,delisting,POSI,2023-03-06T04:22Z,exchange,bybit,0.08235,-0.7,0.0,-0.7,-2.9,,,https://announcements.bybit.com/en-US/article/notice-on-delisting-of-nxd-posi-gas-driv-dfl-and-fiu-bltbd742117e4c1b566/
+bybit,delisting,GAS,2023-03-06T04:22Z,exchange,okx,3.139,-0.1,-0.1,-0.9,1.2,-7.9,6.6,https://announcements.bybit.com/en-US/article/notice-on-delisting-of-nxd-posi-gas-driv-dfl-and-fiu-bltbd742117e4c1b566/
+bybit,delisting,DRIV,2023-03-06T04:22Z,exchange,bybit,0.001056,0.0,13.4,12.7,-16.7,,,https://announcements.bybit.com/en-US/article/notice-on-delisting-of-nxd-posi-gas-driv-dfl-and-fiu-bltbd742117e4c1b566/
+bybit,delisting,DFL,2023-03-06T04:22Z,exchange,bybit,0.0010431,0.0,0.5,-0.5,-0.8,,,https://announcements.bybit.com/en-US/article/notice-on-delisting-of-nxd-posi-gas-driv-dfl-and-fiu-bltbd742117e4c1b566/
+bybit,delisting,FIU,2023-03-06T04:22Z,exchange,bybit,0.00396,2.5,3.7,3.0,-1.5,,,https://announcements.bybit.com/en-US/article/notice-on-delisting-of-nxd-posi-gas-driv-dfl-and-fiu-bltbd742117e4c1b566/
+binance,delisting,HNT,2023-03-17T07:02Z,exchange's Telegram post,bybit,1.972,-14.1,1.4,-17.4,-16.6,-38.0,-9.0,https://www.binance.com/en/support/announcement/f1a8aa29692b4442a8f18be2076e14a0
+binance,listing,RDNT,2023-03-30T03:22Z,exchange's Telegram post,bybit,0.3445,29.5,35.0,24.8,11.3,-1.3,12.8,https://www.binance.com/en/support/announcement/2fc7b93cb25040cea40a6c6e24573cce
+bybit,listing,BABYDOGE,2023-03-31T08:48Z,exchange,okx,2.859e-09,1.1,3.8,2.5,-7.1,-17.2,-4.0,https://announcements.bybit.com/en-US/article/new-listing-babydoge-usdt-grab-a-share-of-the-32-trillion-babydoge-prize-pool--bltaabb87a34ad28101/
+binance,delisting,NEBL,2023-04-11T07:01Z,exchange's Telegram post,binance,1.007,-6.0,5.9,-26.7,-49.1,,,https://www.binance.com/en/support/announcement/27933fc8f6c8451fbb18c0189681441a
+binance,delisting,AUTO,2023-04-11T07:01Z,exchange's Telegram post,binance,237.2,-17.3,0.2,-27.3,-39.8,,,https://www.binance.com/en/support/announcement/27933fc8f6c8451fbb18c0189681441a
+coinbase,listing,FLR,2023-04-11T15:53Z,exchange's status page,okx,0.03453,4.7,31.2,7.2,1.2,0.8,-21.1,https://status.exchange.coinbase.com/incidents/q8q2gk95xzsh
+coinbase,listing,TVK,2023-04-17T15:50Z,exchange's status page,binance,0.0456,7.5,13.6,4.8,5.9,-13.6,-26.3,https://status.exchange.coinbase.com/incidents/4w2d4blkgqc5
+coinbase,listing,SPA,2023-05-02T15:53Z,exchange's status page,kucoin,0.010719,18.5,35.6,27.3,19.4,-19.3,-28.8,https://status.exchange.coinbase.com/incidents/q17h90dy6pv8
+coinbase,listing,MULTI,2023-05-03T15:50Z,exchange's status page,binance,9.33,4.7,10.8,4.0,1.1,-9.1,-58.3,https://status.exchange.coinbase.com/incidents/pkd1kms3rys3
+binance,listing,FLOKI,2023-05-05T11:29Z,exchange's Telegram post,okx,3.2518e-05,54.3,78.2,65.6,33.5,5.1,-2.1,https://www.binance.com/en/support/announcement/f68a3bc6eb014ed9bacf1d6c71dc1134
+binance,listing,PEPE,2023-05-05T11:29Z,exchange's Telegram post,okx,1.9884e-06,39.5,61.5,44.2,53.0,-35.9,-35.2,https://www.binance.com/en/support/announcement/f68a3bc6eb014ed9bacf1d6c71dc1134
+bybit,listing,PEPE,2023-05-05T15:00Z,exchange,okx,3.7278e-06,-3.8,6.0,1.9,-23.0,-68.3,-66.1,https://announcements.bybit.com/en-US/article/bybit-to-list-pepe-on-spot-blt3488f9f36c89938c/
+coinbase,listing,SUI,2023-05-17T15:51Z,exchange's status page,binance,1.137,2.5,4.4,2.6,2.0,-14.7,-44.3,https://status.exchange.coinbase.com/incidents/zw33064w186l
+coinbase,delisting,ATA,2023-05-22T15:51Z,exchange's status page,binance,0.1278,-0.9,0.2,-1.5,-1.1,-4.1,-24.2,https://status.exchange.coinbase.com/incidents/z8zzkd8z4lw3
+coinbase,delisting,FORT,2023-05-22T15:51Z,exchange's status page,bybit,0.183,0.0,0.0,0.0,-0.1,2.8,-29.1,https://status.exchange.coinbase.com/incidents/z8zzkd8z4lw3
+coinbase,delisting,FORTH,2023-05-22T15:51Z,exchange's status page,binance,2.838,-0.1,0.1,-1.1,2.0,0.9,-18.0,https://status.exchange.coinbase.com/incidents/z8zzkd8z4lw3
+coinbase,delisting,XYO,2023-05-22T15:51Z,exchange's status page,kucoin,0.004365,-0.0,0.5,0.4,-4.6,-6.6,-19.7,https://status.exchange.coinbase.com/incidents/z8zzkd8z4lw3
+coinbase,listing,OSMO,2023-05-24T15:49Z,exchange's status page,binance,0.585,9.6,17.6,3.1,2.2,-5.3,-10.9,https://status.exchange.coinbase.com/incidents/g44jv3dg2dsc
+coinbase,delisting,BNT,2023-06-26T14:49Z,exchange's status page,binance,0.3921,-0.3,0.1,0.0,-0.4,2.4,-4.1,https://status.exchange.coinbase.com/incidents/hd6jcf5c07tb
+coinbase,delisting,CLV,2023-06-26T14:49Z,exchange's status page,binance,0.03503,-0.1,0.4,0.3,-1.0,15.2,5.7,https://status.exchange.coinbase.com/incidents/hd6jcf5c07tb
+coinbase,delisting,ERN,2023-06-26T14:49Z,exchange's status page,binance,1.553,-0.3,0.3,0.1,-2.2,0.6,-0.4,https://status.exchange.coinbase.com/incidents/hd6jcf5c07tb
+coinbase,delisting,TRB,2023-06-26T14:49Z,exchange's status page,binance,10.84,-0.6,-0.2,-0.5,-0.9,8.3,14.1,https://status.exchange.coinbase.com/incidents/hd6jcf5c07tb
+coinbase,listing,HNT,2023-07-11T15:57Z,exchange's status page,bybit,1.3473,5.9,8.4,5.3,7.5,14.8,46.7,https://status.exchange.coinbase.com/incidents/26gdl0k9cpnk
+coinbase,delisting,ALCX,2023-08-14T15:47Z,exchange's status page,binance,13.4,0.3,0.3,-0.1,-2.6,-18.4,-20.8,https://status.exchange.coinbase.com/incidents/22jw1p7nyzj1
+coinbase,delisting,API3,2023-08-14T15:47Z,exchange's status page,binance,1.219,-0.3,0.2,-0.4,-6.1,-24.0,-13.2,https://status.exchange.coinbase.com/incidents/22jw1p7nyzj1
+binance,delisting,SRM,2023-08-15T07:02Z,exchange's Telegram post,bybit,0.0712,-6.6,0.0,-18.8,-33.1,-44.7,-55.3,https://www.binance.com/en/support/announcement/f43511a4c1d347a8a2dd1efbdd2fe716
+binance,delisting,YFII,2023-08-15T07:02Z,exchange's Telegram post,binance,726.1,-11.9,0.1,-17.4,-20.8,,,https://www.binance.com/en/support/announcement/f43511a4c1d347a8a2dd1efbdd2fe716
+coinbase,listing,SEI,2023-08-15T12:53Z,exchange's status page,binance,0.1618,11.7,21.7,15.9,42.0,-7.4,-27.7,https://status.exchange.coinbase.com/incidents/w55l3fk563rh
+bybit,listing,ORDI,2023-08-16T10:20Z,exchange,okx,5.307,0.5,0.7,-0.1,-6.8,-29.3,-40.3,https://announcements.bybit.com/en-US/article/bybit-to-list-ordi-on-spot-blted030dcb7178f6ef/
+bybit,listing,KAVA,2023-08-22T10:00Z,exchange,binance,0.698,0.0,0.6,-0.3,-1.0,-2.3,-11.3,https://announcements.bybit.com/en-US/article/new-listing-kava-usdt-split-a-150-000-kava-prize-pool--bltb718f14d7afe33ba/
+coinbase,delisting,BOND,2023-08-23T16:14Z,exchange's status page,binance,2.643,-1.0,0.3,-0.2,-8.7,-16.9,-16.2,https://status.exchange.coinbase.com/incidents/7ty3b5gq8hh7
+coinbase,delisting,MULTI,2023-08-23T16:14Z,exchange's status page,binance,1.309,0.2,1.1,1.0,-4.0,-11.9,116.7,https://status.exchange.coinbase.com/incidents/7ty3b5gq8hh7
+coinbase,delisting,OOKI,2023-08-23T16:14Z,exchange's status page,binance,0.00231,0.4,1.3,1.1,-2.9,-12.1,-27.7,https://status.exchange.coinbase.com/incidents/7ty3b5gq8hh7
+coinbase,delisting,VGX,2023-08-23T16:14Z,exchange's status page,binance,0.131,0.2,2.0,1.7,-9.8,-8.1,-6.6,https://status.exchange.coinbase.com/incidents/7ty3b5gq8hh7
+bybit,listing,KAS,2023-09-06T10:00Z,exchange,kucoin,0.03789,1.0,3.3,0.3,7.2,20.3,29.3,https://announcements.bybit.com/en-US/article/new-listing-kas-usdt-split-a-838-400-kas-prize-pool--blt41364456c6c66211/
+bybit,delisting,IME,2023-09-08T10:00Z,exchange,bybit,6.658e-05,0.0,0.0,-16.5,-16.6,,,https://announcements.bybit.com/en-US/article/notice-on-delisting-of-ime-craft-insur-okse-and-zbc-blt73cca81a526bc5bf/
+bybit,delisting,CRAFT,2023-09-08T10:00Z,exchange,bybit,0.002792,-2.5,0.0,-17.0,-11.2,,,https://announcements.bybit.com/en-US/article/notice-on-delisting-of-ime-craft-insur-okse-and-zbc-blt73cca81a526bc5bf/
+bybit,delisting,INSUR,2023-09-08T10:00Z,exchange,bybit,0.04122,0.1,0.2,0.2,-0.1,,,https://announcements.bybit.com/en-US/article/notice-on-delisting-of-ime-craft-insur-okse-and-zbc-blt73cca81a526bc5bf/
+bybit,delisting,OKSE,2023-09-08T10:00Z,exchange,bybit,0.00699,-9.4,0.1,-20.6,-46.6,,,https://announcements.bybit.com/en-US/article/notice-on-delisting-of-ime-craft-insur-okse-and-zbc-blt73cca81a526bc5bf/
+bybit,delisting,ZBC,2023-09-08T10:00Z,exchange,bybit,0.011721,0.6,1.6,1.6,-2.7,,,https://announcements.bybit.com/en-US/article/notice-on-delisting-of-ime-craft-insur-okse-and-zbc-blt73cca81a526bc5bf/
+coinbase,listing,VET,2023-09-12T16:01Z,exchange's status page,binance,0.01508,6.2,8.8,6.2,9.4,18.2,8.3,https://status.exchange.coinbase.com/incidents/x8v2wk0fq0p0
+coinbase,listing,VTHO,2023-09-12T16:01Z,exchange's status page,binance,0.00088,30.5,36.2,14.5,28.0,37.7,26.7,https://status.exchange.coinbase.com/incidents/x8v2wk0fq0p0
+bybit,listing,FET,2023-09-28T02:16Z,exchange,binance,0.2127,-0.4,-0.1,-1.1,2.8,2.9,53.3,https://announcements.bybit.com/en-US/article/new-listing-fet-usdt-split-a-120-000-fet-prize-pool--blt1ea528b2a787999e/
+bybit,listing,LEVER,2023-10-02T10:00Z,exchange,binance,0.002862,-0.1,0.6,-1.3,6.9,-51.5,-54.3,https://announcements.bybit.com/en-US/article/new-listing-lever-usdt-split-a-45m-lever-prize-pool--bltcf06582663b45a35/
+coinbase,listing,BIGTIME,2023-10-11T15:54Z,exchange's status page,okx,0.08227,20.2,49.1,20.2,227.4,85.7,84.8,https://status.exchange.coinbase.com/incidents/vlvb937s28d0
+coinbase,delisting,REN,2023-10-20T18:11Z,exchange's status page,binance,0.04338,-2.1,0.0,-2.6,0.7,9.5,33.5,https://status.exchange.coinbase.com/incidents/4tkls9cw74pv
+coinbase,listing,TIA,2023-11-01T16:01Z,exchange's status page,binance,2.2956,4.9,7.6,4.6,1.8,2.8,206.1,https://status.exchange.coinbase.com/incidents/q142270znv1g
+kucoin,delisting,RLTM,2023-11-03T09:10Z,exchange,bybit,0.00702,0.7,11.0,3.3,0.4,-13.2,6.4,https://www.kucoin.com/announcement/kucoin-trading-bot-will-delist-reality-metaverse-rltm?lang=en_US
+binance,listing,ORDI,2023-11-07T06:46Z,exchange's Telegram post,okx,7.609,25.6,57.6,43.8,80.0,168.8,622.8,https://www.binance.com/en/support/announcement/4bd64404aa384fe5a00e0f9b131035db
+coinbase,delisting,QUICK,2023-11-22T19:13Z,exchange's status page,binance,0.04967,0.2,0.5,-0.6,-1.7,-0.3,6.1,https://status.exchange.coinbase.com/incidents/qq5mqp5gvtqn
+binance,listing,BLUR,2023-11-24T06:18Z,exchange's Telegram post,okx,0.5627,10.5,15.1,8.9,14.2,-11.3,-8.6,https://www.binance.com/en/support/announcement/85306854c60347a6a4131493ec8d26a6
+binance,delisting,BTS,2023-11-27T06:01Z,exchange's Telegram post,binance,0.01065,-6.1,0.0,-42.4,-44.2,-41.8,,https://www.binance.com/en/support/announcement/d24dd4a035c443b1ad8cf49f60b9d194
+binance,delisting,PERL,2023-11-27T06:01Z,exchange's Telegram post,binance,0.0175,-6.4,0.0,-52.7,-57.7,-47.9,,https://www.binance.com/en/support/announcement/d24dd4a035c443b1ad8cf49f60b9d194
+binance,delisting,WTC,2023-11-27T06:01Z,exchange's Telegram post,binance,0.1659,-4.8,0.1,-42.4,-57.1,-64.4,,https://www.binance.com/en/support/announcement/d24dd4a035c443b1ad8cf49f60b9d194
+bybit,listing,KCS,2023-11-29T10:00Z,exchange,kucoin,7.989,0.9,1.1,0.6,2.4,19.4,31.6,https://announcements.bybit.com/en-US/article/new-listing-kcs-usdt-split-a-12-900-kcs-prize-pool--blt80363d00c3c03cb8/
+bybit,listing,MLK,2023-12-04T07:51Z,exchange,kucoin,0.39222,2.0,4.5,0.1,-10.8,-15.9,-4.5,https://announcements.bybit.com/en-US/article/new-listing-mlk-usdt-split-a-145-000-usdt-prize-pool--bltc064a87cbd30695d/
+coinbase,listing,BONK,2023-12-13T18:37Z,exchange's status page,bybit,1.03254e-05,7.2,16.8,14.9,68.1,87.8,34.1,https://status.exchange.coinbase.com/incidents/km58ghgvyy6z
+binance,listing,BONK,2023-12-15T04:00Z,exchange's Telegram post,bybit,2.49131e-05,9.6,18.4,14.5,5.3,-16.8,-41.6,https://www.binance.com/en/support/announcement/1592b7a6ec9a408daf4b778f50ab1ca6
+bybit,listing,MBOX,2023-12-18T10:15Z,exchange,binance,0.2914,-0.2,1.5,0.9,9.3,38.8,5.1,https://announcements.bybit.com/en-US/article/new-listing-mbox-usdt-grab-a-share-of-the-100-000-usdt-prize-pool--blt5f336a22d519736f/
+coinbase,delisting,ATA,2023-12-21T19:08Z,exchange's status page,binance,0.1081,-3.0,0.5,-4.0,0.2,2.9,-14.8,https://status.exchange.coinbase.com/incidents/sns1v7c72gdn
+coinbase,delisting,DREP,2023-12-21T19:08Z,exchange's status page,binance,0.2908,-5.1,0.0,-9.7,-6.7,0.9,-14.9,https://status.exchange.coinbase.com/incidents/sns1v7c72gdn
+coinbase,delisting,ANT,2023-12-22T19:08Z,exchange's status page,binance,5.899,-0.7,0.1,-0.7,-1.1,-0.3,5.9,https://status.exchange.coinbase.com/incidents/1xss9dpqx27g
+bybit,listing,AIOZ,2024-01-03T10:00Z,exchange,kucoin,0.17901,-0.2,3.0,0.9,-14.1,-16.0,-15.6,https://announcements.bybit.com/en-US/article/new-listing-aioz-usdt-grab-a-share-of-the-760-000-aioz-50-000-usdt-prize-pool-bltbf70f98d984c995d/
+okx,listing,JTO,2024-01-08T02:00Z,exchange,binance,1.4951,2.0,3.9,-0.4,12.7,73.0,20.2,https://my.okx.com/en-eu/help/okx-to-list-jito-jto-and-bonk-bonk-for-spot-trading
+okx,listing,BONK,2024-01-08T02:00Z,exchange,binance,1.008e-05,1.3,1.6,-3.6,18.7,43.0,-1.1,https://my.okx.com/en-eu/help/okx-to-list-jito-jto-and-bonk-bonk-for-spot-trading
+bybit,listing,VIC,2024-01-09T10:00Z,exchange,binance,0.769,0.7,8.7,4.4,11.8,3.6,-6.9,https://announcements.bybit.com/en-US/article/new-listing-vic-usdt-split-a-80-000-vic-prize-pool-blt9e5273aa3f275ba2/
+bybit,listing,MYRO,2024-01-18T10:00Z,exchange,kucoin,0.23864,-3.6,3.7,-9.7,-6.2,-24.2,-61.7,https://announcements.bybit.com/en-US/article/new-listing-myro-usdt-grab-a-share-of-the-800-000-myro-prize-pool-blt9bf62fe3637376fb/
+coinbase,listing,ONDO,2024-01-22T17:05Z,exchange's status page,bybit,0.28367,6.1,12.4,-2.4,-19.7,-7.9,15.6,https://status.exchange.coinbase.com/incidents/6d2gm7j7jg1z
+binance,listing,PYTH,2024-02-02T07:51Z,exchange's Telegram post,okx,0.5071,5.3,18.1,-3.1,-9.7,8.2,31.0,https://www.binance.com/en/support/announcement/f36074f9caa6474fa44fdb18503183d6
+coinbase,listing,VELO,2024-02-05T20:13Z,exchange's status page,okx,0.004353,4.0,8.7,0.8,13.9,23.7,43.6,https://status.exchange.coinbase.com/incidents/n74s8zydbyhm
+binance,delisting,ANT,2024-02-06T07:02Z,exchange's Telegram post,binance,5.879,-1.3,1.2,0.0,1.6,14.1,,https://www.binance.com/en/support/announcement/f73b083ba6834771b07dbe5319917ae5
+binance,delisting,MULTI,2024-02-06T07:02Z,exchange's Telegram post,binance,2.051,-8.9,-0.1,-16.2,-36.9,-37.7,,https://www.binance.com/en/support/announcement/f73b083ba6834771b07dbe5319917ae5
+binance,delisting,XMR,2024-02-06T07:02Z,exchange's Telegram post,binance,165.9,-9.3,-0.1,-11.2,-22.5,-25.6,,https://www.binance.com/en/support/announcement/f73b083ba6834771b07dbe5319917ae5
+bybit,delisting,MTC,2024-02-08T11:03Z,exchange,bybit,0.00019,0.0,0.0,0.0,-52.6,-72.1,,https://announcements.bybit.com/en-US/article/delisting-of-metachain-mtc-on-bybit-blt775e85b2b77cba88/
+coinbase,delisting,SNT,2024-02-09T18:07Z,exchange's status page,binance,0.04007,0.5,1.4,0.5,-2.4,0.0,27.9,https://status.exchange.coinbase.com/incidents/lfpypjnbbr68
+bybit,listing,ALT,2024-02-16T10:00Z,exchange,binance,0.38074,-0.3,1.2,0.7,0.6,47.9,38.2,https://announcements.bybit.com/en-US/article/new-listing-alt-usdt-split-a-100-000-usdc-prize-pool-blt8fe5d5c3d4410a22/
+bybit,listing,CSPR,2024-02-21T10:00Z,exchange,okx,0.0372,-0.5,0.0,-0.5,13.8,8.2,7.3,https://announcements.bybit.com/en-US/article/new-listing-cspr-usdt-grab-a-share-of-the-3-800-000-cspr-prize-pool-bltcbb7f812c96bdfaf/
+coinbase,listing,STRK,2024-02-21T16:51Z,exchange's status page,binance,1.852,3.7,5.8,2.1,-1.2,5.2,8.1,https://status.exchange.coinbase.com/incidents/kc0fdvpsb2b1
+okx,listing,GPT,2024-02-27T06:00Z,exchange,bybit,0.029769,-0.2,6.5,6.3,-8.0,24.8,115.7,https://my.okx.com/en-eu/help/okx-to-list-qna3-ai-gpt-for-spot-trading
+binance,listing,AXL,2024-03-01T07:20Z,exchange's Telegram post,bybit,1.5462,17.4,28.7,28.1,23.4,44.2,32.0,https://www.binance.com/en/support/announcement/2eb66d061d214c31a096cff35ede9360
+binance,listing,WIF,2024-03-05T10:03Z,exchange's Telegram post,kucoin,1.4971,20.4,28.6,22.2,39.6,28.4,159.7,https://www.binance.com/en/support/announcement/90ad67fe5be7483ea058191bfde677e4
+binance,listing,METIS,2024-03-11T08:00Z,exchange's Telegram post,okx,113.74,25.1,28.1,17.8,12.6,-7.8,-20.3,https://www.binance.com/en/support/announcement/a73748f501dc48f6ba3d68d724052492
+bybit,listing,NIBI,2024-03-12T09:12Z,exchange,kucoin,0.4977,2.5,20.8,14.2,62.5,6.1,-11.9,https://announcements.bybit.com/en-US/article/new-listing-nibi-usdt-grab-a-share-of-a-40-000-usdt-prize-pool-blt43618ed6170c87dd/
+bybit,listing,BOME,2024-03-16T07:24Z,exchange,kucoin,0.012199,4.9,15.9,10.7,55.5,25.2,-22.7,https://announcements.bybit.com/en-US/article/new-listing-bome-usdt-on-spot-blt0463efc50070044d/
+binance,listing,BOME,2024-03-16T09:32Z,exchange's Telegram post,kucoin,0.014259,8.2,41.3,37.5,35.3,1.2,-34.7,https://www.binance.com/en/support/announcement/bca0f355cf004367b90d7e48fee3470c
+coinbase,listing,AKT,2024-03-18T15:54Z,exchange's status page,kucoin,5.5341,8.9,13.9,6.0,-3.1,4.7,-35.3,https://status.exchange.coinbase.com/incidents/98xsl4w069ww
+coinbase,delisting,UNFI,2024-03-18T18:08Z,exchange's status page,binance,7.16,-5.3,-0.3,-8.9,-15.1,-1.8,-51.0,https://status.exchange.coinbase.com/incidents/hp333j9q0kgx
+binance,delisting,DREP,2024-03-20T06:01Z,exchange's Telegram post,binance,0.3156,-27.0,0.9,-54.3,-53.9,-71.8,,https://www.binance.com/en/support/announcement/1e531578a30c46eebf52c8dae3c56092
+binance,delisting,MOB,2024-03-20T06:01Z,exchange's Telegram post,binance,0.2985,-26.0,0.7,-52.4,-55.1,-75.2,,https://www.binance.com/en/support/announcement/1e531578a30c46eebf52c8dae3c56092
+binance,delisting,PNT,2024-03-20T06:01Z,exchange's Telegram post,binance,0.1758,-6.4,0.7,-51.6,-47.8,-68.6,,https://www.binance.com/en/support/announcement/1e531578a30c46eebf52c8dae3c56092
+coinbase,listing,RONIN,2024-03-20T15:51Z,exchange's status page,binance,3.28,7.3,11.6,2.9,14.4,27.7,-2.5,https://status.exchange.coinbase.com/incidents/k6kx6l94n2ln
+bybit,listing,NAKA,2024-03-21T09:28Z,exchange,kucoin,2.83,2.0,4.6,4.0,12.4,-21.3,-48.8,https://announcements.bybit.com/en-US/article/new-listing-naka-usdt-grab-a-share-of-the-80-000-naka-prize-pool-bltfe18c7acf4b76b23/
+coinbase,listing,ARKM,2024-04-01T15:52Z,exchange's status page,binance,2.3978,7.6,16.4,9.2,7.9,-2.4,-22.9,https://status.exchange.coinbase.com/incidents/rkm6zm2wt1d5
+coinbase,listing,TNSR,2024-04-08T15:58Z,exchange's status page,binance,1.9409,-7.3,3.6,-6.1,-4.1,-53.7,-59.4,https://status.exchange.coinbase.com/incidents/6x09p9b0lflp
+bybit,listing,TNSR,2024-04-09T03:59Z,exchange,binance,1.6849,-0.1,11.0,7.7,3.2,-48.2,-52.8,https://announcements.bybit.com/en-US/article/new-listing-tnsr-usdt-on-spot-bltc3730703af947a3d/
+binance,listing,TAO,2024-04-11T06:48Z,exchange's Telegram post,kucoin,612.91,12.6,14.2,2.8,1.8,-27.6,-38.4,https://www.binance.com/en/support/announcement/dd856efc9c1a4a209eb48992e190e4d6
+okx,listing,WIF,2024-04-15T06:00Z,exchange,binance,2.9423,-0.2,5.5,3.4,-12.5,3.1,-1.7,https://my.okx.com/en-eu/help/okx-to-list-wif-mew-for-spot-trading
+okx,listing,MEW,2024-04-15T06:00Z,exchange,kucoin,0.004808,15.3,18.8,15.2,-2.0,11.9,-32.7,https://my.okx.com/en-eu/help/okx-to-list-wif-mew-for-spot-trading
+coinbase,listing,OMNI,2024-04-17T13:02Z,exchange's status page,binance,35.26,1.0,3.5,-8.1,-32.0,-34.9,-55.9,https://status.exchange.coinbase.com/incidents/grr7w8m2r4jw
+bybit,listing,MEW,2024-04-18T10:16Z,exchange,okx,0.004703,1.2,5.6,3.3,19.2,24.7,-22.7,https://announcements.bybit.com/en-US/article/new-listing-mew-usdt-grab-a-share-of-the-40-000-000-mew-prize-pool-blt586513d6df6bcaa6/
+coinbase,listing,SAFE,2024-04-23T16:00Z,exchange's status page,okx,2.144,8.0,13.5,2.6,-9.9,-17.7,12.3,https://status.exchange.coinbase.com/incidents/bghrvfmrq9v1
+bybit,listing,WIF,2024-04-29T09:47Z,exchange,binance,2.6784,1.0,2.7,0.5,-5.7,33.9,40.2,https://announcements.bybit.com/en-US/article/new-listing-wif-usdt-on-spot-bltb7f118d55ab0ef5d/
+coinbase,listing,NEON,2024-04-29T15:49Z,exchange's status page,bybit,1.06155,18.9,22.5,8.9,-2.1,-5.7,-23.5,https://status.exchange.coinbase.com/incidents/cshgzmmng8z9
+kucoin,delisting,PERP,2024-05-17T07:39Z,exchange,binance,1.043,0.9,1.2,-0.1,1.3,-0.2,-18.3,https://www.kucoin.com/announcement/kucoin-trading-bot-will-delist-stpt-perp-usdt?lang=en_US
+kucoin,delisting,STPT,2024-05-17T07:39Z,exchange,binance,0.05492,1.2,1.5,0.8,1.2,-2.5,-17.8,https://www.kucoin.com/announcement/kucoin-trading-bot-will-delist-stpt-perp-usdt?lang=en_US
+bybit,listing,NOT,2024-05-17T09:01Z,exchange,binance,0.006666,-0.2,1.0,-0.3,2.1,-28.7,205.1,https://announcements.bybit.com/en-US/article/new-listing-not-usdt-on-spot-blt3ad176487dce5f72/
+coinbase,listing,DRIFT,2024-05-17T15:51Z,exchange's status page,bybit,0.2955,14.0,18.4,8.0,16.3,92.7,51.5,https://status.exchange.coinbase.com/incidents/222snjrsy9ns
+coinbase,delisting,MTL,2024-05-31T16:51Z,exchange's status page,binance,1.831,-1.3,-0.8,-3.2,-8.5,-15.3,-39.9,https://status.exchange.coinbase.com/incidents/yhdl7y0n4hnc
+coinbase,delisting,ENJ,2024-05-31T16:56Z,exchange's status page,binance,0.3467,-5.1,0.4,-9.5,-8.7,-15.0,-45.4,https://status.exchange.coinbase.com/incidents/459pv57jpxqt
+binance,delisting,OMG,2024-06-03T03:06Z,exchange's Telegram post,binance,0.713,-18.2,-11.1,-23.1,-36.0,-38.6,,https://www.binance.com/en/support/announcement/f65faeeefe07417a8b6dd2900ba8da7e
+binance,delisting,WAVES,2024-06-03T03:06Z,exchange's Telegram post,binance,2.358,-16.6,-9.9,-23.0,-34.5,-44.4,,https://www.binance.com/en/support/announcement/f65faeeefe07417a8b6dd2900ba8da7e
+binance,delisting,WNXM,2024-06-03T03:06Z,exchange's Telegram post,binance,84.57,-4.1,0.4,-4.5,-6.0,-7.5,,https://www.binance.com/en/support/announcement/f65faeeefe07417a8b6dd2900ba8da7e
+binance,delisting,XEM,2024-06-03T03:06Z,exchange's Telegram post,binance,0.03582,-16.4,-5.1,-22.8,-33.6,-42.4,,https://www.binance.com/en/support/announcement/f65faeeefe07417a8b6dd2900ba8da7e
+kucoin,delisting,FET,2024-06-06T04:40Z,exchange,binance,2.129,-0.1,0.3,-0.3,-4.3,-22.0,-44.7,https://www.kucoin.com/announcement/en-kucoin-trading-bot-will-delist-fet-agix-and-ocean-projects?lang=en_US
+kucoin,delisting,AGIX,2024-06-06T04:40Z,exchange,binance,0.8972,0.2,0.6,-0.1,-4.0,-22.9,,https://www.kucoin.com/announcement/en-kucoin-trading-bot-will-delist-fet-agix-and-ocean-projects?lang=en_US
+kucoin,delisting,OCEAN,2024-06-06T04:40Z,exchange,binance,0.9043,0.1,0.4,-0.5,-3.4,-22.6,,https://www.kucoin.com/announcement/en-kucoin-trading-bot-will-delist-fet-agix-and-ocean-projects?lang=en_US
+bybit,listing,AURORA,2024-06-06T09:26Z,exchange,kucoin,0.2397,1.4,7.6,7.0,15.2,-16.6,-44.1,https://announcements.bybit.com/en-US/article/new-listing-aurora-usdt-grab-a-share-of-the-455-000-aurora-30-000-usdt-prize-pool-bltf5704388aa7a6b31/
+bybit,delisting,SLG,2024-06-10T06:47Z,exchange,bybit,0.059524,-0.3,1.2,-1.3,-6.9,-18.2,,https://announcements.bybit.com/en-US/article/delisting-of-slg-on-bybit-blt8e65af1a08375d69/
+coinbase,listing,PIRATE,2024-06-13T16:34Z,exchange's status page,bybit,0.14371,37.1,80.9,45.8,165.6,31.7,104.3,https://status.exchange.coinbase.com/incidents/trnl60cd9srq
+coinbase,delisting,SNX,2024-06-18T20:47Z,exchange's status page,binance,1.87,0.1,2.3,1.4,5.8,9.1,1.7,https://status.exchange.coinbase.com/incidents/p5ymfh1d57pp
+bybit,delisting,SYNR,2024-06-19T03:49Z,exchange,bybit,0.0002298,0.0,0.0,0.0,-11.2,-39.0,,https://announcements.bybit.com/en-US/article/delisting-of-synr-on-bybit-blt28b1dec968996d03/
+coinbase,listing,ZRO,2024-06-20T15:55Z,exchange's status page,binance,3.558,0.4,2.8,-1.7,-14.8,-26.8,34.1,https://status.exchange.coinbase.com/incidents/4w14ps5klkpw
+coinbase,listing,BLAST,2024-06-26T15:52Z,exchange's status page,bybit,0.019362,7.5,22.4,19.3,19.4,-4.9,-21.2,https://status.exchange.coinbase.com/incidents/q62tyqmft6rd
+bybit,delisting,GGM,2024-07-01T06:38Z,exchange,bybit,0.00163,0.0,0.0,0.0,-20.8,-8.6,,https://announcements.bybit.com/en-US/article/delisting-of-ggm-on-bybit-blt44997496e3389fe6/
+bybit,delisting,CULT,2024-07-02T07:45Z,exchange,bybit,2.408e-06,0.0,0.0,-3.1,-6.9,-21.1,,https://announcements.bybit.com/en-US/article/delisting-of-cult-on-bybit-blt775feffbf899d43f/
+bybit,listing,WELL,2024-07-02T09:07Z,exchange,kucoin,0.0294,0.0,4.1,-0.7,-6.3,-31.1,-41.5,https://announcements.bybit.com/en-US/article/new-listing-well-usdt-grab-a-share-of-the-105-000-000-well-prize-pool-blt23de8b3f5aa0f4cd/
+bybit,delisting,CAPO,2024-07-04T07:03Z,exchange,bybit,0.000238,-1.3,0.0,-17.6,-29.4,-36.6,,https://announcements.bybit.com/en-US/article/delisting-of-capo-on-bybit-blt6ed4dc413a3335b8/
+binance,delisting,BOND,2024-07-08T07:04Z,exchange's Telegram post,binance,1.838,-22.6,0.1,-12.9,-28.8,5.8,,https://www.binance.com/en/support/announcement/4ffb7170f2f84ce3a06cc0cf1a788c23
+binance,delisting,DOCK,2024-07-08T07:04Z,exchange's Telegram post,binance,0.01027,-27.9,-0.1,-38.8,-39.4,4.8,,https://www.binance.com/en/support/announcement/4ffb7170f2f84ce3a06cc0cf1a788c23
+binance,delisting,MDX,2024-07-08T07:04Z,exchange's Telegram post,binance,0.03506,-18.5,0.5,-37.1,-32.8,95.0,,https://www.binance.com/en/support/announcement/4ffb7170f2f84ce3a06cc0cf1a788c23
+binance,delisting,POLS,2024-07-08T07:04Z,exchange's Telegram post,binance,0.3904,-15.6,0.0,-20.1,-20.3,-3.6,,https://www.binance.com/en/support/announcement/4ffb7170f2f84ce3a06cc0cf1a788c23
+coinbase,listing,A8,2024-07-17T15:51Z,exchange's status page,bybit,0.1524,24.0,62.1,58.3,24.9,28.7,-40.2,https://status.exchange.coinbase.com/incidents/h7j2gnqc0s4w
+bybit,delisting,KRL,2024-07-19T07:08Z,exchange,bybit,0.413,0.0,5.9,4.1,3.4,-0.2,,https://announcements.bybit.com/en-US/article/delisting-of-krl-elt-mnz-omn-cwar-and-tribe-blt6d53e4b43865a49c/
+bybit,delisting,ELT,2024-07-19T07:08Z,exchange,bybit,6.15e-05,0.0,0.0,-4.9,-14.6,-21.8,,https://announcements.bybit.com/en-US/article/delisting-of-krl-elt-mnz-omn-cwar-and-tribe-blt6d53e4b43865a49c/
+bybit,delisting,MNZ,2024-07-19T07:08Z,exchange,bybit,0.0002511,0.0,2.1,-6.7,-14.4,-34.5,,https://announcements.bybit.com/en-US/article/delisting-of-krl-elt-mnz-omn-cwar-and-tribe-blt6d53e4b43865a49c/
+bybit,delisting,OMN,2024-07-19T07:08Z,exchange,bybit,0.003121,0.0,2.2,-0.4,-2.3,-15.6,,https://announcements.bybit.com/en-US/article/delisting-of-krl-elt-mnz-omn-cwar-and-tribe-blt6d53e4b43865a49c/
+bybit,delisting,CWAR,2024-07-19T07:08Z,exchange,bybit,0.00844,0.0,0.0,-3.4,-7.7,-14.1,,https://announcements.bybit.com/en-US/article/delisting-of-krl-elt-mnz-omn-cwar-and-tribe-blt6d53e4b43865a49c/
+bybit,delisting,TRIBE,2024-07-19T07:08Z,exchange,bybit,0.4703,0.0,0.0,-0.1,-2.0,1.0,,https://announcements.bybit.com/en-US/article/delisting-of-krl-elt-mnz-omn-cwar-and-tribe-blt6d53e4b43865a49c/
+bybit,delisting,MCT,2024-07-29T02:13Z,exchange,bybit,0.00681,4.3,4.3,3.7,214.2,59.3,,https://announcements.bybit.com/en-US/article/delisting-of-mct-tvk-acm-mmc-suia-xwg-ply-and-devt-blt7dd58f7a50793305/
+bybit,delisting,TVK,2024-07-29T02:13Z,exchange,bybit,0.11977,0.0,4.3,4.2,5.0,-40.7,,https://announcements.bybit.com/en-US/article/delisting-of-mct-tvk-acm-mmc-suia-xwg-ply-and-devt-blt7dd58f7a50793305/
+bybit,delisting,ACM,2024-07-29T02:13Z,exchange,binance,1.688,-0.2,1.2,1.0,-1.0,-22.9,-12.3,https://announcements.bybit.com/en-US/article/delisting-of-mct-tvk-acm-mmc-suia-xwg-ply-and-devt-blt7dd58f7a50793305/
+bybit,delisting,MMC,2024-07-29T02:13Z,exchange,bybit,0.017701,2.4,2.6,2.6,-11.4,-22.7,,https://announcements.bybit.com/en-US/article/delisting-of-mct-tvk-acm-mmc-suia-xwg-ply-and-devt-blt7dd58f7a50793305/
+bybit,delisting,SUIA,2024-07-29T02:13Z,exchange,bybit,0.051,0.0,3.7,3.7,0.0,-47.8,,https://announcements.bybit.com/en-US/article/delisting-of-mct-tvk-acm-mmc-suia-xwg-ply-and-devt-blt7dd58f7a50793305/
+bybit,delisting,XWG,2024-07-29T02:13Z,exchange,bybit,0.0005451,0.1,1.4,0.8,-4.5,-18.7,,https://announcements.bybit.com/en-US/article/delisting-of-mct-tvk-acm-mmc-suia-xwg-ply-and-devt-blt7dd58f7a50793305/
+bybit,delisting,PLY,2024-07-29T02:13Z,exchange,bybit,0.0001342,0.0,0.0,0.0,-0.7,-24.0,,https://announcements.bybit.com/en-US/article/delisting-of-mct-tvk-acm-mmc-suia-xwg-ply-and-devt-blt7dd58f7a50793305/
+bybit,delisting,DEVT,2024-07-29T02:13Z,exchange,bybit,0.0008099,-4.4,0.0,-7.7,-21.7,-3.7,,https://announcements.bybit.com/en-US/article/delisting-of-mct-tvk-acm-mmc-suia-xwg-ply-and-devt-blt7dd58f7a50793305/
+coinbase,listing,SD,2024-07-29T19:08Z,exchange's status page,bybit,0.5514,29.3,36.1,26.5,7.0,-17.7,-7.9,https://status.exchange.coinbase.com/incidents/52q5z8pwbkwn
+bybit,delisting,OKG,2024-08-05T08:00Z,exchange,bybit,0.000215,-6.5,0.9,-4.2,-11.2,-16.3,,https://announcements.bybit.com/en-US/article/delisting-of-okg-movez-bar-cmp-gm-minu-ling-and-sos-blt9944ebedf92dfb4d/
+bybit,delisting,MOVEZ,2024-08-05T08:00Z,exchange,bybit,7.28e-05,-2.2,0.5,-8.1,0.1,4.5,,https://announcements.bybit.com/en-US/article/delisting-of-okg-movez-bar-cmp-gm-minu-ling-and-sos-blt9944ebedf92dfb4d/
+bybit,delisting,BAR,2024-08-05T08:00Z,exchange,binance,1.494,0.3,1.1,0.3,9.2,17.0,12.3,https://announcements.bybit.com/en-US/article/delisting-of-okg-movez-bar-cmp-gm-minu-ling-and-sos-blt9944ebedf92dfb4d/
+bybit,delisting,CMP,2024-08-05T08:00Z,exchange,bybit,0.00188,-20.2,0.0,-21.3,-16.0,-12.2,,https://announcements.bybit.com/en-US/article/delisting-of-okg-movez-bar-cmp-gm-minu-ling-and-sos-blt9944ebedf92dfb4d/
+bybit,delisting,GM,2024-08-05T08:00Z,exchange,bybit,1.75e-06,5.7,5.7,-0.1,-9.7,4.2,,https://announcements.bybit.com/en-US/article/delisting-of-okg-movez-bar-cmp-gm-minu-ling-and-sos-blt9944ebedf92dfb4d/
+bybit,delisting,MINU,2024-08-05T08:00Z,exchange,bybit,0.00054,-11.3,13.0,7.4,15.0,9.8,,https://announcements.bybit.com/en-US/article/delisting-of-okg-movez-bar-cmp-gm-minu-ling-and-sos-blt9944ebedf92dfb4d/
+bybit,delisting,LING,2024-08-05T08:00Z,exchange,bybit,0.00012649,-20.9,-0.8,-3.7,-23.3,-61.8,,https://announcements.bybit.com/en-US/article/delisting-of-okg-movez-bar-cmp-gm-minu-ling-and-sos-blt9944ebedf92dfb4d/
+bybit,delisting,DEFY,2024-08-09T08:00Z,exchange,bybit,8.299e-05,-4.1,1.0,-15.7,-21.0,-33.8,,https://announcements.bybit.com/en-US/article/delisting-of-defy-hon-and-kunci-bltbfd0bfe915e44e04/
+bybit,delisting,HON,2024-08-09T08:00Z,exchange,bybit,0.000191,1.6,1.6,-21.5,-22.5,-32.5,,https://announcements.bybit.com/en-US/article/delisting-of-defy-hon-and-kunci-bltbfd0bfe915e44e04/
+bybit,delisting,KUNCI,2024-08-09T08:00Z,exchange,bybit,0.004442,-0.1,-0.1,-3.0,-3.2,-19.0,,https://announcements.bybit.com/en-US/article/delisting-of-defy-hon-and-kunci-bltbfd0bfe915e44e04/
+binance,delisting,CVP,2024-08-12T07:06Z,exchange's Telegram post,binance,0.3129,-12.8,-0.6,-27.5,-29.0,-65.8,,https://www.binance.com/en/support/announcement/e2fcd2c945654c8d832395335429403e
+binance,delisting,EPX,2024-08-12T07:06Z,exchange's Telegram post,binance,0.0001091,-19.9,-0.6,-31.6,-17.1,-46.8,,https://www.binance.com/en/support/announcement/e2fcd2c945654c8d832395335429403e
+binance,delisting,FOR,2024-08-12T07:06Z,exchange's Telegram post,binance,0.01403,-13.2,-1.0,-31.7,-29.2,-56.5,,https://www.binance.com/en/support/announcement/e2fcd2c945654c8d832395335429403e
+binance,delisting,LOOM,2024-08-12T07:06Z,exchange's Telegram post,binance,0.05123,-7.7,-4.6,-7.9,-7.0,-10.3,,https://www.binance.com/en/support/announcement/e2fcd2c945654c8d832395335429403e
+binance,delisting,REEF,2024-08-12T07:06Z,exchange's Telegram post,binance,0.001096,-22.6,-14.9,-15.8,-19.3,-24.3,,https://www.binance.com/en/support/announcement/e2fcd2c945654c8d832395335429403e
+binance,delisting,VGX,2024-08-12T07:06Z,exchange's Telegram post,binance,0.0515,-13.0,-6.4,-23.9,-28.0,-56.3,,https://www.binance.com/en/support/announcement/e2fcd2c945654c8d832395335429403e
+kucoin,delisting,FRONT,2024-08-21T07:26Z,exchange,binance,0.771,-0.4,0.1,-0.9,16.7,,,https://www.kucoin.com/announcement/kucoin-trading-bot-will-delist-the-front-project?lang=en_US
+kucoin,delisting,MATIC,2024-08-29T03:06Z,exchange,binance,0.4379,0.3,0.9,0.6,-3.5,-12.8,,https://www.kucoin.com/announcement/kucoin-trading-bot-will-delist-the-polygon-matic-project?lang=en_US
+bybit,delisting,TAMA,2024-08-29T09:30Z,exchange,bybit,0.00077,1.3,7.8,6.5,0.0,42.9,,https://announcements.bybit.com/en-US/article/delisting-of-tama-on-bybit-blt312728f60fc7a219/
+coinbase,listing,POL,2024-09-04T17:43Z,exchange's status page,okx,0.3851,-0.2,1.2,-0.8,-4.5,-2.2,-0.3,https://status.exchange.coinbase.com/incidents/11h5kplc1hq8
+binance,listing,NEIRO,2024-09-16T05:57Z,exchange's Telegram post,bybit,0.1421,-3.8,5.7,-20.8,-41.0,-38.5,-25.6,https://www.binance.com/en/support/announcement/4336ae4908154736acff8302509f7a05
+binance,listing,TURBO,2024-09-16T05:57Z,exchange's Telegram post,okx,0.0039332,3.5,12.8,10.7,16.2,56.5,199.8,https://www.binance.com/en/support/announcement/4336ae4908154736acff8302509f7a05
+bybit,delisting,LFW,2024-09-19T12:13Z,exchange,bybit,0.0041,-6.1,9.7,-4.9,-0.2,,,https://announcements.bybit.com/en-US/article/delisting-of-lfw-blt059328cdf04721d8/
+coinbase,listing,WELL,2024-09-23T16:05Z,exchange's status page,bybit,0.0005745,23.3,27.1,5.0,2.3,-0.9,-9.2,https://status.exchange.coinbase.com/incidents/6bvb19m26zy3
+coinbase,listing,ZK,2024-09-24T20:46Z,exchange's status page,binance,0.1266,4.0,7.4,5.0,7.3,-3.9,9.6,https://status.exchange.coinbase.com/incidents/tzpyt5bhsb4l
+coinbase,delisting,BICO,2024-09-25T21:46Z,exchange's status page,binance,0.2441,-0.5,-0.0,-2.3,1.7,-15.4,-20.0,https://status.exchange.coinbase.com/incidents/7ms9vfj2j5sx
+bybit,delisting,VEGA,2024-10-08T08:00Z,exchange,bybit,0.0361,-3.0,5.3,-3.6,-17.7,,,https://announcements.bybit.com/en-US/article/delisting-of-vega-on-bybit-blt521a67d977f946c6/
+coinbase,listing,IO,2024-10-08T16:05Z,exchange's status page,binance,1.825,3.1,6.3,2.4,2.1,10.6,3.9,https://status.exchange.coinbase.com/incidents/v362gps6rk2h
+coinbase,listing,DEGEN,2024-10-14T17:37Z,exchange's status page,okx,0.011416,0.2,2.5,0.6,-14.6,-22.0,59.4,https://status.exchange.coinbase.com/incidents/vs2cm4rwdrg5
+bybit,delisting,ROUTE,2024-10-15T08:00Z,exchange,bybit,2.2237,-18.1,3.8,-1.9,-8.3,-23.4,,https://announcements.bybit.com/en-US/article/delisting-of-route-on-bybit-blte5b107f87323bc48/
+bybit,delisting,VV,2024-10-22T12:00Z,exchange,bybit,0.000136,1.5,6.6,5.9,-14.7,,,https://announcements.bybit.com/en-US/article/delisting-of-vv-on-bybit-blt1262c5593a5c47ee/
+binance,delisting,KP3R,2024-10-23T07:05Z,exchange's Telegram post,binance,53.19,-6.4,0.0,-28.1,-28.5,-45.9,,https://www.binance.com/en/support/announcement/043c8407bb904652a428573a50d07e07
+binance,delisting,OOKI,2024-10-23T07:05Z,exchange's Telegram post,binance,0.001332,-11.5,0.1,-34.2,-30.3,-57.6,,https://www.binance.com/en/support/announcement/043c8407bb904652a428573a50d07e07
+binance,delisting,UNFI,2024-10-23T07:05Z,exchange's Telegram post,binance,2.648,-11.5,-0.1,-29.1,-9.6,-33.9,,https://www.binance.com/en/support/announcement/043c8407bb904652a428573a50d07e07
+bybit,delisting,FON,2024-10-31T08:00Z,exchange,bybit,0.1122,-5.2,0.6,-23.5,-13.5,,,https://announcements.bybit.com/en-US/article/delisting-of-fon-on-bybit-blt1ea44bbf100d9be1/
+bybit,listing,HMSTR,2024-11-05T06:54Z,exchange,binance,0.002369,0.1,0.6,0.4,8.9,98.7,81.5,https://announcements.bybit.com/en-US/article/new-listing-hmstr-usdt-grab-a-share-of-the-700-000-hmstr-prize-pool-blte670dd94283a88cb/
+binance,listing,CETUS,2024-11-06T05:18Z,exchange's Telegram post,okx,0.20926,65.0,71.4,48.2,44.9,56.2,111.1,https://www.binance.com/en/support/announcement/2faa229be2ba4b758bbeb1859f63ba36
+coinbase,listing,SWELL,2024-11-07T17:03Z,exchange's status page,bybit,0.03092,18.1,31.7,16.5,56.9,20.7,59.4,https://status.exchange.coinbase.com/incidents/nryn7c708q6d
+binance,listing,ACT,2024-11-11T05:48Z,exchange's Telegram post,kucoin,0.02112,1083.7,1793.9,1296.8,2417.1,2963.7,2122.5,https://www.binance.com/en/support/announcement/d16d96c136154680a6373225d592bca1
+bybit,delisting,SHILL,2024-11-12T08:00Z,exchange,bybit,0.001232,-10.6,0.2,-20.3,-22.3,-29.7,,https://announcements.bybit.com/en-US/article/delisting-of-shill-on-bybit-blt3389b81593490aba/
+bybit,listing,GOAT,2024-11-12T14:00Z,exchange,kucoin,0.9433,8.1,11.4,-0.5,-8.3,8.4,-18.9,https://announcements.bybit.com/en-US/article/bybit-to-list-goatseus-maximus-goat-on-spot--blta2b0927607d66206/
+coinbase,listing,PEPE,2024-11-13T14:31Z,exchange's status page,binance,1.87e-05,4.5,6.1,1.0,18.8,8.6,29.4,https://status.exchange.coinbase.com/incidents/h2ns4nl945jk
+coinbase,listing,WIF,2024-11-13T19:34Z,exchange's status page,binance,4.234,-2.6,1.4,-2.5,-5.4,-27.6,-30.7,https://status.exchange.coinbase.com/incidents/c2gjj3n0cs0f
+bybit,delisting,OMNICAT,2024-11-15T08:00Z,exchange,bybit,7.61e-05,-18.9,0.0,-17.0,-15.2,,,https://announcements.bybit.com/en-US/article/delisting-of-omnicat-dcr-srm-co-and-strm-bltfe4d2accbf03e615/
+bybit,delisting,DCR,2024-11-15T08:00Z,exchange,binance,12.79,0.1,1.4,1.3,4.2,10.1,62.5,https://announcements.bybit.com/en-US/article/delisting-of-omnicat-dcr-srm-co-and-strm-bltfe4d2accbf03e615/
+bybit,delisting,SRM,2024-11-15T08:00Z,exchange,bybit,0.0288,-1.4,1.0,-5.2,-2.8,,,https://announcements.bybit.com/en-US/article/delisting-of-omnicat-dcr-srm-co-and-strm-bltfe4d2accbf03e615/
+bybit,delisting,CO,2024-11-15T08:00Z,exchange,bybit,0.001123,-1.1,0.0,-9.5,-4.7,-27.4,,https://announcements.bybit.com/en-US/article/delisting-of-omnicat-dcr-srm-co-and-strm-bltfe4d2accbf03e615/
+bybit,delisting,STRM,2024-11-15T08:00Z,exchange,bybit,0.000711,-2.4,0.8,-3.0,-3.2,-13.1,,https://announcements.bybit.com/en-US/article/delisting-of-omnicat-dcr-srm-co-and-strm-bltfe4d2accbf03e615/
+bybit,delisting,GNS,2024-11-20T08:00Z,exchange,binance,2.135,-0.3,0.4,-0.5,-0.5,14.9,-15.6,https://announcements.bybit.com/en-US/article/delisting-of-gns-crds-kok-candy-and-intx-bltb24d89a3d6781756/
+bybit,delisting,CRDS,2024-11-20T08:00Z,exchange,bybit,0.00142,-50.0,0.0,-28.9,-35.2,-49.3,,https://announcements.bybit.com/en-US/article/delisting-of-gns-crds-kok-candy-and-intx-bltb24d89a3d6781756/
+bybit,delisting,KOK,2024-11-20T08:00Z,exchange,bybit,0.000388,-12.1,0.0,-14.2,-4.4,-19.8,,https://announcements.bybit.com/en-US/article/delisting-of-gns-crds-kok-candy-and-intx-bltb24d89a3d6781756/
+bybit,delisting,CANDY,2024-11-20T08:00Z,exchange,bybit,0.001117,-8.4,0.0,-15.5,-34.9,-44.5,,https://announcements.bybit.com/en-US/article/delisting-of-gns-crds-kok-candy-and-intx-bltb24d89a3d6781756/
+bybit,delisting,INTX,2024-11-20T08:00Z,exchange,bybit,0.1516,-0.3,0.6,-0.3,-3.2,-18.5,,https://announcements.bybit.com/en-US/article/delisting-of-gns-crds-kok-candy-and-intx-bltb24d89a3d6781756/
+coinbase,listing,FLOKI,2024-11-21T17:08Z,exchange's status page,binance,0.00025636,-0.9,2.0,0.9,-2.9,-13.8,-34.0,https://status.exchange.coinbase.com/incidents/mpv6gb9tmpvn
+bybit,delisting,DFI,2024-11-26T08:00Z,exchange,bybit,0.01654,-3.2,0.5,-3.9,-5.7,0.4,,https://announcements.bybit.com/en-US/article/delisting-of-dfi-primal-psp-and-zam-blt6ac76343c0d2ab7d/
+bybit,delisting,PRIMAL,2024-11-26T08:00Z,exchange,bybit,0.0001308,-21.6,1.8,-17.3,-25.0,-59.6,,https://announcements.bybit.com/en-US/article/delisting-of-dfi-primal-psp-and-zam-blt6ac76343c0d2ab7d/
+bybit,delisting,PSP,2024-11-26T08:00Z,exchange,bybit,0.019445,-0.2,-0.2,-2.4,-9.3,13.1,,https://announcements.bybit.com/en-US/article/delisting-of-dfi-primal-psp-and-zam-blt6ac76343c0d2ab7d/
+bybit,delisting,ZAM,2024-11-26T08:00Z,exchange,bybit,0.00032165,-11.4,3.6,-27.9,-20.6,-22.6,,https://announcements.bybit.com/en-US/article/delisting-of-dfi-primal-psp-and-zam-blt6ac76343c0d2ab7d/
+binance,delisting,GFT,2024-11-26T08:43Z,exchange's Telegram post,binance,0.0152,-8.5,-0.3,-19.7,-28.0,,,https://www.binance.com/en/support/announcement/131b75b63a71490393034f36de70c92c
+binance,delisting,IRIS,2024-11-26T08:43Z,exchange's Telegram post,binance,0.01519,-25.7,-8.6,-30.0,-34.4,-30.2,,https://www.binance.com/en/support/announcement/131b75b63a71490393034f36de70c92c
+binance,delisting,KEY,2024-11-26T08:43Z,exchange's Telegram post,binance,0.003225,-6.0,-0.8,-17.8,-17.6,-23.5,,https://www.binance.com/en/support/announcement/131b75b63a71490393034f36de70c92c
+binance,delisting,OAX,2024-11-26T08:43Z,exchange's Telegram post,binance,0.1468,-21.2,0.5,-27.5,-35.7,-42.2,,https://www.binance.com/en/support/announcement/131b75b63a71490393034f36de70c92c
+binance,delisting,REN,2024-11-26T08:43Z,exchange's Telegram post,binance,0.04208,-7.7,-1.0,-14.9,-1.2,11.8,,https://www.binance.com/en/support/announcement/131b75b63a71490393034f36de70c92c
+bybit,delisting,AZY,2024-12-02T14:21Z,exchange,bybit,0.000805,-1.2,0.5,-2.2,-3.5,,,https://announcements.bybit.com/en-US/article/delisting-of-azy-lends-hero-and-ruby-blt6f3383a73fdd65fb/
+bybit,delisting,LENDS,2024-12-02T14:21Z,exchange,bybit,0.00393,0.8,4.1,4.1,-2.8,,,https://announcements.bybit.com/en-US/article/delisting-of-azy-lends-hero-and-ruby-blt6f3383a73fdd65fb/
+bybit,delisting,HERO,2024-12-02T14:21Z,exchange,bybit,0.001736,0.3,1.3,1.3,-2.9,,,https://announcements.bybit.com/en-US/article/delisting-of-azy-lends-hero-and-ruby-blt6f3383a73fdd65fb/
+bybit,delisting,RUBY,2024-12-02T14:21Z,exchange,bybit,0.00022,-0.9,3.2,-2.3,-10.9,,,https://announcements.bybit.com/en-US/article/delisting-of-azy-lends-hero-and-ruby-blt6f3383a73fdd65fb/
+coinbase,listing,MOODENG,2024-12-03T16:59Z,exchange's status page,okx,0.51675,3.3,6.6,5.2,4.4,-34.3,-40.7,https://status.exchange.coinbase.com/incidents/twjyjyt0751g
+coinbase,listing,MOG,2024-12-04T16:55Z,exchange's status page,bybit,2.289e-06,0.9,3.0,2.2,9.3,43.6,6.2,https://status.exchange.coinbase.com/incidents/lyk6z00t20r8
+bybit,delisting,DECHAT,2024-12-06T08:00Z,exchange,bybit,0.1794,-4.3,0.5,-10.3,-20.3,-35.1,,https://announcements.bybit.com/en-US/article/delisting-of-dechat-and-com-blt4f7921dfc1f41cc1/
+bybit,delisting,COM,2024-12-06T08:00Z,exchange,bybit,0.2063,-11.5,0.1,-26.8,-27.2,-42.8,,https://announcements.bybit.com/en-US/article/delisting-of-dechat-and-com-blt4f7921dfc1f41cc1/
+binance,listing,ORCA,2024-12-06T09:17Z,exchange's Telegram post,kucoin,6.9,-1.0,14.0,2.2,-9.9,-25.4,-40.0,https://www.binance.com/en/support/announcement/b8b988973b88493192f2e43ba26da331
+coinbase,listing,GIGA,2024-12-10T17:02Z,exchange's status page,kucoin,0.04864,11.7,15.1,12.0,49.5,30.2,48.0,https://status.exchange.coinbase.com/incidents/wwflb411tfg4
+coinbase,listing,TURBO,2024-12-10T17:07Z,exchange's status page,binance,0.009207,7.0,11.0,2.5,46.1,13.0,-7.2,https://status.exchange.coinbase.com/incidents/tp9xx7f95dnn
+coinbase,listing,ME,2024-12-10T20:37Z,exchange's status page,binance,4.873,3.4,8.8,5.4,7.4,-35.9,-45.6,https://status.exchange.coinbase.com/incidents/m8lfp38bpg2d
+bybit,listing,AERO,2024-12-12T10:00Z,exchange,kucoin,2.214,-0.9,-0.3,-0.8,-2.8,-26.0,-50.0,https://announcements.bybit.com/en-US/article/new-listing-aero-usdt-blt842560628a7a6703/
+coinbase,listing,PRCL,2024-12-16T17:10Z,exchange's status page,bybit,0.5203,10.8,18.3,12.3,6.8,-30.3,-45.3,https://status.exchange.coinbase.com/incidents/st7nycs2k36h
+bybit,delisting,SHARK,2024-12-17T08:30Z,exchange,bybit,0.019413,-6.0,0.2,-12.4,-8.6,-34.0,,https://announcements.bybit.com/en-US/article/delisting-of-shark-blt264a3f8e27d8d0d4/
+binance,delisting,AKRO,2024-12-18T08:09Z,exchange's Telegram post,binance,0.003832,-9.0,-2.4,-16.7,-37.3,,,https://www.binance.com/en/support/announcement/b140faee7cf9482cb10257308abda245
+binance,delisting,BLZ,2024-12-18T08:09Z,exchange's Telegram post,binance,0.1224,-15.4,-4.2,-11.8,-41.7,,,https://www.binance.com/en/support/announcement/b140faee7cf9482cb10257308abda245
+binance,delisting,WRX,2024-12-18T08:09Z,exchange's Telegram post,binance,0.2317,-18.9,-6.3,-36.0,-53.2,,,https://www.binance.com/en/support/announcement/b140faee7cf9482cb10257308abda245
+bybit,listing,AIXBT,2025-01-09T10:00Z,exchange,kucoin,0.4271,0.2,0.5,-2.0,33.6,114.5,-42.7,https://announcements.bybit.com/en-US/article/new-listing-aixbt-usdt-grab-a-share-of-the-300-000-aixbt-prize-pool-blt19e926aa1994288d/
+binance,listing,AIXBT,2025-01-10T09:13Z,exchange's Telegram post,kucoin,0.524,13.3,14.0,10.7,-9.3,47.8,-51.9,https://www.binance.com/en/support/announcement/6a15c90f03434e5a8ff710b07ec9519e
+binance,listing,CGPT,2025-01-10T09:13Z,exchange's Telegram post,bybit,0.29982,16.3,22.7,17.7,7.4,22.9,-48.7,https://www.binance.com/en/support/announcement/6a15c90f03434e5a8ff710b07ec9519e
+binance,listing,COOKIE,2025-01-10T09:13Z,exchange's Telegram post,bybit,0.70169,9.0,9.8,1.7,-23.4,-24.8,-76.2,https://www.binance.com/en/support/announcement/6a15c90f03434e5a8ff710b07ec9519e
+coinbase,listing,PNUT,2025-01-13T18:35Z,exchange's status page,binance,0.468,9.8,13.2,10.4,32.0,-19.5,-68.8,https://status.exchange.coinbase.com/incidents/cycs5r12k6hd
+binance,listing,TRUMP,2025-01-19T07:37Z,exchange's Telegram post,okx,47.634,-4.4,3.9,0.4,27.5,-34.1,-65.2,https://www.binance.com/en/support/announcement/098d3a7afe5244b5ba6ea728f933817f
+coinbase,listing,TRUMP,2025-01-20T19:38Z,exchange's status page,binance,38.63,9.0,12.4,7.1,8.2,-31.4,-56.4,https://status.exchange.coinbase.com/incidents/fyspxk0rdk2r
+bybit,delisting,DZOO,2025-01-22T10:04Z,exchange,bybit,0.002048,0.6,3.2,3.2,-2.7,,,https://announcements.bybit.com/en-US/article/delisting-of-dzoo-dpx-and-btg-blt3f410c42d3351f35/
+bybit,delisting,DPX,2025-01-22T10:04Z,exchange,bybit,16.485,0.1,0.1,0.1,-1.2,,,https://announcements.bybit.com/en-US/article/delisting-of-dzoo-dpx-and-btg-blt3f410c42d3351f35/
+bybit,delisting,BTG,2025-01-22T10:04Z,exchange,bybit,9.59,-1.3,3.1,-1.6,-5.6,,,https://announcements.bybit.com/en-US/article/delisting-of-dzoo-dpx-and-btg-blt3f410c42d3351f35/
+coinbase,listing,TOSHI,2025-01-22T21:06Z,exchange's status page,bybit,0.00036714,14.3,36.2,30.9,15.9,207.1,73.7,https://status.exchange.coinbase.com/incidents/s8dxflvffpqr
+bybit,delisting,NEXT,2025-01-27T08:00Z,exchange,bybit,0.0507,0.0,0.6,0.0,,,,https://announcements.bybit.com/en-US/article/bybit-to-delist-next-and-support-migration-to-clear-for-withdrawals-blt113e872c60b3626b/
+coinbase,delisting,1INCH,2025-01-30T16:57Z,exchange's status page,binance,0.315,0.2,0.7,-0.1,2.0,-20.1,-24.8,https://status.exchange.coinbase.com/incidents/dkw1dhkmbfqd
+coinbase,delisting,ANKR,2025-01-30T16:57Z,exchange's status page,binance,0.02779,0.5,0.8,0.4,4.1,-22.3,-26.9,https://status.exchange.coinbase.com/incidents/dkw1dhkmbfqd
+coinbase,delisting,BAL,2025-01-30T16:57Z,exchange's status page,binance,2.504,0.1,0.2,-0.4,1.5,-25.4,-33.4,https://status.exchange.coinbase.com/incidents/dkw1dhkmbfqd
+coinbase,delisting,MANA,2025-01-30T16:57Z,exchange's status page,binance,0.4509,0.1,0.6,-0.0,2.2,-31.2,-36.6,https://status.exchange.coinbase.com/incidents/dkw1dhkmbfqd
+coinbase,delisting,ZEC,2025-01-30T16:57Z,exchange's status page,binance,45.12,0.0,0.6,-0.3,0.0,-33.8,-17.1,https://status.exchange.coinbase.com/incidents/dkw1dhkmbfqd
+coinbase,listing,ETHFI,2025-02-05T17:02Z,exchange's status page,binance,1.168,2.7,7.7,-1.3,-5.9,-4.9,-29.1,https://status.exchange.coinbase.com/incidents/xbs14z9z7gqn
+coinbase,listing,BERA,2025-02-06T16:54Z,exchange's status page,binance,9.445,-5.5,4.3,-3.0,-13.4,-40.2,-28.2,https://status.exchange.coinbase.com/incidents/3mxcnm7t88tx
+binance,listing,TST,2025-02-09T07:17Z,exchange's Telegram post,bybit,0.004655,41.1,175.1,118.2,70.0,-1.1,-33.4,https://www.binance.com/en/support/announcement/8aa1b6610a534fcb95b46956f2ed4391
+coinbase,listing,B3,2025-02-10T17:52Z,exchange's status page,bybit,0.005427,25.5,39.7,-1.5,19.5,62.0,16.3,https://status.exchange.coinbase.com/incidents/s1j63bcpsjnj
+coinbase,listing,POPCAT,2025-02-12T21:15Z,exchange's status page,bybit,0.2645,4.8,12.7,9.1,19.3,-17.2,-24.0,https://status.exchange.coinbase.com/incidents/516rlztcvgdf
+coinbase,listing,PENGU,2025-02-12T21:15Z,exchange's status page,binance,0.009766,2.5,6.3,3.6,5.5,-18.8,-33.7,https://status.exchange.coinbase.com/incidents/516rlztcvgdf
+bybit,listing,OM,2025-02-13T06:00Z,exchange,binance,5.715,-0.0,0.3,-0.4,-1.9,30.3,11.9,https://announcements.bybit.com/en-US/article/new-listing-om-usdt-grab-a-share-of-the-120-000-om-prize-pool-bltd75ebd30a8a36019/
+coinbase,listing,IP,2025-02-13T13:28Z,exchange's status page,bybit,1.837,6.5,10.9,3.8,1.0,72.4,213.2,https://status.exchange.coinbase.com/incidents/gwq5vx89czk1
+binance,delisting,AMB,2025-02-17T07:13Z,exchange's Telegram post,binance,0.00317,-5.4,4.4,-10.7,-34.4,,,https://www.binance.com/en/support/announcement/f3cc64a8758d4bb394e0830e5b31da97
+binance,delisting,CLV,2025-02-17T07:13Z,exchange's Telegram post,binance,0.04685,-0.6,0.2,-9.2,-18.4,,,https://www.binance.com/en/support/announcement/f3cc64a8758d4bb394e0830e5b31da97
+binance,delisting,STMX,2025-02-17T07:13Z,exchange's Telegram post,binance,0.004171,-6.7,-3.6,-5.4,-13.0,,,https://www.binance.com/en/support/announcement/f3cc64a8758d4bb394e0830e5b31da97
+binance,delisting,VITE,2025-02-17T07:13Z,exchange's Telegram post,binance,0.00664,-22.4,-9.8,-24.4,-40.5,,,https://www.binance.com/en/support/announcement/f3cc64a8758d4bb394e0830e5b31da97
+coinbase,listing,TAO,2025-02-19T16:54Z,exchange's status page,binance,418.7,-0.0,2.8,-0.7,6.7,-12.0,-41.2,https://status.exchange.coinbase.com/incidents/48jh919c4x28
+coinbase,listing,PYTH,2025-02-19T21:30Z,exchange's status page,binance,0.2033,2.9,7.4,0.3,22.7,3.0,-26.6,https://status.exchange.coinbase.com/incidents/llnyy91jtjth
+coinbase,listing,KAITO,2025-02-20T15:28Z,exchange's status page,binance,0.9098,4.2,11.2,8.1,109.0,151.8,44.1,https://status.exchange.coinbase.com/incidents/3yw2kdbmkmdl
+bybit,delisting,ZEC,2025-02-24T09:00Z,exchange,binance,33.85,-0.6,1.4,0.1,-5.3,19.7,9.2,https://announcements.bybit.com/en-US/article/delisting-of-zec-and-dash-blte35e5b27a4272e9d/
+bybit,delisting,DASH,2025-02-24T09:00Z,exchange,binance,25.71,0.0,0.8,-0.0,-8.1,0.5,-4.6,https://announcements.bybit.com/en-US/article/delisting-of-zec-and-dash-blte35e5b27a4272e9d/
+coinbase,listing,MORPHO,2025-02-26T16:53Z,exchange's status page,okx,2.0008,3.3,5.6,1.6,2.3,-13.4,-31.1,https://status.exchange.coinbase.com/incidents/sxnn6mssq6b6
+coinbase,listing,REZ,2025-03-05T15:55Z,exchange's status page,binance,0.01727,-0.6,5.7,4.7,19.6,39.9,1.7,https://status.exchange.coinbase.com/incidents/ds1lm0njvylz
+coinbase,listing,RED,2025-03-11T15:58Z,exchange's status page,binance,0.4446,8.2,17.0,5.3,36.9,52.1,-8.7,https://status.exchange.coinbase.com/incidents/k2lj11rhqv3c
+coinbase,listing,ATH,2025-03-12T17:54Z,exchange's status page,okx,0.0347,5.6,9.9,7.5,3.5,-3.5,-14.2,https://status.exchange.coinbase.com/incidents/4dhc4g7hdr8q
+coinbase,listing,SYRUP,2025-03-12T19:05Z,exchange's status page,kucoin,0.1308,9.3,32.1,22.9,14.8,7.9,-15.9,https://status.exchange.coinbase.com/incidents/q7896ffwzwtx
+bybit,listing,VVV,2025-03-20T08:20Z,exchange,kucoin,3.33,2.9,3.8,3.3,-2.7,-9.8,-34.7,https://announcements.bybit.com/en-US/article/bybit-to-list-venice-token-vvv-on-spot-bltf7171a23d4061d16/
+binance,delisting,AERGO,2025-03-21T05:55Z,exchange's Telegram post,binance,0.0719,-4.6,-0.4,-4.7,-5.7,,,https://www.binance.com/en/support/announcement/detail/db7ad1c7aa6248cda735102cdcdc4b8d
+binance,delisting,AST,2025-03-21T05:55Z,exchange's Telegram post,binance,0.0456,-8.6,-0.2,-28.3,-27.4,,,https://www.binance.com/en/support/announcement/detail/db7ad1c7aa6248cda735102cdcdc4b8d
+binance,delisting,BURGER,2025-03-21T05:55Z,exchange's Telegram post,binance,0.2076,-24.3,-0.2,-48.0,-53.5,,,https://www.binance.com/en/support/announcement/detail/db7ad1c7aa6248cda735102cdcdc4b8d
+binance,delisting,COMBO,2025-03-21T05:55Z,exchange's Telegram post,binance,0.1461,9.4,17.5,-6.8,-11.7,,,https://www.binance.com/en/support/announcement/detail/db7ad1c7aa6248cda735102cdcdc4b8d
+binance,delisting,LINA,2025-03-21T05:55Z,exchange's Telegram post,binance,0.001766,-8.8,-1.5,-17.0,-54.0,,,https://www.binance.com/en/support/announcement/detail/db7ad1c7aa6248cda735102cdcdc4b8d
+coinbase,listing,ALT,2025-03-26T18:13Z,exchange's status page,binance,0.03773,5.6,22.0,11.8,4.7,-20.3,-17.9,https://status.exchange.coinbase.com/incidents/7n9l1cfyzxrk
+coinbase,listing,L3,2025-03-26T18:13Z,exchange's status page,bybit,0.08762,23.9,29.0,12.3,32.1,-15.9,-23.2,https://status.exchange.coinbase.com/incidents/v9wxj8dr1ltd
+coinbase,listing,PENDLE,2025-03-26T18:14Z,exchange's status page,binance,2.841,1.0,2.4,-0.1,1.9,11.1,28.2,https://status.exchange.coinbase.com/incidents/m2bc38rh07g5
+binance,listing,MUBARAK,2025-03-27T17:30Z,exchange's Telegram post,kucoin,0.14876,-8.7,9.5,-13.9,-43.5,-73.6,-76.1,https://www.binance.com/en/support/announcement/detail/6e3391cffa774b2a9711e8597a618edb
+binance,listing,TUT,2025-03-27T17:30Z,exchange's Telegram post,kucoin,0.01624,149.8,234.9,219.0,141.5,45.9,67.1,https://www.binance.com/en/support/announcement/detail/6e3391cffa774b2a9711e8597a618edb
+binance,delisting,BADGER,2025-04-08T06:03Z,exchange's Telegram post,binance,1.089,-5.5,-0.5,-10.3,-22.9,-20.2,,https://www.binance.com/en/support/announcement/detail/fac9c3e401da4cc8b604566fd261d70c
+binance,delisting,BAL,2025-04-08T06:03Z,exchange's Telegram post,binance,1.046,-6.5,-0.1,-27.3,-14.8,-16.1,,https://www.binance.com/en/support/announcement/detail/fac9c3e401da4cc8b604566fd261d70c
+binance,delisting,BETA,2025-04-08T06:03Z,exchange's Telegram post,binance,0.01729,-16.9,0.0,-49.9,-62.6,-93.6,,https://www.binance.com/en/support/announcement/detail/fac9c3e401da4cc8b604566fd261d70c
+binance,delisting,CREAM,2025-04-08T06:03Z,exchange's Telegram post,binance,4.26,-20.4,0.2,-46.2,-63.4,-73.5,,https://www.binance.com/en/support/announcement/detail/fac9c3e401da4cc8b604566fd261d70c
+binance,delisting,CTXC,2025-04-08T06:03Z,exchange's Telegram post,binance,0.1235,-9.6,0.3,-19.8,-40.8,-52.6,,https://www.binance.com/en/support/announcement/detail/fac9c3e401da4cc8b604566fd261d70c
+binance,delisting,ELF,2025-04-08T06:03Z,exchange's Telegram post,binance,0.2334,-0.9,0.1,-2.2,-10.6,-10.3,,https://www.binance.com/en/support/announcement/detail/fac9c3e401da4cc8b604566fd261d70c
+binance,delisting,FIRO,2025-04-08T06:03Z,exchange's Telegram post,binance,0.783,-36.1,0.1,-39.5,-50.7,-45.3,,https://www.binance.com/en/support/announcement/detail/fac9c3e401da4cc8b604566fd261d70c
+binance,delisting,HARD,2025-04-08T06:03Z,exchange's Telegram post,binance,0.1575,-32.1,-0.1,-41.5,-67.9,-85.6,,https://www.binance.com/en/support/announcement/detail/fac9c3e401da4cc8b604566fd261d70c
+binance,delisting,NULS,2025-04-08T06:03Z,exchange's Telegram post,binance,0.0821,-20.3,-0.4,-39.5,-47.5,-65.8,,https://www.binance.com/en/support/announcement/detail/fac9c3e401da4cc8b604566fd261d70c
+binance,delisting,PROS,2025-04-08T06:03Z,exchange's Telegram post,binance,0.2698,-31.2,0.1,-49.9,-64.7,-88.8,,https://www.binance.com/en/support/announcement/detail/fac9c3e401da4cc8b604566fd261d70c
+binance,delisting,SNT,2025-04-08T06:03Z,exchange's Telegram post,binance,0.0197,-2.3,0.4,-7.6,-13.9,-2.9,,https://www.binance.com/en/support/announcement/detail/fac9c3e401da4cc8b604566fd261d70c
+binance,delisting,TROY,2025-04-08T06:03Z,exchange's Telegram post,binance,0.000756,-10.7,0.3,-28.2,-42.9,-80.6,,https://www.binance.com/en/support/announcement/detail/fac9c3e401da4cc8b604566fd261d70c
+binance,delisting,UFT,2025-04-08T06:03Z,exchange's Telegram post,binance,0.0435,-12.6,0.5,-29.4,-49.4,-71.7,,https://www.binance.com/en/support/announcement/detail/fac9c3e401da4cc8b604566fd261d70c
+coinbase,listing,PROMPT,2025-04-10T17:09Z,exchange's status page,okx,0.13479,22.1,40.8,23.8,180.7,86.4,144.5,https://status.exchange.coinbase.com/incidents/87gy4d4tsrrh
+binance,listing,ONDO,2025-04-11T10:17Z,exchange's Telegram post,okx,0.8403,4.9,7.1,4.8,4.4,-1.1,22.7,https://www.binance.com/en/support/announcement/detail/2216f0665d9542f69b2957933ad551d4
+binance,listing,BIGTIME,2025-04-11T10:17Z,exchange's Telegram post,okx,0.06333,28.4,32.3,26.1,9.4,13.8,29.8,https://www.binance.com/en/support/announcement/detail/2216f0665d9542f69b2957933ad551d4
+binance,listing,VIRTUAL,2025-04-11T10:17Z,exchange's Telegram post,bybit,0.4794,9.1,15.0,11.7,16.6,18.8,299.0,https://www.binance.com/en/support/announcement/detail/2216f0665d9542f69b2957933ad551d4
+bybit,listing,VET,2025-04-14T10:00Z,exchange,binance,0.02288,1.8,3.4,1.7,4.8,7.0,36.2,https://announcements.bybit.com/en-US/article/new-listing-vet-usdt-grab-a-share-of-the-27-000-000-vet-prize-pool-blt64895f7b691d0dfd/
+coinbase,listing,KERNEL,2025-04-14T17:48Z,exchange's status page,binance,0.2901,7.5,18.6,8.6,-9.7,-29.0,-40.0,https://status.exchange.coinbase.com/incidents/l415s2z5r2wn
+bybit,listing,VTHO,2025-04-16T10:00Z,exchange,binance,0.002638,1.3,4.3,1.9,-7.7,-0.2,-0.5,https://announcements.bybit.com/en-US/article/new-listing-vtho-usdt-grab-a-share-of-the-110-000-000-vtho-prize-pool-bltc80ae29c9064bdd6/
+coinbase,listing,RSR,2025-04-21T17:14Z,exchange's status page,binance,0.007295,6.2,8.2,7.6,15.3,22.8,23.6,https://status.exchange.coinbase.com/incidents/rdv92md14nzb
+binance,delisting,ALPACA,2025-04-24T04:05Z,exchange's Telegram post,binance,0.0381,-16.8,98.4,89.0,98.4,985.6,,https://www.binance.com/en/support/announcement/detail/0274f9d47da1437990bc13eb17b0ec99
+binance,delisting,PDA,2025-04-24T04:05Z,exchange's Telegram post,binance,0.01226,-14.1,-0.1,-15.7,-10.7,0.7,,https://www.binance.com/en/support/announcement/detail/0274f9d47da1437990bc13eb17b0ec99
+binance,delisting,VIB,2025-04-24T04:05Z,exchange's Telegram post,binance,0.02271,-25.2,0.4,-26.6,-31.3,-40.1,,https://www.binance.com/en/support/announcement/detail/0274f9d47da1437990bc13eb17b0ec99
+binance,delisting,WING,2025-04-24T04:05Z,exchange's Telegram post,binance,1.201,-3.4,0.0,-16.7,-25.6,-27.6,,https://www.binance.com/en/support/announcement/detail/0274f9d47da1437990bc13eb17b0ec99
+coinbase,listing,ZORA,2025-04-24T18:21Z,exchange's status page,bybit,0.02143,9.3,13.7,2.5,-4.7,-32.9,-51.8,https://status.exchange.coinbase.com/incidents/1d1lqwzxxttg
+okx,listing,LAYER,2025-04-25T06:04Z,exchange,binance,2.2258,1.1,2.9,1.6,25.8,34.0,-54.4,https://my.okx.com/en-eu/help/okx-will-launch-layer-usd-for-spot-trading
+coinbase,listing,WLD,2025-04-30T17:06Z,exchange's status page,binance,1.114,1.3,4.1,2.2,-3.7,-17.5,6.9,https://status.exchange.coinbase.com/incidents/mmdss3rbdtlf
+coinbase,delisting,MOVE,2025-05-01T16:19Z,exchange's status page,binance,0.2451,-8.7,0.3,-15.2,-19.9,-32.2,-44.6,https://status.exchange.coinbase.com/incidents/6gvy40gdh65g
+bybit,delisting,HOT,2025-05-06T07:28Z,exchange,binance,0.000959,0.0,0.0,-1.7,-1.5,32.3,7.8,https://announcements.bybit.com/en-US/article/delisting-of-hot-ness-well-and-bbl-blt7b974560a7710b30/
+bybit,delisting,NESS,2025-05-06T07:28Z,exchange,bybit,0.03078,0.0,0.0,-0.2,-1.2,,,https://announcements.bybit.com/en-US/article/delisting-of-hot-ness-well-and-bbl-blt7b974560a7710b30/
+bybit,delisting,WELL,2025-05-06T07:28Z,exchange,bybit,0.0002081,0.7,0.8,-0.0,-1.3,,,https://announcements.bybit.com/en-US/article/delisting-of-hot-ness-well-and-bbl-blt7b974560a7710b30/
+bybit,delisting,BBL,2025-05-06T07:28Z,exchange,bybit,0.0002811,-2.5,-0.4,-3.0,-1.8,,,https://announcements.bybit.com/en-US/article/delisting-of-hot-ness-well-and-bbl-blt7b974560a7710b30/
+binance,listing,SYRUP,2025-05-06T11:44Z,exchange's Telegram post,kucoin,0.2011,4.6,13.8,6.3,14.2,29.8,94.6,https://www.binance.com/en/support/announcement/detail/2ebd8f9d2acc4123a9f372a650760b66
+binance,listing,KMNO,2025-05-06T11:44Z,exchange's Telegram post,bybit,0.0888,2.1,5.6,-0.0,-18.4,-18.4,-40.6,https://www.binance.com/en/support/announcement/detail/2ebd8f9d2acc4123a9f372a650760b66
+coinbase,listing,SXT,2025-05-08T16:01Z,exchange's status page,binance,0.1393,6.5,13.8,5.7,-10.9,-5.6,-29.9,https://status.exchange.coinbase.com/incidents/dytgwkk7r4m5
+coinbase,delisting,SYN,2025-05-27T16:10Z,exchange's status page,binance,0.2355,-4.9,0.0,-8.0,-14.1,-25.4,-60.7,https://status.exchange.coinbase.com/incidents/l9qfdzkqgd8h
+okx,listing,HUMA,2025-05-30T08:00Z,exchange,binance,0.04572,-0.8,-0.3,-2.2,-17.4,-6.3,-28.1,https://my.okx.com/en-eu/help/okx-will-launch-huma-usd-for-spot-trading
+bybit,delisting,GSTS,2025-05-30T09:00Z,exchange,bybit,0.0010172,-1.0,1.6,-1.1,-4.4,,,https://announcements.bybit.com/en-US/article/delisting-of-pokt--blt93ce8c12b8fd259c/
+bybit,delisting,POKT,2025-06-02T09:12Z,exchange,kucoin,0.06145,-0.1,1.2,-0.2,-14.0,-18.6,-42.7,https://announcements.bybit.com/en-US/article/delisting-of-pokt-blt4f935932b5e73e6a/
+bybit,listing,BMT,2025-06-02T10:30Z,exchange,binance,0.098,1.6,1.7,-1.8,6.5,19.4,40.4,https://announcements.bybit.com/en-US/article/new-listing-bmt-usdt-grab-a-share-of-the-2-000-000-bmt-prize-pool-bltab46c67f073ca8b7/
+coinbase,listing,ENA,2025-06-04T16:06Z,exchange's status page,binance,0.3435,1.5,3.6,-0.5,-9.9,8.0,-26.8,https://status.exchange.coinbase.com/incidents/jlx2d9v8dsfb
+coinbase,listing,LA,2025-06-04T16:44Z,exchange's status page,bybit,0.42312,20.9,31.9,23.8,208.0,118.8,18.1,https://status.exchange.coinbase.com/incidents/wqtdm618hdq4
+bybit,delisting,NYAN,2025-06-06T08:00Z,exchange,bybit,0.00408,-7.1,0.0,-13.2,14.2,,,https://announcements.bybit.com/en-US/article/delisting-of-nyan-bltec185146581391fc/
+bybit,delisting,BNT,2025-06-09T11:42Z,exchange,binance,0.638,-0.2,0.2,-0.2,7.8,-1.7,-2.2,https://announcements.bybit.com/en-US/article/delisting-of-bnt-paxg-and-t-blt1cb968f00f2eefb3/
+bybit,delisting,T,2025-06-09T11:42Z,exchange,binance,0.01461,-0.1,0.2,0.1,8.7,6.3,7.2,https://announcements.bybit.com/en-US/article/delisting-of-bnt-paxg-and-t-blt1cb968f00f2eefb3/
+coinbase,listing,HOME,2025-06-10T16:52Z,exchange's status page,bybit,0.018796,42.3,49.3,26.4,85.3,22.5,14.8,https://status.exchange.coinbase.com/incidents/mnzhf3lqqc4d
+coinbase,listing,CAKE,2025-06-11T16:23Z,exchange's status page,binance,2.604,4.0,5.2,1.8,-4.6,-16.7,-3.8,https://status.exchange.coinbase.com/incidents/6hvw07yh65lr
+coinbase,listing,SQD,2025-06-11T16:26Z,exchange's status page,bybit,0.26015,8.1,11.7,8.2,-5.8,-22.5,-32.0,https://status.exchange.coinbase.com/incidents/g4xxj7q9gcl0
+coinbase,listing,FARTCOIN,2025-06-11T16:33Z,exchange's status page,kucoin,1.4806,-1.7,4.0,-2.3,-11.7,-25.2,-12.0,https://status.exchange.coinbase.com/incidents/7qt9f86fgtyl
+bybit,listing,RESOLV,2025-06-12T07:03Z,exchange,binance,0.3427,-0.1,1.7,-0.1,-25.6,-34.8,-50.2,https://announcements.bybit.com/en-US/article/bybit-to-list-resolv-resolv-on-spot-blt090076d23b4c020d/
+okx,listing,SOPH,2025-06-13T08:00Z,exchange,binance,0.04398,0.2,1.5,-0.3,5.5,-12.8,-16.4,https://my.okx.com/en-eu/help/okx-will-launch-soph-usd-and-kmno-usd-for-spot-trading
+okx,listing,KMNO,2025-06-13T08:00Z,exchange,binance,0.05849,0.5,2.8,0.7,8.1,16.9,2.2,https://my.okx.com/en-eu/help/okx-will-launch-soph-usd-and-kmno-usd-for-spot-trading
+bybit,delisting,HAT,2025-06-13T10:00Z,exchange,bybit,0.0023,-1.7,0.9,-3.0,-2.6,,,https://announcements.bybit.com/en-US/article/delisting-of-hat-blt455e0a558df0f94b/
+coinbase,listing,SPK,2025-06-17T17:53Z,exchange's status page,binance,0.053647,3.4,7.7,3.9,-7.5,-21.7,-38.0,https://status.exchange.coinbase.com/incidents/73f6d1p2jmjc
+coinbase,listing,NEWT,2025-06-24T16:50Z,exchange's status page,binance,0.6065,1.8,5.4,-3.7,-26.4,-40.7,-15.1,https://status.exchange.coinbase.com/incidents/2qm17lbhvmss
+binance,delisting,ALPHA,2025-06-26T07:17Z,exchange's Telegram post,binance,0.0209,-6.7,2.4,-17.7,-23.0,-42.1,,https://www.binance.com/en/support/announcement/detail/173b2a63c03141009029407ecfebd14a
+binance,delisting,BSW,2025-06-26T07:17Z,exchange's Telegram post,binance,0.0261,-2.3,18.0,-1.9,-13.0,-34.1,,https://www.binance.com/en/support/announcement/detail/173b2a63c03141009029407ecfebd14a
+binance,delisting,KMD,2025-06-26T07:17Z,exchange's Telegram post,binance,0.0529,29.7,38.4,11.9,42.3,-49.9,,https://www.binance.com/en/support/announcement/detail/173b2a63c03141009029407ecfebd14a
+binance,delisting,LEVER,2025-06-26T07:17Z,exchange's Telegram post,binance,0.000414,0.0,21.3,-6.5,-18.6,-29.5,,https://www.binance.com/en/support/announcement/detail/173b2a63c03141009029407ecfebd14a
+binance,delisting,LTO,2025-06-26T07:17Z,exchange's Telegram post,binance,0.0196,23.0,82.7,2.6,4.6,-59.2,,https://www.binance.com/en/support/announcement/detail/173b2a63c03141009029407ecfebd14a
+bybit,delisting,HLG,2025-06-27T09:57Z,exchange,bybit,0.0001717,-1.2,2.2,-2.1,-16.8,,,https://announcements.bybit.com/en-US/article/delisting-of-hlg-blt0365ff1c9f91adf8/
+bybit,delisting,PPT,2025-07-01T08:00Z,exchange,bybit,0.36771,0.7,0.8,-0.7,-4.3,6.2,,https://announcements.bybit.com/en-US/article/delisting-of-ppt-vpad-bltb173c8e7c216bdae/
+bybit,delisting,VPAD,2025-07-01T08:00Z,exchange,bybit,0.00364,-5.4,-0.1,-32.0,-41.2,-62.8,,https://announcements.bybit.com/en-US/article/delisting-of-ppt-vpad-bltb173c8e7c216bdae/
+bybit,delisting,CAT,2025-07-03T08:41Z,exchange,okx,8.037e-06,0.7,1.1,-0.8,-8.2,-6.8,8.4,https://announcements.bybit.com/en-US/article/delisting-of-vela-mcg-cat-cbx-and-fb-blt6d35fd7bcaae0507/
+bybit,delisting,FB,2025-07-03T08:41Z,exchange,kucoin,0.485,-1.0,0.0,-1.0,-3.9,-4.5,-19.2,https://announcements.bybit.com/en-US/article/delisting-of-vela-mcg-cat-cbx-and-fb-blt6d35fd7bcaae0507/
+bybit,delisting,TAP,2025-07-08T08:00Z,exchange,bybit,0.0002506,-4.7,0.9,-5.3,-41.2,-23.9,,https://announcements.bybit.com/en-US/article/delisting-of-tap-kcal-vpr-son-cot-mojo-tenet-sald-hvh-brawl-and-thn-bltdfb6f2f508e1a1db/
+bybit,delisting,KCAL,2025-07-08T08:00Z,exchange,bybit,0.008433,-0.1,0.0,-0.5,-16.7,-51.0,,https://announcements.bybit.com/en-US/article/delisting-of-tap-kcal-vpr-son-cot-mojo-tenet-sald-hvh-brawl-and-thn-bltdfb6f2f508e1a1db/
+bybit,delisting,VPR,2025-07-08T08:00Z,exchange,bybit,0.0006924,-0.4,0.0,-0.9,-10.0,-19.1,,https://announcements.bybit.com/en-US/article/delisting-of-tap-kcal-vpr-son-cot-mojo-tenet-sald-hvh-brawl-and-thn-bltdfb6f2f508e1a1db/
+bybit,delisting,SON,2025-07-08T08:00Z,exchange,bybit,2.44e-05,2.3,7.7,0.2,-52.0,-45.8,,https://announcements.bybit.com/en-US/article/delisting-of-tap-kcal-vpr-son-cot-mojo-tenet-sald-hvh-brawl-and-thn-bltdfb6f2f508e1a1db/
+bybit,delisting,COT,2025-07-08T08:00Z,exchange,bybit,0.002113,-0.4,0.1,-0.7,-36.7,-40.5,,https://announcements.bybit.com/en-US/article/delisting-of-tap-kcal-vpr-son-cot-mojo-tenet-sald-hvh-brawl-and-thn-bltdfb6f2f508e1a1db/
+bybit,delisting,MOJO,2025-07-08T08:00Z,exchange,bybit,0.000904,0.0,1.9,1.9,-31.0,29.4,,https://announcements.bybit.com/en-US/article/delisting-of-tap-kcal-vpr-son-cot-mojo-tenet-sald-hvh-brawl-and-thn-bltdfb6f2f508e1a1db/
+bybit,delisting,TENET,2025-07-08T08:00Z,exchange,bybit,0.0003912,-2.1,-0.8,-2.4,-28.5,-51.9,,https://announcements.bybit.com/en-US/article/delisting-of-tap-kcal-vpr-son-cot-mojo-tenet-sald-hvh-brawl-and-thn-bltdfb6f2f508e1a1db/
+bybit,delisting,SALD,2025-07-08T08:00Z,exchange,bybit,0.0001499,-1.8,0.1,-0.3,-56.7,-50.3,,https://announcements.bybit.com/en-US/article/delisting-of-tap-kcal-vpr-son-cot-mojo-tenet-sald-hvh-brawl-and-thn-bltdfb6f2f508e1a1db/
+bybit,delisting,HVH,2025-07-08T08:00Z,exchange,bybit,0.001186,-0.8,0.1,-2.4,9.1,1.0,,https://announcements.bybit.com/en-US/article/delisting-of-tap-kcal-vpr-son-cot-mojo-tenet-sald-hvh-brawl-and-thn-bltdfb6f2f508e1a1db/
+bybit,delisting,BRAWL,2025-07-08T08:00Z,exchange,bybit,2.882e-05,-4.1,28.4,16.0,-29.6,-51.6,,https://announcements.bybit.com/en-US/article/delisting-of-tap-kcal-vpr-son-cot-mojo-tenet-sald-hvh-brawl-and-thn-bltdfb6f2f508e1a1db/
+bybit,delisting,THN,2025-07-08T08:00Z,exchange,bybit,0.00095,-20.0,-3.6,-15.8,-34.9,-50.5,,https://announcements.bybit.com/en-US/article/delisting-of-tap-kcal-vpr-son-cot-mojo-tenet-sald-hvh-brawl-and-thn-bltdfb6f2f508e1a1db/
+coinbase,listing,SKY,2025-07-09T19:45Z,exchange's status page,kucoin,0.08074,1.1,4.9,-0.0,2.2,-0.5,4.9,https://status.exchange.coinbase.com/incidents/qh84vn2x5qrs
+bybit,listing,HYPE,2025-07-11T02:30Z,exchange,kucoin,44.023,-0.1,0.5,0.5,5.4,5.2,-0.0,https://announcements.bybit.com/en-US/article/bybit-to-list-hyperliquid-hype-on-spot-bltabf2b6a236e29131/
+coinbase,listing,PUMP,2025-07-15T00:34Z,exchange's status page,bybit,0.005868,0.8,1.9,-1.0,15.0,-30.5,-33.1,https://status.exchange.coinbase.com/incidents/4vnp1v4cn28x
+bybit,delisting,ACA,2025-07-15T10:52Z,exchange,binance,0.0286,-0.3,0.3,-2.4,4.2,8.7,3.1,https://announcements.bybit.com/en-US/article/delisting-of-aca-dice-karate-mlk-rain-seor-and-wlkn-blt85a6c5a533e6488b/
+bybit,delisting,MLK,2025-07-15T10:52Z,exchange,kucoin,0.16322,0.7,0.7,0.3,1.0,10.6,0.2,https://announcements.bybit.com/en-US/article/delisting-of-aca-dice-karate-mlk-rain-seor-and-wlkn-blt85a6c5a533e6488b/
+coinbase,listing,ERA,2025-07-17T16:55Z,exchange's status page,binance,1.8428,-10.7,-0.2,-13.6,-23.8,-26.2,-48.6,https://status.exchange.coinbase.com/incidents/hmlfty08j9n2
+bybit,delisting,TST,2025-07-18T10:01Z,exchange,binance,0.04266,-0.5,0.8,0.6,-3.8,-8.2,-26.9,https://announcements.bybit.com/en-US/article/delisting-of-tst-5ire-aptr-ertha-gummy-and-pip-bltea9aba0eca2f4638/
+bybit,delisting,5IRE,2025-07-18T10:01Z,exchange,bybit,0.001029,-2.2,0.3,-28.2,-34.3,,,https://announcements.bybit.com/en-US/article/delisting-of-tst-5ire-aptr-ertha-gummy-and-pip-bltea9aba0eca2f4638/
+bybit,delisting,APTR,2025-07-18T10:01Z,exchange,bybit,0.000863,0.2,0.8,-22.9,-31.3,,,https://announcements.bybit.com/en-US/article/delisting-of-tst-5ire-aptr-ertha-gummy-and-pip-bltea9aba0eca2f4638/
+bybit,delisting,ERTHA,2025-07-18T10:01Z,exchange,bybit,0.0005075,1.1,1.5,-14.3,-20.1,,,https://announcements.bybit.com/en-US/article/delisting-of-tst-5ire-aptr-ertha-gummy-and-pip-bltea9aba0eca2f4638/
+bybit,delisting,GUMMY,2025-07-18T10:01Z,exchange,bybit,0.00139,0.0,4.5,-3.5,-8.1,,,https://announcements.bybit.com/en-US/article/delisting-of-tst-5ire-aptr-ertha-gummy-and-pip-bltea9aba0eca2f4638/
+bybit,delisting,PIP,2025-07-18T10:01Z,exchange,bybit,0.001416,-3.6,0.8,-4.3,-3.7,,,https://announcements.bybit.com/en-US/article/delisting-of-tst-5ire-aptr-ertha-gummy-and-pip-bltea9aba0eca2f4638/
+coinbase,listing,JITOSOL,2025-07-23T15:59Z,exchange's status page,okx,233.79,0.2,0.7,-1.8,-1.8,-6.5,1.6,https://status.exchange.coinbase.com/incidents/fd3bp3b14jrj
+coinbase,listing,MPLX,2025-07-23T15:59Z,exchange's status page,bybit,0.15803,4.4,20.2,0.7,9.0,9.1,17.9,https://status.exchange.coinbase.com/incidents/fd3bp3b14jrj
+coinbase,listing,TREE,2025-07-29T18:41Z,exchange's status page,binance,0.6514,8.4,11.0,5.3,-19.1,-36.4,-39.8,https://status.exchange.coinbase.com/incidents/rz2f4khnpxth
+coinbase,listing,BIO,2025-07-30T16:27Z,exchange's status page,binance,0.0727,2.9,4.4,-1.8,-8.0,-17.1,123.9,https://status.exchange.coinbase.com/incidents/fm9mymrs3xvy
+bybit,delisting,RPK,2025-08-01T08:00Z,exchange,bybit,0.0008861,-5.7,1.5,-7.4,-13.1,,,https://announcements.bybit.com/en-US/article/delisting-of-rpk-aeg-ego-and-luce-blt054136ac63dc6f6b/
+bybit,delisting,AEG,2025-08-01T08:00Z,exchange,bybit,0.001346,-4.5,0.7,-3.3,-15.3,,,https://announcements.bybit.com/en-US/article/delisting-of-rpk-aeg-ego-and-luce-blt054136ac63dc6f6b/
+bybit,delisting,EGO,2025-08-01T08:00Z,exchange,bybit,0.003347,-2.2,14.1,1.5,1.7,,,https://announcements.bybit.com/en-US/article/delisting-of-rpk-aeg-ego-and-luce-blt054136ac63dc6f6b/
+bybit,delisting,LUCE,2025-08-01T08:00Z,exchange,bybit,0.003673,-0.7,0.9,-5.1,-15.5,,,https://announcements.bybit.com/en-US/article/delisting-of-rpk-aeg-ego-and-luce-blt054136ac63dc6f6b/
+coinbase,listing,EUL,2025-08-05T16:03Z,exchange's status page,kucoin,10.913,2.4,19.9,2.5,2.9,11.8,-14.9,https://status.exchange.coinbase.com/incidents/8f59yjqfnr3z
+coinbase,listing,TOWNS,2025-08-05T16:49Z,exchange's status page,binance,0.0388,3.1,6.1,-3.3,-12.7,-16.5,-42.0,https://status.exchange.coinbase.com/incidents/tmt50wlrkz0h
+bybit,delisting,CHRP,2025-08-08T08:00Z,exchange,bybit,0.001467,-0.5,1.2,0.3,-17.7,,,https://announcements.bybit.com/en-US/article/delisting-of-chrp-caps-fmc-and-fmb-blt8e22079aa8bee348/
+bybit,delisting,CAPS,2025-08-08T08:00Z,exchange,bybit,0.001548,-1.1,0.0,-1.0,-14.0,,,https://announcements.bybit.com/en-US/article/delisting-of-chrp-caps-fmc-and-fmb-blt8e22079aa8bee348/
+bybit,delisting,FMC,2025-08-08T08:00Z,exchange,bybit,0.000278,-2.7,1.0,-1.5,-56.4,,,https://announcements.bybit.com/en-US/article/delisting-of-chrp-caps-fmc-and-fmb-blt8e22079aa8bee348/
+bybit,delisting,FMB,2025-08-08T08:00Z,exchange,bybit,0.003024,-0.3,1.1,-1.5,-48.7,,,https://announcements.bybit.com/en-US/article/delisting-of-chrp-caps-fmc-and-fmb-blt8e22079aa8bee348/
+coinbase,listing,WCT,2025-08-13T20:02Z,exchange's status page,binance,0.3483,2.7,8.1,0.4,-6.7,-10.0,-10.2,https://status.exchange.coinbase.com/incidents/xsx7qsnjf230
+bybit,delisting,TGT,2025-08-15T10:00Z,exchange,bybit,0.00475,-2.9,0.0,-3.8,-9.3,,,https://announcements.bybit.com/en-US/article/delisting-of-tgt-gst-nlk-and-fire-blt5dd134cbb77aa21f/
+bybit,delisting,GST,2025-08-15T10:00Z,exchange,bybit,0.005923,-2.3,0.3,-1.9,-1.9,,,https://announcements.bybit.com/en-US/article/delisting-of-tgt-gst-nlk-and-fire-blt5dd134cbb77aa21f/
+bybit,delisting,NLK,2025-08-15T10:00Z,exchange,bybit,0.002498,-3.5,1.1,-16.7,-23.5,,,https://announcements.bybit.com/en-US/article/delisting-of-tgt-gst-nlk-and-fire-blt5dd134cbb77aa21f/
+bybit,delisting,FIRE,2025-08-15T10:00Z,exchange,bybit,0.00922,-3.8,0.0,-2.6,-20.9,,,https://announcements.bybit.com/en-US/article/delisting-of-tgt-gst-nlk-and-fire-blt5dd134cbb77aa21f/
+coinbase,listing,USELESS,2025-08-19T15:50Z,exchange's status page,kucoin,0.26539,4.2,6.5,0.9,11.6,-17.1,-9.2,https://status.exchange.coinbase.com/incidents/8k620gy9vv78
+coinbase,listing,SAPIEN,2025-08-20T18:34Z,exchange's status page,kucoin,0.14053,16.0,27.6,16.2,42.7,5.9,70.7,https://status.exchange.coinbase.com/incidents/kknfpgn0n5sr
+bybit,delisting,MAK,2025-08-22T08:30Z,exchange,bybit,0.008046,-0.7,0.0,-4.7,-4.6,,,https://announcements.bybit.com/en-US/article/delisting-of-mak-mnry-smile-gene-star-mstar-galaxis-exvg-cats-aark-and-aprs-blt4198691a8184eecd/
+bybit,delisting,MNRY,2025-08-22T08:30Z,exchange,bybit,0.003445,-4.2,0.6,-1.5,-14.7,,,https://announcements.bybit.com/en-US/article/delisting-of-mak-mnry-smile-gene-star-mstar-galaxis-exvg-cats-aark-and-aprs-blt4198691a8184eecd/
+bybit,delisting,SMILE,2025-08-22T08:30Z,exchange,bybit,0.014659,-18.8,-1.1,-11.0,-2.5,,,https://announcements.bybit.com/en-US/article/delisting-of-mak-mnry-smile-gene-star-mstar-galaxis-exvg-cats-aark-and-aprs-blt4198691a8184eecd/
+bybit,delisting,GENE,2025-08-22T08:30Z,exchange,bybit,0.03549,-6.9,0.0,-27.3,-33.6,,,https://announcements.bybit.com/en-US/article/delisting-of-mak-mnry-smile-gene-star-mstar-galaxis-exvg-cats-aark-and-aprs-blt4198691a8184eecd/
+bybit,delisting,STAR,2025-08-22T08:30Z,exchange,bybit,0.005579,-2.8,-0.1,-7.9,-28.2,,,https://announcements.bybit.com/en-US/article/delisting-of-mak-mnry-smile-gene-star-mstar-galaxis-exvg-cats-aark-and-aprs-blt4198691a8184eecd/
+bybit,delisting,MSTAR,2025-08-22T08:30Z,exchange,bybit,0.001985,-3.9,-1.9,-21.7,-34.7,,,https://announcements.bybit.com/en-US/article/delisting-of-mak-mnry-smile-gene-star-mstar-galaxis-exvg-cats-aark-and-aprs-blt4198691a8184eecd/
+bybit,delisting,GALAXIS,2025-08-22T08:30Z,exchange,bybit,0.0002913,-1.1,0.0,-5.1,-12.8,,,https://announcements.bybit.com/en-US/article/delisting-of-mak-mnry-smile-gene-star-mstar-galaxis-exvg-cats-aark-and-aprs-blt4198691a8184eecd/
+bybit,delisting,EXVG,2025-08-22T08:30Z,exchange,bybit,0.002395,-1.2,0.6,-3.7,-19.4,,,https://announcements.bybit.com/en-US/article/delisting-of-mak-mnry-smile-gene-star-mstar-galaxis-exvg-cats-aark-and-aprs-blt4198691a8184eecd/
+bybit,delisting,CATS,2025-08-22T08:30Z,exchange,bybit,2.301e-06,-1.0,0.1,-4.1,-0.5,,,https://announcements.bybit.com/en-US/article/delisting-of-mak-mnry-smile-gene-star-mstar-galaxis-exvg-cats-aark-and-aprs-blt4198691a8184eecd/
+bybit,delisting,AARK,2025-08-22T08:30Z,exchange,bybit,0.000916,-15.8,-1.3,-18.0,-32.2,,,https://announcements.bybit.com/en-US/article/delisting-of-mak-mnry-smile-gene-star-mstar-galaxis-exvg-cats-aark-and-aprs-blt4198691a8184eecd/
+bybit,delisting,APRS,2025-08-22T08:30Z,exchange,bybit,0.007845,-0.8,0.0,-8.9,-19.9,,,https://announcements.bybit.com/en-US/article/delisting-of-mak-mnry-smile-gene-star-mstar-galaxis-exvg-cats-aark-and-aprs-blt4198691a8184eecd/
+coinbase,listing,WLFI,2025-09-01T13:10Z,exchange's status page,binance,0.2,49.8,63.7,35.1,15.0,4.9,0.4,https://status.exchange.coinbase.com/incidents/35tqd3rsnh16
+binance,delisting,BAKE,2025-09-03T03:05Z,exchange's Telegram post,binance,0.0804,-15.7,12.9,-17.5,-36.7,-41.2,,https://www.binance.com/en/support/announcement/b601f1d986ad403b8c667dd0ca17e2e7
+binance,delisting,HIFI,2025-09-03T03:05Z,exchange's Telegram post,binance,0.0916,-3.1,28.3,-6.8,-30.0,-32.0,,https://www.binance.com/en/support/announcement/b601f1d986ad403b8c667dd0ca17e2e7
+binance,delisting,SLF,2025-09-03T03:05Z,exchange's Telegram post,binance,0.0527,-12.0,11.4,-20.9,-35.1,-45.5,,https://www.binance.com/en/support/announcement/b601f1d986ad403b8c667dd0ca17e2e7
+bybit,listing,WLFI,2025-09-03T10:52Z,exchange,binance,0.2287,0.2,0.8,-0.2,-20.1,-8.8,-11.7,https://announcements.bybit.com/en-US/article/bybit-to-list-world-liberty-financial-wlfi-on-spot-blt2e9d1b146b345fbb/
+coinbase,listing,AWE,2025-09-03T16:00Z,exchange's status page,binance,0.05099,3.1,5.7,3.1,-3.7,3.8,90.8,https://status.exchange.coinbase.com/incidents/52p44lwkpdxw
+bybit,delisting,NUTS,2025-09-04T08:30Z,exchange,bybit,0.001464,-0.1,0.6,0.3,-2.7,,,https://announcements.bybit.com/en-US/article/delisting-of-nuts-and-xar-blte378b62a193e765b/
+bybit,delisting,XAR,2025-09-04T08:30Z,exchange,bybit,0.002408,-8.6,16.2,-11.1,-17.4,,,https://announcements.bybit.com/en-US/article/delisting-of-nuts-and-xar-blte378b62a193e765b/
+bybit,listing,PROVE,2025-09-07T13:30Z,exchange,binance,0.8968,0.8,1.2,-0.8,-0.1,3.7,-11.1,https://announcements.bybit.com/en-US/article/bybit-to-list-succinct-prove-on-spot-bltcca9e6f53f1118ab/
+coinbase,listing,SPX,2025-09-08T17:18Z,exchange's status page,bybit,1.3255,4.0,6.7,-1.1,2.5,-5.2,20.4,https://status.exchange.coinbase.com/incidents/hfnw51jqxyzg
+coinbase,listing,FLOCK,2025-09-08T17:18Z,exchange's status page,bybit,0.26614,6.9,13.7,9.0,53.1,32.3,5.1,https://status.exchange.coinbase.com/incidents/hfnw51jqxyzg
+coinbase,listing,AVNT,2025-09-09T16:27Z,exchange's status page,bybit,0.19218,2.6,27.8,20.1,86.3,374.4,324.2,https://status.exchange.coinbase.com/incidents/xbgv5gk5c50d
+coinbase,listing,KMNO,2025-09-10T16:03Z,exchange's status page,binance,0.05792,2.9,5.7,1.0,1.4,26.1,18.4,https://status.exchange.coinbase.com/incidents/1x72cb5b7hvj
+coinbase,listing,DOLO,2025-09-10T16:03Z,exchange's status page,binance,0.1812,0.7,7.9,-0.6,-5.2,-13.0,-46.7,https://status.exchange.coinbase.com/incidents/1x72cb5b7hvj
+coinbase,listing,LAYER,2025-09-10T16:34Z,exchange's status page,binance,0.5373,4.7,7.0,3.6,1.3,-4.1,-30.3,https://status.exchange.coinbase.com/incidents/kc4k89k6glmc
+binance,listing,PUMP,2025-09-11T11:41Z,exchange's Telegram post,okx,0.005622,1.2,4.1,0.5,8.1,41.8,-27.9,https://www.binance.com/en/support/announcement/detail/94ab969a74a8480799d03934b4720411
+bybit,listing,HOLO,2025-09-11T13:42Z,exchange,binance,0.524,-1.9,1.1,-4.1,-16.8,-26.3,-74.4,https://announcements.bybit.com/en-US/article/bybit-to-list-holoworld-holo-on-spot--blt9cdf831364ce9734/
+binance,listing,AVNT,2025-09-15T04:10Z,exchange's Telegram post,bybit,0.88913,8.6,34.8,17.6,24.2,155.3,-31.3,https://www.binance.com/en/support/announcement/detail/50ff03bc1d94471181887c43b930d3f0
+coinbase,listing,ZKC,2025-09-15T17:34Z,exchange's status page,binance,0.8713,3.6,9.0,6.6,-12.6,-24.3,-78.5,https://status.exchange.coinbase.com/incidents/sy12pxwy13p8
+coinbase,listing,BARD,2025-09-18T15:57Z,exchange's status page,binance,1.0404,3.2,5.7,2.6,-10.4,-0.5,-40.5,https://status.exchange.coinbase.com/incidents/dkqym3wm9d4n
+bybit,delisting,DOP1,2025-09-19T08:30Z,exchange,bybit,0.0003562,-13.0,0.3,-12.9,-14.8,-8.6,,https://announcements.bybit.com/en-US/article/delisting-of-dop1-blt6e618d08c294a490/
+bybit,listing,0G,2025-09-23T09:49Z,exchange,binance,5.735,0.7,3.6,1.5,-8.9,-53.2,-68.9,https://announcements.bybit.com/en-US/article/bybit-to-list-0g-0g-on-spot-blt1df525d98542c109/
+coinbase,listing,CFG,2025-09-24T15:56Z,exchange's status page,okx,0.272,4.0,12.0,4.6,3.2,19.0,-26.4,https://status.exchange.coinbase.com/incidents/rfp77vh1sfh8
+coinbase,listing,TROLL,2025-09-24T15:56Z,exchange's status page,kucoin,0.13524,7.6,15.8,5.5,-6.5,11.4,-38.2,https://status.exchange.coinbase.com/incidents/rfp77vh1sfh8
+coinbase,listing,XAN,2025-09-29T18:38Z,exchange's status page,bybit,0.21977,5.6,8.8,1.5,-50.8,-53.2,-82.3,https://status.exchange.coinbase.com/incidents/8bvdcr5qfdn8
+bybit,listing,ZKC,2025-09-30T12:22Z,exchange,binance,0.439,0.6,1.0,-0.2,1.2,-27.0,-50.7,https://announcements.bybit.com/en-US/article/bybit-to-list-zero-knowledge-coin-zkc-on-spot--bltebc09285c32a6d0e/
+bybit,delisting,VELAR,2025-09-30T12:40Z,exchange,bybit,0.00191,-3.0,0.6,-13.6,-17.7,,,https://announcements.bybit.com/en-US/article/delisting-of-velar-elix-pbux-omg-agla-xzk-and-stg-bltd79ad3ae0e6901f9/
+bybit,delisting,ELIX,2025-09-30T12:40Z,exchange,bybit,0.003961,-11.0,-4.5,-20.0,-24.4,,,https://announcements.bybit.com/en-US/article/delisting-of-velar-elix-pbux-omg-agla-xzk-and-stg-bltd79ad3ae0e6901f9/
+bybit,delisting,PBUX,2025-09-30T12:40Z,exchange,bybit,0.001127,-1.3,0.8,-8.6,-14.9,,,https://announcements.bybit.com/en-US/article/delisting-of-velar-elix-pbux-omg-agla-xzk-and-stg-bltd79ad3ae0e6901f9/
+bybit,delisting,OMG,2025-09-30T12:40Z,exchange,bybit,0.1511,-0.1,0.1,-1.8,1.9,,,https://announcements.bybit.com/en-US/article/delisting-of-velar-elix-pbux-omg-agla-xzk-and-stg-bltd79ad3ae0e6901f9/
+bybit,delisting,AGLA,2025-09-30T12:40Z,exchange,bybit,0.000169,-3.7,0.0,-23.9,-16.9,,,https://announcements.bybit.com/en-US/article/delisting-of-velar-elix-pbux-omg-agla-xzk-and-stg-bltd79ad3ae0e6901f9/
+bybit,delisting,XZK,2025-09-30T12:40Z,exchange,bybit,0.002409,-0.1,0.2,-25.6,-16.1,,,https://announcements.bybit.com/en-US/article/delisting-of-velar-elix-pbux-omg-agla-xzk-and-stg-bltd79ad3ae0e6901f9/
+bybit,delisting,STG,2025-09-30T12:40Z,exchange,binance,0.1803,-0.9,-0.1,-2.2,-1.4,21.2,-21.4,https://announcements.bybit.com/en-US/article/delisting-of-velar-elix-pbux-omg-agla-xzk-and-stg-bltd79ad3ae0e6901f9/
+bybit,delisting,NEIRO,2025-10-03T12:02Z,exchange,binance,0.00028336,-0.4,0.4,-0.4,1.3,-3.8,-33.8,https://announcements.bybit.com/en-US/article/delisting-of-neiro-bltf2e17f97ff0cfd2f/
+binance,listing,ASTER,2025-10-06T07:54Z,exchange's Telegram post,bybit,1.8903,7.1,10.3,9.4,5.5,-18.0,-44.4,https://www.binance.com/en/support/announcement/ff209dd797b2418198c312a1a266e73a
+coinbase,listing,LINEA,2025-10-08T16:16Z,exchange's status page,binance,0.02609,0.7,2.5,2.1,-4.0,-25.7,-53.8,https://status.exchange.coinbase.com/incidents/kt8z2kz1jk9d
+bybit,delisting,PFVS,2025-10-10T08:00Z,exchange,bybit,0.003543,-3.9,0.0,-4.2,64.8,,,https://announcements.bybit.com/en-US/article/delisting-of-pfvs-bbq-and-mix-blt625269f76a5f3e4f/
+bybit,delisting,BBQ,2025-10-10T08:00Z,exchange,bybit,0.000932,0.0,0.9,-0.2,-32.5,,,https://announcements.bybit.com/en-US/article/delisting-of-pfvs-bbq-and-mix-blt625269f76a5f3e4f/
+bybit,delisting,MIX,2025-10-10T08:00Z,exchange,bybit,6.17e-05,0.3,2.3,-5.2,-59.0,,,https://announcements.bybit.com/en-US/article/delisting-of-pfvs-bbq-and-mix-blt625269f76a5f3e4f/
+coinbase,listing,2Z,2025-10-15T15:52Z,exchange's status page,binance,0.26786,0.2,2.1,-1.1,-5.4,-10.5,-41.1,https://status.exchange.coinbase.com/incidents/4dq188h8s213
+coinbase,listing,YB,2025-10-15T16:06Z,exchange's status page,binance,0.652,7.0,20.3,11.6,-19.9,-36.4,-36.3,https://status.exchange.coinbase.com/incidents/8rx152j03ch1
+coinbase,listing,RECALL,2025-10-15T17:55Z,exchange's status page,bybit,0.5727,8.8,11.6,6.0,-42.1,-36.1,-74.0,https://status.exchange.coinbase.com/incidents/b376j4s0njrl
+coinbase,listing,DBR,2025-10-28T16:51Z,exchange's status page,bybit,0.02944,0.7,5.1,4.3,28.9,-3.1,-32.1,https://status.exchange.coinbase.com/incidents/y2sqlvg548vk
+coinbase,delisting,MASK,2025-10-28T20:07Z,exchange's status page,binance,0.857,-0.4,0.1,-0.9,0.9,-15.1,-11.1,https://status.exchange.coinbase.com/incidents/dj260dmvp50p
+coinbase,delisting,MINA,2025-10-28T20:07Z,exchange's status page,binance,0.1035,-0.5,0.1,-2.0,-2.2,30.0,7.1,https://status.exchange.coinbase.com/incidents/dj260dmvp50p
+coinbase,delisting,GMT,2025-10-28T20:07Z,exchange's status page,binance,0.02695,-0.6,0.1,-2.0,-0.8,-21.0,-27.6,https://status.exchange.coinbase.com/incidents/dj260dmvp50p
+coinbase,delisting,AXS,2025-10-28T20:07Z,exchange's status page,binance,1.552,-0.6,0.1,-1.6,0.3,-25.2,-24.2,https://status.exchange.coinbase.com/incidents/dj260dmvp50p
+coinbase,delisting,SNX,2025-10-28T20:07Z,exchange's status page,binance,1.121,-0.4,0.6,-0.7,2.9,-25.5,-47.9,https://status.exchange.coinbase.com/incidents/dj260dmvp50p
+binance,delisting,FLM,2025-10-29T03:05Z,exchange's Telegram post,binance,0.0198,28.8,69.2,31.8,-3.0,6.6,,https://www.binance.com/en/support/announcement/detail/a6c810fc36424548917e146dbe21469a
+binance,delisting,KDA,2025-10-29T03:05Z,exchange's Telegram post,binance,0.0643,-2.0,5.8,-3.6,-28.9,-44.2,,https://www.binance.com/en/support/announcement/detail/a6c810fc36424548917e146dbe21469a
+binance,delisting,PERP,2025-10-29T03:05Z,exchange's Telegram post,binance,0.2191,-3.1,5.8,-9.6,-14.1,-36.2,,https://www.binance.com/en/support/announcement/detail/a6c810fc36424548917e146dbe21469a
+coinbase,listing,KITE,2025-11-03T16:59Z,exchange's status page,binance,0.0793,-0.3,1.6,-1.9,-13.5,6.1,24.0,https://status.exchange.coinbase.com/incidents/z33nqs3tp6m2
+coinbase,listing,TRUST,2025-11-05T17:04Z,exchange's status page,kucoin,0.23325,1.4,10.5,0.6,-21.8,-25.5,-37.1,https://status.exchange.coinbase.com/incidents/rd68mz8hfv1k
+bybit,delisting,GALFT,2025-11-07T09:23Z,exchange,okx,1.197,-0.2,0.0,-0.7,1.1,-0.7,-2.4,https://announcements.bybit.com/en-US/article/delisting-of-galft-pixfi-paws-b3tr-sand-and-mana-blt5d720909c87c94d4/
+bybit,delisting,SAND,2025-11-07T09:23Z,exchange,binance,0.1884,-0.5,0.9,-0.4,8.0,-1.6,-25.0,https://announcements.bybit.com/en-US/article/delisting-of-galft-pixfi-paws-b3tr-sand-and-mana-blt5d720909c87c94d4/
+bybit,delisting,MANA,2025-11-07T09:23Z,exchange,binance,0.2192,-0.8,0.6,-1.5,7.1,-4.5,-30.6,https://announcements.bybit.com/en-US/article/delisting-of-galft-pixfi-paws-b3tr-sand-and-mana-blt5d720909c87c94d4/
+bybit,delisting,XEC,2025-11-11T09:53Z,exchange,binance,1.485e-05,-0.4,0.4,0.1,-1.1,-15.1,-22.4,https://announcements.bybit.com/en-US/article/delisting-of-xec-ort-and-mv-blt6c28dcdf456adce9/
+bybit,delisting,ORT,2025-11-11T09:53Z,exchange,bybit,0.000747,-4.8,-2.3,-3.3,-26.0,,,https://announcements.bybit.com/en-US/article/delisting-of-xec-ort-and-mv-blt6c28dcdf456adce9/
+bybit,delisting,MV,2025-11-11T09:53Z,exchange,bybit,0.005006,-1.6,0.2,0.0,-9.9,,,https://announcements.bybit.com/en-US/article/delisting-of-xec-ort-and-mv-blt6c28dcdf456adce9/
+coinbase,listing,ALLO,2025-11-11T18:37Z,exchange's status page,binance,0.6021,0.4,7.1,0.1,-38.8,-69.5,-77.8,https://status.exchange.coinbase.com/incidents/14gxdclk7ybb
+coinbase,listing,NOM,2025-11-12T19:37Z,exchange's status page,binance,0.01374,1.9,7.7,5.5,-3.9,-19.9,-37.0,https://status.exchange.coinbase.com/incidents/mpwdd4p91yg2
+binance,listing,MET,2025-11-13T10:05Z,exchange's Telegram post,okx,0.472,6.9,14.4,2.9,3.3,-22.1,-45.3,https://www.binance.com/en/support/announcement/detail/fd835b4cd95f4af89c461070994e684d
+bybit,delisting,MYRIA,2025-11-17T06:24Z,exchange,bybit,0.0002532,6.8,13.5,-14.0,-36.0,,,https://announcements.bybit.com/en-US/article/delisting-of-myria-g3-mdao-and-elde-blt60afc3c5c879afb6/
+bybit,delisting,G3,2025-11-17T06:24Z,exchange,bybit,0.002396,0.0,0.3,0.0,-28.3,,,https://announcements.bybit.com/en-US/article/delisting-of-myria-g3-mdao-and-elde-blt60afc3c5c879afb6/
+bybit,delisting,MDAO,2025-11-17T06:24Z,exchange,bybit,0.01044,-1.4,7.9,-0.8,3.8,,,https://announcements.bybit.com/en-US/article/delisting-of-myria-g3-mdao-and-elde-blt60afc3c5c879afb6/
+bybit,delisting,ELDE,2025-11-17T06:24Z,exchange,bybit,0.003071,-2.6,5.6,-9.3,-7.0,,,https://announcements.bybit.com/en-US/article/delisting-of-myria-g3-mdao-and-elde-blt60afc3c5c879afb6/
+coinbase,listing,TON,2025-11-17T19:36Z,exchange's status page,binance,1.733,0.4,1.8,0.5,5.4,-9.8,-15.5,https://status.exchange.coinbase.com/incidents/yfm8c1qzq9gn
+coinbase,listing,ASTER,2025-11-19T20:13Z,exchange's status page,binance,1.275,0.5,1.7,1.2,-7.8,-14.4,-43.5,https://status.exchange.coinbase.com/incidents/bsxlwrs2khb1
+bybit,delisting,SHRAP,2025-11-24T08:00Z,exchange,bybit,0.001855,0.5,1.7,-2.0,-9.2,,,https://announcements.bybit.com/en-US/article/delisting-of-shrap-and-looks-blt4ca2faec3a7acddb/
+bybit,delisting,LOOKS,2025-11-24T08:00Z,exchange,bybit,0.002038,-0.5,2.2,1.2,-1.8,,,https://announcements.bybit.com/en-US/article/delisting-of-shrap-and-looks-blt4ca2faec3a7acddb/
+coinbase,listing,FLUID,2025-11-24T16:54Z,exchange's status page,okx,3.149,1.1,4.3,2.4,3.8,-14.4,-20.2,https://status.exchange.coinbase.com/incidents/st752rlgjfrk
+coinbase,listing,WMTX,2025-11-24T16:54Z,exchange's status page,kucoin,0.1007,3.6,3.9,1.8,2.5,-17.9,-44.8,https://status.exchange.coinbase.com/incidents/st752rlgjfrk
+coinbase,listing,IRYS,2025-11-25T16:54Z,exchange's status page,kucoin,0.02276,17.2,29.0,11.7,90.0,37.3,37.0,https://status.exchange.coinbase.com/incidents/19xsl5qjc610
+coinbase,listing,XPL,2025-12-01T20:49Z,exchange's status page,binance,0.177,1.6,3.1,1.7,4.2,-7.0,-8.6,https://status.exchange.coinbase.com/incidents/0dr2pm1yt4vd
+bybit,delisting,ASRR,2025-12-02T08:00Z,exchange,bybit,0.02321,0.0,0.1,-1.0,3.9,2.6,,https://announcements.bybit.com/en-US/article/delisting-of-asrr-and-jeff-blt4cf3cb4d481e23d4/
+bybit,delisting,JEFF,2025-12-02T08:00Z,exchange,bybit,0.001005,-0.2,0.3,0.1,-4.8,77.1,,https://announcements.bybit.com/en-US/article/delisting-of-asrr-and-jeff-blt4cf3cb4d481e23d4/
+binance,delisting,FIS,2025-12-03T06:36Z,exchange's Telegram post,binance,0.0412,2.4,12.9,-0.7,7.8,-33.5,,https://www.binance.com/en/support/announcement/detail/f958d031b39f46b1ab3947b1d53fa736
+binance,delisting,REI,2025-12-03T06:36Z,exchange's Telegram post,binance,0.00864,0.5,3.9,-4.3,-9.5,-31.5,,https://www.binance.com/en/support/announcement/detail/f958d031b39f46b1ab3947b1d53fa736
+binance,delisting,VOXEL,2025-12-03T06:36Z,exchange's Telegram post,binance,0.0265,7.2,14.3,3.4,20.8,-17.7,,https://www.binance.com/en/support/announcement/detail/f958d031b39f46b1ab3947b1d53fa736
+coinbase,listing,PLUME,2025-12-08T17:58Z,exchange's status page,binance,0.02048,3.2,5.8,3.4,8.7,-20.8,-10.5,https://status.exchange.coinbase.com/incidents/722738mgm58g
+coinbase,listing,HYPER,2025-12-09T16:56Z,exchange's status page,binance,0.1367,11.3,36.5,26.0,11.4,-2.3,-7.3,https://status.exchange.coinbase.com/incidents/0mz42jmmpgqb
+coinbase,listing,WET,2025-12-09T18:16Z,exchange's status page,okx,0.1473,8.1,14.9,5.2,97.1,38.4,17.2,https://status.exchange.coinbase.com/incidents/pjb5v6rgyvxk
+coinbase,delisting,ANKR,2025-12-12T17:41Z,exchange's status page,binance,0.00722,0.4,1.4,1.4,3.0,-11.6,-1.1,https://status.exchange.coinbase.com/incidents/0cjn7vyqmgsj
+coinbase,delisting,AXS,2025-12-12T17:41Z,exchange's status page,binance,0.989,0.5,1.6,1.5,2.2,-13.1,-2.3,https://status.exchange.coinbase.com/incidents/0cjn7vyqmgsj
+coinbase,delisting,LRC,2025-12-12T17:41Z,exchange's status page,binance,0.0569,-0.7,-0.4,-0.7,17.4,-0.7,-8.8,https://status.exchange.coinbase.com/incidents/0cjn7vyqmgsj
+coinbase,listing,BEAM,2025-12-15T16:55Z,exchange's status page,bybit,0.002885,1.7,5.0,-1.2,6.1,-2.8,14.7,https://status.exchange.coinbase.com/incidents/r7lf58s93yw3
+bybit,delisting,PELL,2025-12-16T07:34Z,exchange,bybit,0.000925,-0.9,0.0,-0.6,-18.4,-32.1,,https://announcements.bybit.com/en-US/article/delisting-of-pell-purse-and-trc-bltab7107fc2b654eb9/
+bybit,delisting,PURSE,2025-12-16T07:34Z,exchange,bybit,1.029e-05,0.0,0.0,0.0,-57.5,-61.1,,https://announcements.bybit.com/en-US/article/delisting-of-pell-purse-and-trc-bltab7107fc2b654eb9/
+bybit,delisting,TRC,2025-12-16T07:34Z,exchange,bybit,0.0001065,0.0,6.6,0.0,-81.8,-89.7,,https://announcements.bybit.com/en-US/article/delisting-of-pell-purse-and-trc-bltab7107fc2b654eb9/
+bybit,delisting,FRAG,2025-12-16T08:00Z,exchange,bybit,0.002455,0.4,0.9,0.6,-14.3,-24.4,,https://announcements.bybit.com/en-US/article/delisting-of-frag-bomb-ulti-and-trvl-blta0ba5c1cdd9270d2/
+bybit,delisting,BOMB,2025-12-16T08:00Z,exchange,bybit,0.0001324,-0.5,0.0,0.0,-36.8,-43.7,,https://announcements.bybit.com/en-US/article/delisting-of-frag-bomb-ulti-and-trvl-blta0ba5c1cdd9270d2/
+bybit,delisting,ULTI,2025-12-16T08:00Z,exchange,bybit,0.0004232,0.0,0.3,-11.1,-12.6,-20.9,,https://announcements.bybit.com/en-US/article/delisting-of-frag-bomb-ulti-and-trvl-blta0ba5c1cdd9270d2/
+bybit,delisting,TRVL,2025-12-16T08:00Z,exchange,bybit,0.001848,0.0,0.0,-0.4,-12.9,-36.6,,https://announcements.bybit.com/en-US/article/delisting-of-frag-bomb-ulti-and-trvl-blta0ba5c1cdd9270d2/
+coinbase,listing,THQ,2025-12-16T17:20Z,exchange's status page,kucoin,0.0754,8.8,33.7,24.0,-15.9,-10.5,-44.7,https://status.exchange.coinbase.com/incidents/ff3k3hv1p97h
+coinbase,listing,ZKP,2025-12-19T18:06Z,exchange's status page,bybit,0.12082,4.1,22.6,3.5,-26.5,24.4,9.4,https://status.exchange.coinbase.com/incidents/vqbwjnr9t8sp
+bybit,delisting,TURBOS,2025-12-23T08:00Z,exchange,bybit,0.0001859,-1.6,3.4,-2.0,-8.1,-25.4,,https://announcements.bybit.com/en-US/article/delisting-of-turbos-ladys-sidus-and-pineye-bltf54d14adf6cd7eb2/
+bybit,delisting,LADYS,2025-12-23T08:00Z,exchange,bybit,9.75e-09,0.4,1.7,1.2,-1.9,-18.8,,https://announcements.bybit.com/en-US/article/delisting-of-turbos-ladys-sidus-and-pineye-bltf54d14adf6cd7eb2/
+bybit,delisting,SIDUS,2025-12-23T08:00Z,exchange,bybit,8.87e-05,0.0,0.1,0.1,-0.7,-18.2,,https://announcements.bybit.com/en-US/article/delisting-of-turbos-ladys-sidus-and-pineye-bltf54d14adf6cd7eb2/
+bybit,delisting,PINEYE,2025-12-23T08:00Z,exchange,bybit,7.88e-05,1.0,1.5,1.5,-23.0,-81.5,,https://announcements.bybit.com/en-US/article/delisting-of-turbos-ladys-sidus-and-pineye-bltf54d14adf6cd7eb2/
+bybit,delisting,ELX,2025-12-31T09:03Z,exchange,bybit,0.00494,-0.4,0.2,-4.3,-19.6,,,https://announcements.bybit.com/en-US/article/delisting-of-elx-odos-and-dmail-blt48a30406634d5896/
+bybit,delisting,ODOS,2025-12-31T09:03Z,exchange,bybit,0.002122,-0.5,0.2,-0.2,-1.1,,,https://announcements.bybit.com/en-US/article/delisting-of-elx-odos-and-dmail-blt48a30406634d5896/
+bybit,delisting,DMAIL,2025-12-31T09:03Z,exchange,bybit,0.00258,-1.4,1.2,-3.8,-20.3,,,https://announcements.bybit.com/en-US/article/delisting-of-elx-odos-and-dmail-blt48a30406634d5896/
+bybit,delisting,LL,2026-01-06T08:00Z,exchange,bybit,0.006412,0.6,2.8,2.1,-10.9,,,https://announcements.bybit.com/en-US/article/delisting-of-ll-shards-sqr-zkl-ztx-and-kasta-blt830692960ec5fed3/
+bybit,delisting,SHARDS,2026-01-06T08:00Z,exchange,bybit,0.000224,-1.8,6.7,2.2,-8.9,,,https://announcements.bybit.com/en-US/article/delisting-of-ll-shards-sqr-zkl-ztx-and-kasta-blt830692960ec5fed3/
+bybit,delisting,SQR,2026-01-06T08:00Z,exchange,bybit,0.001009,1.0,1.0,1.0,-4.6,,,https://announcements.bybit.com/en-US/article/delisting-of-ll-shards-sqr-zkl-ztx-and-kasta-blt830692960ec5fed3/
+bybit,delisting,ZKL,2026-01-06T08:00Z,exchange,bybit,0.003665,0.0,0.1,-0.3,-2.5,,,https://announcements.bybit.com/en-US/article/delisting-of-ll-shards-sqr-zkl-ztx-and-kasta-blt830692960ec5fed3/
+bybit,delisting,ZTX,2026-01-06T08:00Z,exchange,bybit,0.0005313,-0.8,1.9,-1.3,-0.1,,,https://announcements.bybit.com/en-US/article/delisting-of-ll-shards-sqr-zkl-ztx-and-kasta-blt830692960ec5fed3/
+bybit,delisting,KASTA,2026-01-06T08:00Z,exchange,bybit,0.002392,5.0,6.2,4.7,-21.7,,,https://announcements.bybit.com/en-US/article/delisting-of-ll-shards-sqr-zkl-ztx-and-kasta-blt830692960ec5fed3/
+coinbase,listing,BREV,2026-01-06T19:41Z,exchange's status page,binance,0.343,0.4,3.4,1.7,31.2,-1.4,-62.3,https://status.exchange.coinbase.com/incidents/kyt83d1l0cmw
+coinbase,delisting,FLOW,2026-01-06T22:02Z,exchange's status page,binance,0.093,0.0,0.0,-1.1,-1.1,-7.5,-57.1,https://status.exchange.coinbase.com/incidents/y2v60c23p01h
+coinbase,delisting,MANA,2026-01-06T22:02Z,exchange's status page,binance,0.1465,0.3,0.8,-0.3,-4.7,-0.1,-36.9,https://status.exchange.coinbase.com/incidents/y2v60c23p01h
+binance,listing,ZKP,2026-01-07T10:48Z,exchange's Telegram post,bybit,0.11794,30.8,54.1,44.1,49.6,19.5,-31.8,https://www.binance.com/en/support/announcement/detail/51881f9d018242ce80bed6ce015de2a7
+coinbase,listing,RAY,2026-01-13T21:07Z,exchange's status page,binance,1.184,1.8,3.1,2.4,4.8,-16.5,-50.9,https://status.exchange.coinbase.com/incidents/p1gts3njhpfw
+bybit,delisting,MEMEFI,2026-01-14T11:19Z,exchange,bybit,0.0006492,0.0,0.1,-0.3,5.7,,,https://announcements.bybit.com/en-US/article/delisting-of-memefi-raca-art-spec-xcad-and-myro-bltdbb463725cd37abc/
+bybit,delisting,RACA,2026-01-14T11:19Z,exchange,bybit,2.507e-05,-0.3,2.8,2.5,-2.0,,,https://announcements.bybit.com/en-US/article/delisting-of-memefi-raca-art-spec-xcad-and-myro-bltdbb463725cd37abc/
+bybit,delisting,ART,2026-01-14T11:19Z,exchange,bybit,0.000523,0.0,0.0,0.0,0.5,,,https://announcements.bybit.com/en-US/article/delisting-of-memefi-raca-art-spec-xcad-and-myro-bltdbb463725cd37abc/
+bybit,delisting,SPEC,2026-01-14T11:19Z,exchange,bybit,0.1044,-0.4,0.0,-0.5,-0.9,,,https://announcements.bybit.com/en-US/article/delisting-of-memefi-raca-art-spec-xcad-and-myro-bltdbb463725cd37abc/
+bybit,delisting,XCAD,2026-01-14T11:19Z,exchange,bybit,0.004232,0.9,1.6,-0.0,-1.5,,,https://announcements.bybit.com/en-US/article/delisting-of-memefi-raca-art-spec-xcad-and-myro-bltdbb463725cd37abc/
+bybit,delisting,MYRO,2026-01-14T11:19Z,exchange,bybit,0.006832,0.4,1.1,-2.7,-6.8,,,https://announcements.bybit.com/en-US/article/delisting-of-memefi-raca-art-spec-xcad-and-myro-bltdbb463725cd37abc/
+coinbase,listing,ELSA,2026-01-20T16:51Z,exchange's status page,bybit,0.1409,4.2,6.1,-9.6,-5.5,-16.9,-49.3,https://status.exchange.coinbase.com/incidents/ntykbdftkljd
+coinbase,listing,SKR,2026-01-21T14:30Z,exchange's status page,bybit,0.012658,-6.1,4.5,-7.0,306.2,70.5,58.9,https://status.exchange.coinbase.com/incidents/0xstl181kxyj
+coinbase,listing,IMU,2026-01-22T14:19Z,exchange's status page,bybit,0.011581,-1.3,5.0,-8.2,-10.8,-44.3,-62.9,https://status.exchange.coinbase.com/incidents/h294gktpsg2c
+coinbase,listing,SENT,2026-01-22T14:40Z,exchange's status page,binance,0.02336,8.6,13.9,7.0,10.7,49.9,-1.8,https://status.exchange.coinbase.com/incidents/6v1j0dscrkfp
+coinbase,listing,FIGHT,2026-01-22T14:40Z,exchange's status page,bybit,0.022089,3.5,25.5,6.4,3.4,-17.8,-66.8,https://status.exchange.coinbase.com/incidents/6v1j0dscrkfp
+bybit,listing,PYBOBO,2026-01-26T04:00Z,exchange,kucoin,0.0008308,2.3,68.5,22.6,8.5,18.1,-3.0,https://announcements.bybit.com/en-US/article/bybit-to-list-capybobo-pybobo-on-spot-bltf4a711362a910b95/
+bybit,delisting,SERAPH,2026-01-26T14:32Z,exchange,bybit,0.00668,3.6,5.1,0.1,6.9,-1.5,,https://announcements.bybit.com/en-US/article/delisting-of-seraph-xo-pstake-and-masa-bltf108a74b1dd75696/
+bybit,delisting,XO,2026-01-26T14:32Z,exchange,bybit,0.0004087,0.0,1.2,-1.6,-2.2,2.7,,https://announcements.bybit.com/en-US/article/delisting-of-seraph-xo-pstake-and-masa-bltf108a74b1dd75696/
+bybit,delisting,PSTAKE,2026-01-26T14:32Z,exchange,bybit,0.000782,-1.0,0.0,-3.1,-9.5,-60.9,,https://announcements.bybit.com/en-US/article/delisting-of-seraph-xo-pstake-and-masa-bltf108a74b1dd75696/
+bybit,delisting,MASA,2026-01-26T14:32Z,exchange,bybit,0.001998,-2.8,3.9,-1.2,-19.9,-44.3,,https://announcements.bybit.com/en-US/article/delisting-of-seraph-xo-pstake-and-masa-bltf108a74b1dd75696/
+coinbase,listing,BIRB,2026-01-28T14:06Z,exchange's status page,bybit,0.32066,-11.8,-2.0,-8.7,-1.3,-9.9,-50.4,https://status.exchange.coinbase.com/incidents/4lwvsbcflsnq
+binance,delisting,ACA,2026-02-02T09:04Z,exchange's Telegram post,binance,0.0061,-9.8,-1.6,-16.4,-19.7,-27.9,,https://www.binance.com/en/support/announcement/detail/87a9bdf137f348668a85575ee02b8a27
+binance,delisting,CHESS,2026-02-02T09:04Z,exchange's Telegram post,binance,0.0247,2.4,13.2,-10.5,14.1,-53.7,,https://www.binance.com/en/support/announcement/detail/87a9bdf137f348668a85575ee02b8a27
+binance,delisting,DATA,2026-02-02T09:04Z,exchange's Telegram post,binance,0.00351,-24.2,-0.3,-17.1,-15.1,-46.2,,https://www.binance.com/en/support/announcement/detail/87a9bdf137f348668a85575ee02b8a27
+binance,delisting,DF,2026-02-02T09:04Z,exchange's Telegram post,binance,0.00952,-20.0,0.1,-19.4,-30.4,-62.8,,https://www.binance.com/en/support/announcement/detail/87a9bdf137f348668a85575ee02b8a27
+binance,delisting,GHST,2026-02-02T09:04Z,exchange's Telegram post,binance,0.148,-11.5,0.0,-24.3,-23.0,-42.6,,https://www.binance.com/en/support/announcement/detail/87a9bdf137f348668a85575ee02b8a27
+binance,delisting,NKN,2026-02-02T09:04Z,exchange's Telegram post,binance,0.0101,-4.0,5.9,-16.8,-14.9,-33.7,,https://www.binance.com/en/support/announcement/detail/87a9bdf137f348668a85575ee02b8a27
+coinbase,listing,ZAMA,2026-02-02T15:04Z,exchange's status page,binance,0.03225,2.8,10.0,3.0,-11.8,-16.4,-39.5,https://status.exchange.coinbase.com/incidents/kkftkj398hdz
+bybit,delisting,PORT3,2026-02-03T08:00Z,exchange,bybit,0.000684,0.4,0.6,-3.4,-17.4,,,https://announcements.bybit.com/en-US/article/delisting-of-port3-root-and-mode-blta8d339af61a1e4f8/
+bybit,delisting,ROOT,2026-02-03T08:00Z,exchange,bybit,0.0001804,-0.2,0.3,0.2,-10.6,,,https://announcements.bybit.com/en-US/article/delisting-of-port3-root-and-mode-blta8d339af61a1e4f8/
+bybit,delisting,MODE,2026-02-03T08:00Z,exchange,bybit,0.0003341,-0.5,1.1,-1.9,-5.2,,,https://announcements.bybit.com/en-US/article/delisting-of-port3-root-and-mode-blta8d339af61a1e4f8/
+coinbase,listing,TRIA,2026-02-03T14:10Z,exchange's status page,bybit,0.018649,-0.9,7.2,-19.3,23.3,-24.3,-3.6,https://status.exchange.coinbase.com/incidents/zmcqycb94p0b
+coinbase,listing,DOOD,2026-02-04T16:51Z,exchange's status page,okx,0.003989,7.5,13.6,11.8,-3.1,-14.4,-26.2,https://status.exchange.coinbase.com/incidents/cr020qgz775n
+coinbase,listing,HYPE,2026-02-05T16:54Z,exchange's status page,okx,31.9,3.2,4.7,3.7,6.3,-6.6,-3.3,https://status.exchange.coinbase.com/incidents/7klc3tndn50q
+coinbase,listing,RNBW,2026-02-05T17:37Z,exchange's status page,kucoin,0.0529,-11.9,-7.6,-17.8,-36.8,-51.5,-64.2,https://status.exchange.coinbase.com/incidents/9glfn5dvdmn4
+bybit,delisting,MILK,2026-02-06T08:30Z,exchange,bybit,0.00275,2.2,41.8,34.2,-28.9,,,https://announcements.bybit.com/en-US/article/delisting-of-milk-bltefdeac69abd58d66/
+coinbase,listing,DEEP,2026-02-10T15:54Z,exchange's status page,bybit,0.02365,-0.3,2.1,0.3,-2.7,28.5,48.2,https://status.exchange.coinbase.com/incidents/nhgkz55yy34g
+coinbase,listing,WAL,2026-02-10T15:54Z,exchange's status page,binance,0.0802,0.1,0.9,0.2,-4.7,5.2,-2.1,https://status.exchange.coinbase.com/incidents/nhgkz55yy34g
+bybit,delisting,COQ,2026-02-11T08:00Z,exchange,bybit,1.015e-07,0.0,1.6,-1.4,0.1,-18.2,,https://announcements.bybit.com/en-US/article/delisting-of-coq-and-vra-blt47f73eb6bf53bc9c/
+bybit,delisting,VRA,2026-02-11T08:00Z,exchange,bybit,2.438e-05,-0.9,-0.2,-2.6,-9.4,-12.5,,https://announcements.bybit.com/en-US/article/delisting-of-coq-and-vra-blt47f73eb6bf53bc9c/
+coinbase,listing,AZTEC,2026-02-12T12:10Z,exchange's status page,bybit,0.021159,-1.6,1.1,-7.2,12.5,-5.8,10.0,https://status.exchange.coinbase.com/incidents/bcc7smr3xrbp
+bybit,delisting,J,2026-02-19T08:29Z,exchange,bybit,0.0138,-8.8,-1.3,-7.7,2.5,,,https://announcements.bybit.com/en-US/article/delisting-of-j-wen-and-perp-blt37f1ccd042f9e715/
+bybit,delisting,WEN,2026-02-19T08:29Z,exchange,bybit,7.342e-06,0.1,1.0,0.8,-7.7,,,https://announcements.bybit.com/en-US/article/delisting-of-j-wen-and-perp-blt37f1ccd042f9e715/
+bybit,delisting,PERP,2026-02-19T08:29Z,exchange,bybit,0.02277,0.0,0.0,-0.4,-8.3,,,https://announcements.bybit.com/en-US/article/delisting-of-j-wen-and-perp-blt37f1ccd042f9e715/
+coinbase,listing,GWEI,2026-02-23T15:50Z,exchange's status page,kucoin,0.030077,0.2,4.0,-1.1,2.3,46.1,36.0,https://status.exchange.coinbase.com/incidents/1tp70b60pxj9
+bybit,delisting,X,2026-03-03T08:22Z,exchange,bybit,1.248e-05,1.5,1.5,0.2,-0.8,,,https://announcements.bybit.com/en-US/article/delisting-of-x-and-litkey-blt771b10c68a266cfb/
+bybit,delisting,LITKEY,2026-03-03T08:22Z,exchange,bybit,0.00949,-0.6,0.0,-0.9,-0.9,,,https://announcements.bybit.com/en-US/article/delisting-of-x-and-litkey-blt771b10c68a266cfb/
+coinbase,delisting,RONIN,2026-03-03T18:44Z,exchange's status page,binance,0.1031,-0.6,-0.1,-2.0,-3.7,-7.7,-18.6,https://status.exchange.coinbase.com/incidents/k29p0wxtcnx2
+binance,listing,ROBO,2026-03-04T13:16Z,exchange's Telegram post,bybit,0.04348,8.1,18.4,3.1,-4.1,-7.5,-57.4,https://www.binance.com/en/support/announcement/detail/82c9c8166a2a434681c20a23a346a5b8
+coinbase,listing,LMTS,2026-03-04T15:48Z,exchange's status page,kucoin,0.1184,0.0,30.3,11.5,29.5,41.6,4.1,https://status.exchange.coinbase.com/incidents/9g43r610fs25
+bybit,delisting,K,2026-03-10T08:30Z,exchange,bybit,0.00102,1.2,2.8,1.1,-3.7,,,https://announcements.bybit.com/en-US/article/delisting-of-k-and-nrn-blt8bf30cf2d7c04bba/
+bybit,delisting,NRN,2026-03-10T08:30Z,exchange,bybit,0.00507,0.8,1.5,0.6,-6.1,,,https://announcements.bybit.com/en-US/article/delisting-of-k-and-nrn-blt8bf30cf2d7c04bba/
+bybit,delisting,SOLO,2026-03-10T10:00Z,exchange,bybit,0.05323,-0.2,0.1,-12.4,,,,https://announcements.bybit.com/en-US/article/delisting-of-solo-blt17135c880c7c9d8c/
+binance,listing,CFG,2026-03-16T10:31Z,exchange's Telegram post,okx,0.12066,56.7,64.4,50.0,37.2,6.3,69.0,https://www.binance.com/en/support/announcement/detail/bcd4473a511948bf8b305f0f6a695313
+bybit,delisting,SFUND,2026-03-17T10:07Z,exchange,bybit,0.04131,0.0,0.0,-1.1,-2.1,,,https://announcements.bybit.com/en-US/article/delisting-of-sfund-skate-and-ept-blt2b9ccfec37c785a0/
+bybit,delisting,SKATE,2026-03-17T10:07Z,exchange,bybit,0.003567,-2.2,2.8,2.5,-8.2,,,https://announcements.bybit.com/en-US/article/delisting-of-sfund-skate-and-ept-blt2b9ccfec37c785a0/
+bybit,delisting,EPT,2026-03-17T10:07Z,exchange,bybit,0.000916,0.0,0.0,-1.7,-2.1,,,https://announcements.bybit.com/en-US/article/delisting-of-sfund-skate-and-ept-blt2b9ccfec37c785a0/
+binance,delisting,A2Z,2026-03-18T09:06Z,exchange's Telegram post,binance,0.000849,-15.3,-11.7,-27.3,-38.9,-59.2,,https://www.binance.com/en/support/announcement/detail/ddac99c0e5044c13a13c7c113e530e2b
+binance,delisting,FORTH,2026-03-18T09:06Z,exchange's Telegram post,binance,0.921,-19.3,-8.5,-19.7,-35.8,-57.8,,https://www.binance.com/en/support/announcement/detail/ddac99c0e5044c13a13c7c113e530e2b
+binance,delisting,HOOK,2026-03-18T09:06Z,exchange's Telegram post,binance,0.0216,-17.6,-5.6,-19.4,-34.7,-50.5,,https://www.binance.com/en/support/announcement/detail/ddac99c0e5044c13a13c7c113e530e2b
+binance,delisting,IDEX,2026-03-18T09:06Z,exchange's Telegram post,binance,0.00753,-28.8,-0.4,-33.6,-29.0,-51.4,,https://www.binance.com/en/support/announcement/detail/ddac99c0e5044c13a13c7c113e530e2b
+binance,delisting,LRC,2026-03-18T09:06Z,exchange's Telegram post,binance,0.03006,-16.4,-6.9,-11.6,-17.1,-17.7,,https://www.binance.com/en/support/announcement/detail/ddac99c0e5044c13a13c7c113e530e2b
+binance,delisting,NTRN,2026-03-18T09:06Z,exchange's Telegram post,binance,0.0078,-15.4,-6.4,-19.2,-29.5,-43.6,,https://www.binance.com/en/support/announcement/detail/ddac99c0e5044c13a13c7c113e530e2b
+binance,delisting,RDNT,2026-03-18T09:06Z,exchange's Telegram post,binance,0.00542,-12.5,-5.7,-12.7,-21.6,-11.3,,https://www.binance.com/en/support/announcement/detail/ddac99c0e5044c13a13c7c113e530e2b
+binance,delisting,SXP,2026-03-18T09:06Z,exchange's Telegram post,binance,0.0108,-10.2,-1.9,-17.6,-28.7,-39.8,,https://www.binance.com/en/support/announcement/detail/ddac99c0e5044c13a13c7c113e530e2b
+bybit,delisting,ALMANAK,2026-04-01T08:00Z,exchange,bybit,0.002317,-0.3,-0.1,-0.9,-5.1,,,https://announcements.bybit.com/en-US/article/delisting-of-almanak-foxy-and-rss3-blta14921eda2731af6/
+bybit,delisting,FOXY,2026-04-01T08:00Z,exchange,bybit,0.0001026,0.0,3.2,1.5,-6.4,,,https://announcements.bybit.com/en-US/article/delisting-of-almanak-foxy-and-rss3-blta14921eda2731af6/
+bybit,delisting,RSS3,2026-04-01T08:00Z,exchange,bybit,0.00552,0.0,2.4,0.4,-3.7,,,https://announcements.bybit.com/en-US/article/delisting-of-almanak-foxy-and-rss3-blta14921eda2731af6/
+coinbase,listing,SIGN,2026-04-01T12:44Z,exchange's status page,binance,0.03202,0.9,1.7,0.8,1.1,-1.2,-51.0,https://status.exchange.coinbase.com/incidents/ss5jcj6ykcvn
+coinbase,delisting,TRU,2026-04-01T21:06Z,exchange's status page,binance,0.0045,2.2,2.2,0.0,0.0,75.6,,https://status.exchange.coinbase.com/incidents/t4rfy60mp9rw
+binance,delisting,BIFI,2026-04-09T06:05Z,exchange's Telegram post,binance,102.0,-12.5,-0.1,-23.5,-32.5,-51.6,,https://www.binance.com/en/support/announcement/detail/d26a627649ee44fca27e07672add9ac2
+binance,delisting,FIO,2026-04-09T06:05Z,exchange's Telegram post,binance,0.00624,-19.4,0.0,-17.6,-25.3,-60.4,,https://www.binance.com/en/support/announcement/detail/d26a627649ee44fca27e07672add9ac2
+binance,delisting,FUN,2026-04-09T06:05Z,exchange's Telegram post,binance,0.001385,-26.1,0.3,-29.5,-37.4,-65.8,,https://www.binance.com/en/support/announcement/detail/d26a627649ee44fca27e07672add9ac2
+binance,delisting,MDT,2026-04-09T06:05Z,exchange's Telegram post,binance,0.00848,-27.1,-0.2,-29.5,-19.8,-23.0,,https://www.binance.com/en/support/announcement/detail/d26a627649ee44fca27e07672add9ac2
+binance,delisting,OXT,2026-04-09T06:05Z,exchange's Telegram post,binance,0.0149,-13.4,0.0,-9.4,-20.1,-28.9,,https://www.binance.com/en/support/announcement/detail/d26a627649ee44fca27e07672add9ac2
+binance,delisting,WAN,2026-04-09T06:05Z,exchange's Telegram post,binance,0.06763,-1.1,-0.0,-3.3,-17.3,-16.7,,https://www.binance.com/en/support/announcement/detail/d26a627649ee44fca27e07672add9ac2
+bybit,delisting,COMMON,2026-04-13T09:14Z,exchange,bybit,0.0002869,0.8,0.8,-3.6,,,,https://announcements.bybit.com/en-US/article/delisting-of-common-fitfi-nibi-and-venom-bltc0c98665b2ec2a79/
+bybit,delisting,FITFI,2026-04-13T09:14Z,exchange,bybit,0.0006077,0.0,1.1,-1.0,,,,https://announcements.bybit.com/en-US/article/delisting-of-common-fitfi-nibi-and-venom-bltc0c98665b2ec2a79/
+bybit,delisting,NIBI,2026-04-13T09:14Z,exchange,bybit,0.002079,0.0,0.0,-0.0,,,,https://announcements.bybit.com/en-US/article/delisting-of-common-fitfi-nibi-and-venom-bltc0c98665b2ec2a79/
+bybit,delisting,VENOM,2026-04-13T09:14Z,exchange,bybit,0.01919,0.7,2.0,1.7,,,,https://announcements.bybit.com/en-US/article/delisting-of-common-fitfi-nibi-and-venom-bltc0c98665b2ec2a79/
+binance,delisting,DEGO,2026-04-17T09:05Z,exchange's Telegram post,binance,0.291,-14.4,-0.3,-15.5,-27.5,-67.4,,https://www.binance.com/en/support/announcement/d067b373496c44a4ab8d28f3e90b66ad
+binance,delisting,DENT,2026-04-17T09:05Z,exchange's Telegram post,binance,0.00016,-18.1,-0.6,-25.6,-29.4,-52.5,,https://www.binance.com/en/support/announcement/d067b373496c44a4ab8d28f3e90b66ad
+binance,delisting,TRU,2026-04-17T09:05Z,exchange's Telegram post,binance,0.0069,-15.9,0.0,-11.6,-27.5,-40.6,,https://www.binance.com/en/support/announcement/d067b373496c44a4ab8d28f3e90b66ad
+bybit,delisting,IZI,2026-04-21T08:30Z,exchange,bybit,0.003498,4.6,11.5,0.1,-19.4,,,https://announcements.bybit.com/en-US/article/delisting-of-izi-time-monpro-and-uxlink-bltb61f98fe7ec6166e/
+bybit,delisting,TIME,2026-04-21T08:30Z,exchange,bybit,2.552,0.0,1.8,0.7,56.7,,,https://announcements.bybit.com/en-US/article/delisting-of-izi-time-monpro-and-uxlink-bltb61f98fe7ec6166e/
+bybit,delisting,MONPRO,2026-04-21T08:30Z,exchange,bybit,0.0025,-5.6,-1.1,-6.3,-15.4,,,https://announcements.bybit.com/en-US/article/delisting-of-izi-time-monpro-and-uxlink-bltb61f98fe7ec6166e/
+bybit,delisting,UXLINK,2026-04-21T08:30Z,exchange,bybit,0.001615,0.2,3.5,2.8,0.2,,,https://announcements.bybit.com/en-US/article/delisting-of-izi-time-monpro-and-uxlink-bltb61f98fe7ec6166e/
+coinbase,listing,PROS,2026-04-28T13:21Z,exchange's status page,kucoin,0.8399,-0.8,54.8,35.3,8.2,-23.2,-27.0,https://status.exchange.coinbase.com/incidents/mzhmg4zx7j6c
+coinbase,listing,VIRTUAL,2026-04-28T15:51Z,exchange's status page,binance,0.6839,0.5,1.2,0.3,0.4,16.6,3.3,https://status.exchange.coinbase.com/incidents/gtk2ltvfszxt
+bybit,delisting,DGB,2026-05-05T08:14Z,exchange,binance,0.00394,0.0,0.3,0.3,-2.5,-1.3,-28.7,https://announcements.bybit.com/en-US/article/delisting-of-dgb-hook-slp-rdnt-game-portals-and-usdd-blt5621fe47739e9cb3/
+bybit,delisting,HOOK,2026-05-05T08:14Z,exchange,bybit,0.00805,0.0,0.0,-1.6,-2.1,,,https://announcements.bybit.com/en-US/article/delisting-of-dgb-hook-slp-rdnt-game-portals-and-usdd-blt5621fe47739e9cb3/
+bybit,delisting,SLP,2026-05-05T08:14Z,exchange,binance,0.000726,0.6,0.8,-0.4,2.1,6.7,-22.2,https://announcements.bybit.com/en-US/article/delisting-of-dgb-hook-slp-rdnt-game-portals-and-usdd-blt5621fe47739e9cb3/
+bybit,delisting,RDNT,2026-05-05T08:14Z,exchange,bybit,0.001775,0.1,3.0,2.1,1.7,,,https://announcements.bybit.com/en-US/article/delisting-of-dgb-hook-slp-rdnt-game-portals-and-usdd-blt5621fe47739e9cb3/
+bybit,delisting,GAME,2026-05-05T08:14Z,exchange,bybit,0.009211,0.0,0.0,-0.5,9.4,,,https://announcements.bybit.com/en-US/article/delisting-of-dgb-hook-slp-rdnt-game-portals-and-usdd-blt5621fe47739e9cb3/
+bybit,delisting,PORTALS,2026-05-05T08:14Z,exchange,bybit,0.005502,0.0,5.9,-0.6,-0.6,,,https://announcements.bybit.com/en-US/article/delisting-of-dgb-hook-slp-rdnt-game-portals-and-usdd-blt5621fe47739e9cb3/
+okx,listing,KAT,2026-05-11T03:20Z,exchange,binance,0.01023,-0.7,0.0,-0.3,0.5,-19.6,-34.5,https://my.okx.com/en-eu/help/okx-to-list-kat-and-okb-on-spot-in-eea
+bybit,delisting,SWEAT,2026-05-11T06:04Z,exchange,bybit,0.0023,-2.6,4.3,-6.1,,,,https://announcements.bybit.com/en-US/article/delisting-of-sweat-bltde47b697fbba93b3/
+bybit,delisting,QORPO,2026-05-12T10:07Z,exchange,bybit,0.001962,-1.5,-0.4,-3.0,-2.0,,,https://announcements.bybit.com/en-US/article/delisting-of-qorpo-obol-lunai-tuna-and-weeth-blte3f2f3740d38608e/
+bybit,delisting,OBOL,2026-05-12T10:07Z,exchange,bybit,0.01305,0.0,0.3,-0.5,-3.9,,,https://announcements.bybit.com/en-US/article/delisting-of-qorpo-obol-lunai-tuna-and-weeth-blte3f2f3740d38608e/
+bybit,delisting,LUNAI,2026-05-12T10:07Z,exchange,bybit,0.007135,0.0,0.0,-0.6,-3.2,,,https://announcements.bybit.com/en-US/article/delisting-of-qorpo-obol-lunai-tuna-and-weeth-blte3f2f3740d38608e/
+bybit,delisting,TUNA,2026-05-12T10:07Z,exchange,bybit,0.0083,-3.0,0.0,-1.6,-17.7,,,https://announcements.bybit.com/en-US/article/delisting-of-qorpo-obol-lunai-tuna-and-weeth-blte3f2f3740d38608e/
+bybit,listing,FOGO,2026-05-13T07:04Z,exchange,binance,0.02097,0.2,1.0,0.2,-5.2,-22.4,-42.3,https://announcements.bybit.com/en-US/article/bybit-to-list-fogo-fogo-on-spot-bltff4248b03b3b57fb/
+binance,delisting,ATA,2026-05-13T08:04Z,exchange's Telegram post,binance,0.011,-23.6,1.8,-30.9,-38.2,-57.3,,https://www.binance.com/en/support/announcement/detail/a42f51022cb649aea0b4cb808205fd76
+binance,delisting,FARM,2026-05-13T08:04Z,exchange's Telegram post,binance,12.41,-24.3,0.1,-23.0,-20.5,-42.2,,https://www.binance.com/en/support/announcement/detail/a42f51022cb649aea0b4cb808205fd76
+binance,delisting,MLN,2026-05-13T08:04Z,exchange's Telegram post,binance,3.11,-20.6,0.0,-27.7,-10.9,-28.9,,https://www.binance.com/en/support/announcement/detail/a42f51022cb649aea0b4cb808205fd76
+binance,delisting,PHB,2026-05-13T08:04Z,exchange's Telegram post,binance,0.133,-21.8,-0.8,-27.8,-36.8,-53.4,,https://www.binance.com/en/support/announcement/detail/a42f51022cb649aea0b4cb808205fd76
+binance,delisting,SYS,2026-05-13T08:04Z,exchange's Telegram post,binance,0.0107,-25.0,-0.3,-32.6,-40.4,-60.4,,https://www.binance.com/en/support/announcement/detail/a42f51022cb649aea0b4cb808205fd76
+coinbase,delisting,APT,2026-05-13T19:17Z,exchange's status page,binance,1.044,0.1,0.7,0.6,2.7,-9.0,-37.9,https://status.exchange.coinbase.com/incidents/9lsn7wsms7v1
+coinbase,delisting,ENS,2026-05-13T19:17Z,exchange's status page,binance,6.8,0.1,0.6,0.4,6.0,-8.1,-28.5,https://status.exchange.coinbase.com/incidents/9lsn7wsms7v1
+coinbase,delisting,ICP,2026-05-13T19:17Z,exchange's status page,binance,3.08,0.1,0.2,-0.1,-6.7,-17.4,-26.0,https://status.exchange.coinbase.com/incidents/9lsn7wsms7v1
+coinbase,delisting,ROSE,2026-05-13T19:17Z,exchange's status page,binance,0.0118,-0.4,0.4,-1.5,-1.0,-17.3,-46.2,https://status.exchange.coinbase.com/incidents/9lsn7wsms7v1
+coinbase,delisting,SAND,2026-05-13T19:17Z,exchange's status page,binance,0.0772,0.0,0.5,0.4,4.4,-6.6,-32.7,https://status.exchange.coinbase.com/incidents/9lsn7wsms7v1
+bybit,listing,BILL,2026-05-15T07:56Z,exchange,kucoin,0.22355,1.4,5.9,2.2,-24.5,-69.6,-67.4,https://announcements.bybit.com/en-US/article/bybit-to-list-billions-network-bill-on-spot-bltc27911c151973d62/
+bybit,delisting,AMI,2026-05-21T11:03Z,exchange,bybit,0.003554,0.1,0.2,-0.9,-2.0,,,https://announcements.bybit.com/en-US/article/delisting-of-ami-bdxn-one-sis-xem-and-insp-bltdf4d2a49c410bf3f/
+bybit,delisting,BDXN,2026-05-21T11:03Z,exchange,bybit,0.002257,-0.4,0.0,-1.1,-5.4,,,https://announcements.bybit.com/en-US/article/delisting-of-ami-bdxn-one-sis-xem-and-insp-bltdf4d2a49c410bf3f/
+bybit,delisting,ONE,2026-05-21T11:03Z,exchange,binance,0.00203,-1.0,0.0,-0.5,1.0,-12.8,-30.0,https://announcements.bybit.com/en-US/article/delisting-of-ami-bdxn-one-sis-xem-and-insp-bltdf4d2a49c410bf3f/
+bybit,delisting,SIS,2026-05-21T11:03Z,exchange,bybit,0.01993,0.0,0.0,-0.6,-2.5,,,https://announcements.bybit.com/en-US/article/delisting-of-ami-bdxn-one-sis-xem-and-insp-bltdf4d2a49c410bf3f/
+bybit,delisting,XEM,2026-05-21T11:03Z,exchange,bybit,0.0006692,-1.2,0.2,-0.9,-7.0,,,https://announcements.bybit.com/en-US/article/delisting-of-ami-bdxn-one-sis-xem-and-insp-bltdf4d2a49c410bf3f/
+bybit,delisting,INSP,2026-05-21T11:03Z,exchange,bybit,0.000731,-1.0,0.0,-0.7,-17.8,,,https://announcements.bybit.com/en-US/article/delisting-of-ami-bdxn-one-sis-xem-and-insp-bltdf4d2a49c410bf3f/
+binance,listing,GENIUS,2026-05-22T07:26Z,exchange's Telegram post,kucoin,0.4401,19.3,31.7,30.1,39.9,31.5,-5.1,https://www.binance.com/en/support/announcement/detail/4de6272354be421ba51ea042fd273a8d
+binance,listing,OPG,2026-05-22T07:26Z,exchange's Telegram post,bybit,0.2537,18.2,19.0,16.8,-17.0,-25.7,-37.1,https://www.binance.com/en/support/announcement/detail/4de6272354be421ba51ea042fd273a8d
+okx,listing,IRYS,2026-05-27T05:00Z,exchange,kucoin,0.03105,1.2,1.8,-1.4,-19.0,-27.6,-51.8,https://my.okx.com/en-eu/help/okx-will-launch-irys-usd-and-irys-eur-for-spot-trading
+bybit,delisting,ELON,2026-06-03T08:00Z,exchange,bybit,0.14758,-0.8,0.0,-1.1,-29.2,-52.2,,https://announcements.bybit.com/en-US/article/delisting-of-elon-and-vinu-bltac7dd3eeafec9820/
+bybit,delisting,VINU,2026-06-03T08:00Z,exchange,bybit,1.371e-09,-2.7,3.1,-8.5,-8.7,-20.9,,https://announcements.bybit.com/en-US/article/delisting-of-elon-and-vinu-bltac7dd3eeafec9820/
+binance,delisting,COS,2026-06-05T07:04Z,exchange's Telegram post,binance,0.000984,-14.1,0.2,-15.8,-31.4,-47.8,,https://www.binance.com/en/support/announcement/24aced8c698649d9a552a47eeead5e34
+binance,delisting,D,2026-06-05T07:04Z,exchange's Telegram post,binance,0.00858,-16.7,0.3,-15.2,-35.9,-28.6,,https://www.binance.com/en/support/announcement/24aced8c698649d9a552a47eeead5e34
+binance,delisting,HIGH,2026-06-05T07:04Z,exchange's Telegram post,binance,0.095,-14.7,1.1,-11.6,-24.2,-44.2,,https://www.binance.com/en/support/announcement/24aced8c698649d9a552a47eeead5e34
+binance,delisting,MBOX,2026-06-05T07:04Z,exchange's Telegram post,binance,0.0111,-20.7,1.8,-20.7,-35.1,-54.1,,https://www.binance.com/en/support/announcement/24aced8c698649d9a552a47eeead5e34
+bybit,delisting,SEND,2026-06-11T12:22Z,exchange,bybit,0.04924,0.0,0.3,0.3,0.1,,,https://announcements.bybit.com/en-US/article/delisting-of-send-and-oas-blt1550b09172e79b89/
+bybit,delisting,OAS,2026-06-11T12:22Z,exchange,bybit,0.000515,-1.1,3.4,2.4,3.1,,,https://announcements.bybit.com/en-US/article/delisting-of-send-and-oas-blt1550b09172e79b89/
+okx,listing,GRAM,2026-06-17T07:30Z,exchange,kucoin,1.664,0.2,1.0,-0.2,-0.7,-6.7,-12.7,https://my.okx.com/en-eu/help/okx-will-launch-gram-usd-and-gram-eur-for-spot-trading
+bybit,delisting,EAT,2026-06-17T08:00Z,exchange,bybit,0.01364,0.0,0.0,0.0,0.1,,,https://announcements.bybit.com/en-US/article/delisting-of-eat-kilo-zex-mvl-synd-zrc-and-puff-blt9bc0cc705259532f/
+bybit,delisting,KILO,2026-06-17T08:00Z,exchange,bybit,0.004404,0.0,0.0,-0.0,-5.6,,,https://announcements.bybit.com/en-US/article/delisting-of-eat-kilo-zex-mvl-synd-zrc-and-puff-blt9bc0cc705259532f/
+bybit,delisting,ZEX,2026-06-17T08:00Z,exchange,bybit,0.02449,1.6,1.9,-10.3,-42.4,,,https://announcements.bybit.com/en-US/article/delisting-of-eat-kilo-zex-mvl-synd-zrc-and-puff-blt9bc0cc705259532f/
+bybit,delisting,MVL,2026-06-17T08:00Z,exchange,bybit,0.001032,0.0,1.3,-0.2,-1.6,,,https://announcements.bybit.com/en-US/article/delisting-of-eat-kilo-zex-mvl-synd-zrc-and-puff-blt9bc0cc705259532f/
+bybit,delisting,SYND,2026-06-17T08:00Z,exchange,bybit,0.00448,0.0,0.0,0.0,555.1,224.3,,https://announcements.bybit.com/en-US/article/delisting-of-eat-kilo-zex-mvl-synd-zrc-and-puff-blt9bc0cc705259532f/
+bybit,delisting,ZRC,2026-06-17T08:00Z,exchange,bybit,0.00111,0.0,0.2,0.0,-0.5,-8.3,,https://announcements.bybit.com/en-US/article/delisting-of-eat-kilo-zex-mvl-synd-zrc-and-puff-blt9bc0cc705259532f/
+bybit,delisting,PUFF,2026-06-17T08:00Z,exchange,bybit,0.0736,0.0,0.1,0.0,1.8,-30.3,,https://announcements.bybit.com/en-US/article/delisting-of-eat-kilo-zex-mvl-synd-zrc-and-puff-blt9bc0cc705259532f/
+bybit,delisting,IMU,2026-06-23T08:00Z,exchange,bybit,0.001699,0.6,3.2,0.3,1.8,,,https://announcements.bybit.com/en-US/article/delisting-of-imu-penguin-spell-bltae9bab723625bd08/
+bybit,delisting,PENGUIN,2026-06-23T08:00Z,exchange,bybit,0.001936,-0.1,1.1,0.2,-2.0,,,https://announcements.bybit.com/en-US/article/delisting-of-imu-penguin-spell-bltae9bab723625bd08/
+bybit,delisting,SPELL,2026-06-23T08:00Z,exchange,binance,0.0001121,0.1,0.5,-0.4,-1.3,-17.9,-25.1,https://announcements.bybit.com/en-US/article/delisting-of-imu-penguin-spell-bltae9bab723625bd08/
+binance,delisting,ALCX,2026-06-26T09:05Z,exchange's Telegram post,binance,3.2,-10.9,0.0,-14.7,-24.4,-18.8,,https://www.binance.com/en/support/announcement/a9c1a7bb97064c69a660316bff39f2bd
+binance,delisting,ARDR,2026-06-26T09:05Z,exchange's Telegram post,binance,0.02499,-8.3,0.0,-7.0,-0.5,-1.2,,https://www.binance.com/en/support/announcement/a9c1a7bb97064c69a660316bff39f2bd
+binance,delisting,NFP,2026-06-26T09:05Z,exchange's Telegram post,binance,0.00677,-16.1,-0.1,-22.6,-13.6,9.9,,https://www.binance.com/en/support/announcement/a9c1a7bb97064c69a660316bff39f2bd
+binance,delisting,POND,2026-06-26T09:05Z,exchange's Telegram post,binance,0.00144,-7.6,0.7,-19.4,-23.6,-18.1,,https://www.binance.com/en/support/announcement/a9c1a7bb97064c69a660316bff39f2bd
+okx,listing,TAO,2026-06-30T03:00Z,exchange,binance,206.6,0.1,0.5,-0.3,-2.1,2.4,-6.8,https://my.okx.com/en-eu/help/okx-will-launch-tao-usd-and-tao-eur-for-spot-trading
+okx,listing,DATA,2026-07-02T09:30Z,exchange,kucoin,0.30573,-0.6,4.7,2.7,2.4,,-27.8,https://my.okx.com/en-eu/help/okx-will-launch-data-usd-and-data-eur-for-spot-trading
+coinbase,delisting,LRC,2026-07-07T17:46Z,exchange's status page,okx,0.01251,0.1,0.2,-0.8,-12.3,-14.1,-16.1,https://status.exchange.coinbase.com/incidents/8zvsn2f05l10
+coinbase,delisting,PIRATE,2026-07-07T17:46Z,exchange's status page,bybit,0.002691,0.0,0.1,-12.9,-35.7,-49.0,-57.2,https://status.exchange.coinbase.com/incidents/8zvsn2f05l10
+kucoin,delisting,CTA,2026-07-08T09:38Z,exchange,bybit,0.00137,-0.6,2.8,-8.2,-36.9,-56.2,,https://www.kucoin.com/announcement/en-st-kucoin-will-delist-cross-the-ages-cta-080726?lang=en_US
+coinbase,delisting,ACX,2026-07-14T20:16Z,exchange's status page,binance,0.04196,0.2,2.9,2.7,-1.3,0.7,-0.7,https://status.exchange.coinbase.com/incidents/qbk30ncdj85f
+bybit,delisting,CBK,2026-07-16T11:30Z,exchange,bybit,0.1791,-0.1,0.4,-0.2,-1.2,,,https://announcements.bybit.com/en-US/article/delisting-of-cbk-flip-fuel-ol-paal-saros-stream--artc357601e1303/
+bybit,delisting,FLIP,2026-07-16T11:30Z,exchange,bybit,0.272,0.1,0.4,0.1,2.9,,,https://announcements.bybit.com/en-US/article/delisting-of-cbk-flip-fuel-ol-paal-saros-stream--artc357601e1303/
+bybit,delisting,FUEL,2026-07-16T11:30Z,exchange,bybit,0.0006817,0.1,0.3,-0.2,-0.6,,,https://announcements.bybit.com/en-US/article/delisting-of-cbk-flip-fuel-ol-paal-saros-stream--artc357601e1303/
+bybit,delisting,OL,2026-07-16T11:30Z,exchange,okx,0.00518,0.1,0.3,-0.0,-4.1,1.6,-17.0,https://announcements.bybit.com/en-US/article/delisting-of-cbk-flip-fuel-ol-paal-saros-stream--artc357601e1303/
+bybit,delisting,PAAL,2026-07-16T11:30Z,exchange,bybit,0.006241,0.0,0.8,0.0,-7.9,,,https://announcements.bybit.com/en-US/article/delisting-of-cbk-flip-fuel-ol-paal-saros-stream--artc357601e1303/
+bybit,delisting,SAROS,2026-07-16T11:30Z,exchange,bybit,0.0004173,1.7,4.2,-0.3,-3.4,,,https://announcements.bybit.com/en-US/article/delisting-of-cbk-flip-fuel-ol-paal-saros-stream--artc357601e1303/
+bybit,delisting,STREAM,2026-07-16T11:30Z,exchange,bybit,0.009431,0.0,0.0,-0.5,-8.4,,,https://announcements.bybit.com/en-US/article/delisting-of-cbk-flip-fuel-ol-paal-saros-stream--artc357601e1303/
+binance,listing,AERO,2026-07-17T07:35Z,exchange's Telegram post,bybit,0.4727,5.0,10.0,4.6,-0.5,-8.2,-14.9,https://www.binance.com/en/support/announcement/detail/1631198cd282431bbb5fbd333106a413
+binance,delisting,ACX,2026-08-03T03:36Z,exchange's Telegram post,binance,0.04072,-14.6,4.9,-12.9,1.4,-0.1,,https://www.binance.com/en/support/announcement/detail/64cf7544b98e4f2ca7f54ba11fd72d9d
+binance,delisting,HFT,2026-08-03T03:36Z,exchange's Telegram post,binance,0.008727,-17.5,3.4,-10.6,13.2,5.5,,https://www.binance.com/en/support/announcement/detail/64cf7544b98e4f2ca7f54ba11fd72d9d
+binance,delisting,PIVX,2026-08-03T03:36Z,exchange's Telegram post,binance,0.0326,-16.0,-2.1,-20.9,-1.8,-25.2,,https://www.binance.com/en/support/announcement/detail/64cf7544b98e4f2ca7f54ba11fd72d9d
+binance,delisting,PYR,2026-08-03T03:36Z,exchange's Telegram post,binance,0.07,-14.3,-1.4,-12.9,0.0,-14.3,,https://www.binance.com/en/support/announcement/detail/64cf7544b98e4f2ca7f54ba11fd72d9d
+binance,delisting,VANRY,2026-08-03T03:36Z,exchange's Telegram post,binance,0.003598,7.5,11.3,5.7,4.6,-12.6,,https://www.binance.com/en/support/announcement/detail/64cf7544b98e4f2ca7f54ba11fd72d9d
+binance,delisting,VIC,2026-08-03T03:36Z,exchange's Telegram post,binance,0.0337,-22.0,-10.1,-18.4,75.4,-14.8,,https://www.binance.com/en/support/announcement/detail/64cf7544b98e4f2ca7f54ba11fd72d9d
+coinbase,delisting,MINA,2026-08-05T15:57Z,exchange's status page,binance,0.0409,-0.2,0.0,0.0,0.0,-6.1,77.3,https://status.exchange.coinbase.com/incidents/68rc9rn3k4yv
+coinbase,delisting,GRT,2026-08-05T15:57Z,exchange's status page,binance,0.01444,0.0,0.6,0.3,0.2,-4.4,16.3,https://status.exchange.coinbase.com/incidents/68rc9rn3k4yv
+coinbase,delisting,MASK,2026-08-05T15:57Z,exchange's status page,binance,0.359,-0.3,0.0,-0.8,-0.6,-0.3,20.3,https://status.exchange.coinbase.com/incidents/68rc9rn3k4yv
+coinbase,delisting,CHZ,2026-08-05T15:57Z,exchange's status page,binance,0.01274,-0.2,0.7,0.4,1.5,-2.0,4.7,https://status.exchange.coinbase.com/incidents/68rc9rn3k4yv
+coinbase,delisting,CRO,2026-08-05T15:57Z,exchange's status page,okx,0.05432,-0.1,0.3,-0.5,-0.7,-13.7,3.5,https://status.exchange.coinbase.com/incidents/68rc9rn3k4yv
+okx,listing,DOS,2026-08-13T03:00Z,exchange,kucoin,0.3147,1.7,1.7,-3.7,-13.0,-22.4,-33.7,https://my.okx.com/en-eu/help/okx-will-launch-dos-usd-and-dos-eur-for-spot-trading
+bybit,delisting,CAMP,2026-08-17T08:00Z,exchange,bybit,0.0002543,0.0,0.2,-0.6,-8.3,9.5,,https://announcements.bybit.com/en-US/article/delisting-of-camp-whitewhale-cudis-pirate-tai-svl--art29ea635c889e/
+bybit,delisting,WHITEWHALE,2026-08-17T08:00Z,exchange,bybit,0.001007,0.0,0.0,-2.3,1.0,7.5,,https://announcements.bybit.com/en-US/article/delisting-of-camp-whitewhale-cudis-pirate-tai-svl--art29ea635c889e/
+bybit,delisting,CUDIS,2026-08-17T08:00Z,exchange,bybit,0.000979,0.0,1.3,1.3,3.0,10.1,,https://announcements.bybit.com/en-US/article/delisting-of-camp-whitewhale-cudis-pirate-tai-svl--art29ea635c889e/
+bybit,delisting,PIRATE,2026-08-17T08:00Z,exchange,bybit,0.00057,0.0,3.5,0.5,-24.0,-15.6,,https://announcements.bybit.com/en-US/article/delisting-of-camp-whitewhale-cudis-pirate-tai-svl--art29ea635c889e/
+bybit,delisting,TAI,2026-08-17T08:00Z,exchange,bybit,0.006416,0.2,1.3,0.2,-6.9,-5.2,,https://announcements.bybit.com/en-US/article/delisting-of-camp-whitewhale-cudis-pirate-tai-svl--art29ea635c889e/
+bybit,delisting,SVL,2026-08-17T08:00Z,exchange,bybit,0.003544,0.3,4.4,0.4,-13.2,-6.0,,https://announcements.bybit.com/en-US/article/delisting-of-camp-whitewhale-cudis-pirate-tai-svl--art29ea635c889e/
+binance,delisting,ICX,2026-08-20T06:06Z,exchange's Telegram post,binance,0.018,-9.4,-5.4,-13.2,-9.6,-22.9,,https://www.binance.com/en/support/announcement/detail/d72915ed7a60473b92f0818d959a227a
+binance,delisting,SCRT,2026-08-20T06:06Z,exchange's Telegram post,binance,0.0233,-1.3,14.2,-7.3,-16.7,-45.1,,https://www.binance.com/en/support/announcement/detail/d72915ed7a60473b92f0818d959a227a
+binance,delisting,STORJ,2026-08-20T06:06Z,exchange's Telegram post,binance,0.0409,-5.6,6.1,2.7,-1.2,-1.5,,https://www.binance.com/en/support/announcement/detail/d72915ed7a60473b92f0818d959a227a
+bybit,delisting,ELIZAOS,2026-08-20T11:00Z,exchange,bybit,0.0001903,0.3,0.3,-1.5,-1.1,,,https://announcements.bybit.com/en-US/article/delisting-of-elizaos-prcl-tusd--art2489b2a8c89e/
+bybit,delisting,PRCL,2026-08-20T11:00Z,exchange,bybit,0.006675,-0.2,1.4,-1.9,-4.7,,,https://announcements.bybit.com/en-US/article/delisting-of-elizaos-prcl-tusd--art2489b2a8c89e/
+coinbase,delisting,IOTX,2026-08-24T18:11Z,exchange's status page,binance,0.002831,-0.1,0.6,-1.7,-0.5,1.0,32.1,https://status.exchange.coinbase.com/incidents/scb9n11y9fhd
+okx,listing,BASED,2026-08-26T06:00Z,exchange,bybit,0.0714,0.1,1.1,0.5,0.3,-4.8,-6.6,https://my.okx.com/en-eu/help/okx-will-launch-based-usd-and-based-eur-for-spot-trading
+coinbase,listing,GRASS,2026-08-26T15:53Z,exchange's status page,okx,0.3269,4.2,5.9,5.5,12.6,-0.9,53.0,https://status.exchange.coinbase.com/incidents/q51r99gmqtk7
+bybit,delisting,GODS,2026-08-28T08:50Z,exchange,bybit,0.02401,-0.4,0.0,-0.4,-8.3,,,https://announcements.bybit.com/en-US/article/delisting-of-gods-scrt--art74f3fc794bf8/
+bybit,delisting,SCRT,2026-08-28T08:50Z,exchange,binance,0.0121,-0.8,0.8,-0.8,-7.4,,,https://announcements.bybit.com/en-US/article/delisting-of-gods-scrt--art74f3fc794bf8/
+coinbase,delisting,STORJ,2026-08-28T18:10Z,exchange's status page,binance,0.0388,-1.0,-0.3,-3.6,-3.9,,,https://status.exchange.coinbase.com/incidents/bczrbdtb1fd5
+okx,listing,ZENT,2026-08-31T04:30Z,exchange,bybit,0.001846,0.0,0.5,0.2,27.9,4.0,2.5,https://my.okx.com/en-eu/help/okx-will-launch-zent-usd-and-zent-eur-for-spot-trading
+okx,listing,GRVT,2026-09-02T07:30Z,exchange,bybit,0.1502,0.4,2.9,2.9,7.9,12.4,43.7,https://my.okx.com/en-eu/help/okx-will-launch-grvt-usd-and-grvt-eur-for-spot-trading
+bybit,delisting,L3,2026-09-10T08:10Z,exchange,bybit,0.00342,0.1,0.4,-0.0,-5.6,,,https://announcements.bybit.com/en-US/article/delisting-of-l3-vic--art6d24cb99655a/
+bybit,delisting,VIC,2026-09-10T08:10Z,exchange,bybit,0.00553,0.0,4.0,2.5,-15.0,,,https://announcements.bybit.com/en-US/article/delisting-of-l3-vic--art6d24cb99655a/
+coinbase,delisting,ANKR,2026-09-14T19:33Z,exchange's status page,binance,0.00473,-0.2,0.8,0.4,-4.2,3.0,-5.7,https://status.exchange.coinbase.com/incidents/6prggmd507kt
+coinbase,delisting,BAT,2026-09-14T19:33Z,exchange's status page,binance,0.0781,-0.1,1.4,0.8,-8.2,7.4,117.0,https://status.exchange.coinbase.com/incidents/6prggmd507kt
+coinbase,delisting,COMP,2026-09-14T19:33Z,exchange's status page,binance,19.61,0.0,1.0,0.7,-3.7,13.3,14.7,https://status.exchange.coinbase.com/incidents/6prggmd507kt
+coinbase,delisting,FIL,2026-09-14T19:33Z,exchange's status page,binance,0.9594,-1.2,0.3,-0.4,-15.4,0.4,13.3,https://status.exchange.coinbase.com/incidents/6prggmd507kt
+coinbase,delisting,GRT,2026-09-14T19:33Z,exchange's status page,binance,0.01858,-0.3,0.6,0.1,-5.4,24.6,35.3,https://status.exchange.coinbase.com/incidents/6prggmd507kt
+coinbase,delisting,JASMY,2026-09-14T19:33Z,exchange's status page,binance,0.00393,-0.5,0.3,-0.3,-4.8,10.4,17.0,https://status.exchange.coinbase.com/incidents/6prggmd507kt
+coinbase,delisting,YFI,2026-09-14T19:33Z,exchange's status page,binance,2189.0,-0.1,1.1,0.8,-6.1,4.0,2.4,https://status.exchange.coinbase.com/incidents/6prggmd507kt
+okx,listing,CP,2026-09-17T07:00Z,exchange,kucoin,0.01256,0.6,2.4,1.7,1.7,1.1,-26.4,https://my.okx.com/en-eu/help/okx-will-launch-cp-usd-and-cp-eur-for-spot-trading
+okx,listing,CARDS,2026-09-22T06:31Z,exchange,kucoin,0.1808,0.0,0.3,-1.2,-0.2,15.4,81.0,https://my.okx.com/en-eu/help/okx-will-launch-cards-usd-and-cards-eur-for-spot-trading
+bybit,listing,PONS,2026-09-22T08:00Z,exchange,okx,0.6159,1.1,4.0,3.7,9.1,-12.6,-56.7,https://announcements.bybit.com/en-US/article/bybit-to-list-pons-pons-on-spot--art9c05fc201aad/
+binance,listing,HYPE,2026-09-24T07:37Z,exchange's Telegram post,okx,93.098,1.2,2.0,-0.9,-0.7,-4.4,-17.8,https://www.binance.com/en/support/announcement/detail/d49de208bb6d4a26b02677d7c3d89b5d
+coinbase,delisting,BLAST,2026-10-06T20:35Z,exchange's status page,bybit,9.98e-05,-0.5,0.5,-3.4,-41.3,,,https://status.exchange.coinbase.com/incidents/zsvqf82946y1
+coinbase,listing,PONS,2026-10-07T15:55Z,exchange's status page,okx,0.3956,3.7,6.8,1.2,-9.3,-12.7,-51.5,https://status.exchange.coinbase.com/incidents/p8v55ksdwb29
+upbit,listing,PONS,2026-10-08T02:37Z,exchange,okx,0.3829,8.6,12.7,11.4,-8.2,-20.5,-47.0,https://upbit.com/service_center/notice?id=6644
+okx,listing,LIT,2026-10-08T03:00Z,exchange,bybit,3.579,-0.4,-0.1,-1.2,3.0,-15.3,-2.8,https://my.okx.com/en-eu/help/okx-will-launch-lit-usd-and-lit-eur-for-spot-trading
+coinbase,listing,DATA,2026-10-08T15:54Z,exchange's status page,okx,0.1942,-0.9,0.4,-0.6,-0.5,-2.2,-41.0,https://status.exchange.coinbase.com/incidents/p18d57k2wh96
+upbit,listing,KAIA,2026-10-09T08:06Z,exchange,binance,0.0378,16.4,41.5,40.5,54.2,15.3,-16.7,https://upbit.com/service_center/notice?id=6645
+upbit,listing,RSR,2026-10-12T04:54Z,exchange,binance,0.001669,67.3,79.7,44.2,27.0,13.7,-3.1,https://upbit.com/service_center/notice?id=6651
+upbit,listing,GTC,2026-10-12T10:00Z,exchange,binance,0.1653,103.2,137.7,71.8,46.8,71.2,-1.7,https://upbit.com/service_center/notice?id=6653
+binance,delisting,EPIC,2026-10-14T06:05Z,exchange's Telegram post,binance,0.4195,-3.4,9.5,-1.6,-27.7,-56.5,,https://www.binance.com/en/support/announcement/detail/290a660c0b2e4e888c582cd29ecf9ecc
+binance,delisting,QUICK,2026-10-14T06:05Z,exchange's Telegram post,binance,0.00986,-7.8,1.2,-14.2,-27.7,-36.9,,https://www.binance.com/en/support/announcement/detail/290a660c0b2e4e888c582cd29ecf9ecc
+upbit,listing,PUFFER,2026-10-15T04:40Z,exchange,bybit,0.02599,150.1,268.9,106.4,78.8,38.6,-14.9,https://upbit.com/service_center/notice?id=6659
+upbit,delisting,SOPH,2026-10-15T07:00Z,exchange,binance,0.00271,-6.6,0.4,-10.0,-10.3,-41.7,-41.0,https://upbit.com/service_center/notice?id=6662
+upbit,delisting,ZIL,2026-10-16T07:30Z,exchange,binance,0.003418,-23.1,0.8,-20.1,-27.9,-38.6,-61.0,https://upbit.com/service_center/notice?id=6669
+upbit,listing,CT,2026-10-19T07:40Z,exchange,okx,0.30087,31.4,47.4,37.4,3.9,-48.8,-61.5,https://upbit.com/service_center/notice?id=6675
+upbit,listing,MPLX,2026-10-20T09:00Z,exchange,bybit,0.0517,11.4,283.6,70.5,38.5,-9.2,20.2,https://upbit.com/service_center/notice?id=6680
+upbit,listing,BMT,2026-10-24T02:35Z,exchange,binance,0.02586,46.5,98.9,76.3,21.0,-10.9,-17.1,https://upbit.com/service_center/notice?id=6700
+upbit,listing,NIL,2026-10-27T07:30Z,exchange,binance,0.09515,28.8,46.8,5.9,-10.4,-31.2,-53.6,https://upbit.com/service_center/notice?id=6714
+okx,listing,CETUS,2026-10-28T10:00Z,exchange,binance,0.02183,0.2,0.2,-0.5,-3.9,-7.9,-27.4,https://my.okx.com/en-eu/help/okx-will-launch-cetus-usd-and-cetus-eur-for-spot-trading
+upbit,delisting,BLUR,2026-10-30T07:00Z,exchange,binance,0.00809,-7.7,-0.1,-3.7,4.1,-7.4,-30.4,https://upbit.com/service_center/notice?id=6721
+upbit,listing,CARDS,2026-11-05T06:03Z,exchange,okx,0.26,29.6,36.2,15.7,-6.1,-26.8,-49.5,https://upbit.com/service_center/notice?id=6739
+kraken,listing,KOR,2026-11-05T13:41Z,exchange,bybit,0.006449,-0.6,5.1,-4.3,-30.2,-95.1,,https://blog.kraken.com/product/asset-listings/kor-is-available-for-trading
+upbit,listing,HYPE,2026-11-10T04:50Z,exchange,binance,74.04,1.0,1.8,1.8,-2.4,-5.3,-14.6,https://upbit.com/service_center/notice?id=6758
+okx,listing,AERO,2026-11-11T09:30Z,exchange,binance,0.5402,0.1,1.6,1.3,-2.5,-18.8,-40.1,https://my.okx.com/en-eu/help/okx-will-launch-aero-usdc-and-aero-eur-for-spot-trading
+coinbase,delisting,APE,2026-11-12T17:10Z,exchange,binance,0.0925,-0.5,0.3,0.0,0.5,-14.7,-45.1,https://status.exchange.coinbase.com/incidents/yjyrj9c0950m
+coinbase,delisting,ATOM,2026-11-12T17:10Z,exchange,binance,1.415,-0.6,0.3,0.0,-1.7,-10.5,-28.8,https://status.exchange.coinbase.com/incidents/yjyrj9c0950m
+coinbase,delisting,ALGO,2026-11-12T17:10Z,exchange,binance,0.0867,-0.2,0.9,0.3,-1.0,-11.8,11.5,https://status.exchange.coinbase.com/incidents/yjyrj9c0950m
+coinbase,delisting,CRV,2026-11-12T17:10Z,exchange,binance,0.2355,-0.6,0.4,0.3,-2.1,-19.0,-45.8,https://status.exchange.coinbase.com/incidents/yjyrj9c0950m
+coinbase,delisting,ETC,2026-11-12T17:10Z,exchange,binance,6.58,-0.3,0.5,0.5,-1.1,-12.3,-29.8,https://status.exchange.coinbase.com/incidents/yjyrj9c0950m
+coinbase,delisting,ICP,2026-11-12T17:10Z,exchange,binance,2.551,-0.8,-0.0,-0.8,2.3,-14.2,-40.8,https://status.exchange.coinbase.com/incidents/yjyrj9c0950m
+coinbase,delisting,XLM,2026-11-12T17:10Z,exchange,binance,0.1448,-0.6,1.3,1.3,1.7,-8.1,-14.6,https://status.exchange.coinbase.com/incidents/yjyrj9c0950m
+coinbase,delisting,ADA,2026-11-12T17:10Z,exchange,binance,0.1707,-0.3,0.8,0.6,0.1,-11.2,-26.7,https://status.exchange.coinbase.com/incidents/yjyrj9c0950m
+coinbase,delisting,1INCH,2026-11-12T17:10Z,exchange,binance,0.0733,-0.1,0.7,0.4,-2.5,-12.1,-34.5,https://status.exchange.coinbase.com/incidents/yjyrj9c0950m
+coinbase,delisting,CHZ,2026-11-12T17:10Z,exchange,binance,0.01065,-0.7,0.0,-0.3,0.9,-9.6,-34.7,https://status.exchange.coinbase.com/incidents/yjyrj9c0950m
+coinbase,delisting,SNX,2026-11-12T17:10Z,exchange,binance,0.1582,-0.3,0.9,0.9,2.4,3.5,-26.5,https://status.exchange.coinbase.com/incidents/yjyrj9c0950m
+upbit,delisting,MANTRA,2026-11-13T07:00Z,exchange,binance,0.00279,-6.8,0.7,-4.3,-6.1,-24.7,-45.5,https://upbit.com/service_center/notice?id=6773
+bybit,listing,IDOL,2026-11-13T13:00Z,exchange,kucoin,0.02133,-2.2,1.5,-0.8,-2.8,2.6,29.3,https://t.me/Bybit_Announcements/10105
+kraken,listing,INFI,2026-11-17T17:18Z,exchange,kucoin,0.315,-10.1,1.8,-26.2,-60.1,-88.7,-94.3,https://blog.kraken.com/product/asset-listings/infi-is-available-for-trading
+coinbase,delisting,CFG,2026-11-18T17:08Z,exchange,binance,0.0758,-5.0,0.8,-4.0,-17.7,-38.5,-31.0,https://status.exchange.coinbase.com/incidents/ypcg02xbkqf4
+upbit,listing,STRK,2026-11-19T06:43Z,exchange,binance,0.03261,3.0,5.1,3.1,-3.5,-6.4,40.7,https://upbit.com/service_center/notice?id=6801
+upbit,listing,EIGEN,2026-11-19T06:43Z,exchange,binance,0.1302,0.3,11.2,0.5,-6.6,-15.7,-41.0,https://upbit.com/service_center/notice?id=6801
+upbit,listing,US,2026-11-19T06:43Z,exchange,kucoin,0.003619,5.6,15.3,11.2,-0.8,-7.5,-39.4,https://upbit.com/service_center/notice?id=6801
+upbit,listing,REQ,2026-11-19T06:43Z,exchange,binance,0.0419,8.6,14.8,1.4,2.4,1.7,-18.6,https://upbit.com/service_center/notice?id=6801
+upbit,listing,RPL,2026-11-24T02:39Z,exchange,binance,1.125,-1.4,20.7,7.3,4.2,14.2,-10.4,https://upbit.com/service_center/notice?id=6822
+upbit,listing,ACU,2026-11-24T02:39Z,exchange,kucoin,0.11016,1.1,17.3,1.6,-4.5,-5.8,-25.9,https://upbit.com/service_center/notice?id=6822
+upbit,listing,DBR,2026-11-24T02:39Z,exchange,bybit,0.01359,1.8,13.8,7.9,-2.6,3.9,7.1,https://upbit.com/service_center/notice?id=6822
+upbit,listing,ON,2026-11-24T02:39Z,exchange,kucoin,0.1142,34.2,44.7,29.9,-9.4,-15.5,-44.0,https://upbit.com/service_center/notice?id=6822
+kucoin,delisting,XMR,2026-11-26T09:33Z,exchange,kucoin,522.89,0.0,1.0,0.7,-12.9,,,https://www.kucoin.com/announcement/en-kucoin-will-delist-xmr-on-2026-11-30?lang=en_US
+upbit,listing,HAEDAL,2026-11-27T03:00Z,exchange,binance,0.01835,45.1,62.9,33.1,24.4,-15.8,,https://upbit.com/service_center/notice?id=6833
+upbit,listing,KGEN,2026-11-27T03:01Z,exchange,kucoin,0.08631,0.4,15.3,3.0,-0.7,-10.9,,https://upbit.com/service_center/notice?id=6834
+upbit,listing,FLR,2026-11-27T03:01Z,exchange,okx,0.005075,1.3,15.6,-0.1,-0.2,-12.3,,https://upbit.com/service_center/notice?id=6834
+coinbase,listing,STABLE,2026-11-27T20:35Z,exchange,bybit,0.02529,-0.8,-0.1,-0.6,-5.0,-10.8,,https://status.exchange.coinbase.com/incidents/50ylwq4l5765
+coinbase,listing,RITUAL,2026-11-27T20:37Z,exchange,kucoin,0.02638,-0.2,0.9,-1.0,-17.3,237.0,,https://status.exchange.coinbase.com/incidents/qtxjrxwkwvks
+coinbase,delisting,TNSR,2026-11-27T20:38Z,exchange,binance,0.0194,0.0,0.5,0.5,-7.7,-15.5,,https://status.exchange.coinbase.com/incidents/j9vq91m5zc3q
+coinbase,delisting,NEON,2026-11-27T20:38Z,exchange,kucoin,0.000653,-1.4,0.2,0.2,-1.4,-36.4,,https://status.exchange.coinbase.com/incidents/1q3nd3c1zsn2
+coinbase,delisting,PYR,2026-11-27T20:39Z,exchange,kucoin,0.082,0.0,0.0,0.0,0.7,-3.7,,https://status.exchange.coinbase.com/incidents/5ntrjxqwpxx2
+bithumb,listing,BLESS,2026-12-02T03:23Z,exchange,kucoin,0.01544,4.0,13.1,2.5,-7.3,2.8,,https://feed.bithumb.com/notice/1655992
+upbit,listing,RITUAL,2026-12-02T04:33Z,exchange,kucoin,0.01959,123.0,318.7,297.9,1320.4,135.9,,https://upbit.com/service_center/notice?id=6850
+upbit,listing,SXT,2026-12-02T04:33Z,exchange,binance,0.00905,-3.3,18.7,1.8,3.9,-26.9,,https://upbit.com/service_center/notice?id=6850
+upbit,listing,TRB,2026-12-02T04:33Z,exchange,binance,12.93,-0.2,7.9,1.4,1.9,-4.9,,https://upbit.com/service_center/notice?id=6850
+upbit,listing,SUSHI,2026-12-02T04:33Z,exchange,binance,0.1484,-1.4,22.2,1.4,1.6,-19.0,,https://upbit.com/service_center/notice?id=6850
+binance,listing,MON,2026-12-02T07:01Z,exchange,okx,0.008626,8.4,9.6,9.3,1.4,-15.1,,https://www.binance.com/en/support/announcement/detail/05eeda9d94484204b67d2fb8dd7ebd38
+bithumb,listing,RITUAL,2026-12-02T09:14Z,exchange,kucoin,0.40597,-9.9,-0.1,-24.1,-46.4,-88.5,,https://feed.bithumb.com/notice/1656009
+bithumb,listing,FIGHT,2026-12-03T03:00Z,exchange,bybit,0.024864,8.9,15.8,4.7,-19.2,12.5,,https://feed.bithumb.com/notice/1656026
+coinbase,delisting,AXIS,2026-12-03T17:08Z,exchange,kucoin,0.0705,-2.0,0.4,-1.8,-6.4,-9.5,,https://status.exchange.coinbase.com/incidents/kqbt0tt600z5
+upbit,listing,STABLE,2026-12-04T04:22Z,exchange,bybit,0.02157,23.8,61.8,55.4,-2.4,-26.8,,https://upbit.com/service_center/notice?id=6863
+bithumb,delisting,PYR,2026-12-04T07:00Z,exchange,kucoin,0.0791,0.0,0.0,0.0,-0.1,-28.8,,https://feed.bithumb.com/notice/1656038
+upbit,listing,SAPIEN,2026-12-07T07:30Z,exchange,binance,0.02807,23.5,48.8,24.4,3.7,83.3,,https://upbit.com/service_center/notice?id=6870
+bithumb,listing,FHE,2026-12-07T08:28Z,exchange,bybit,0.01956,17.8,22.7,6.7,19.2,-5.6,,https://feed.bithumb.com/notice/1656056
+binance,delisting,GLMR,2026-12-08T03:07Z,exchange,binance,0.004688,-1.9,-0.1,-6.0,-15.0,-43.5,,https://www.binance.com/en/support/announcement/detail/a9b5f94d2f3b4c8c9acf1ce01aae75de
+binance,delisting,GNS,2026-12-08T03:07Z,exchange,binance,0.253,-2.0,0.0,-6.7,-31.2,-38.3,,https://www.binance.com/en/support/announcement/detail/a9b5f94d2f3b4c8c9acf1ce01aae75de
+binance,delisting,HEI,2026-12-08T03:07Z,exchange,binance,0.0606,-4.3,4.0,-4.6,-2.6,-55.4,,https://www.binance.com/en/support/announcement/detail/a9b5f94d2f3b4c8c9acf1ce01aae75de
+binance,delisting,MOVR,2026-12-08T03:07Z,exchange,binance,0.651,-3.8,7.7,-7.8,-26.6,-68.0,,https://www.binance.com/en/support/announcement/detail/a9b5f94d2f3b4c8c9acf1ce01aae75de
+upbit,listing,VERONA,2026-12-09T07:55Z,exchange,bybit,0.08007,13.8,27.1,17.6,9.0,4.5,,https://upbit.com/service_center/notice?id=6877
+upbit,listing,JOE,2026-12-09T07:55Z,exchange,binance,0.016,5.6,32.5,8.7,6.2,43.1,,https://upbit.com/service_center/notice?id=6877
+upbit,listing,IOTX,2026-12-09T11:40Z,exchange,binance,0.001897,154.3,216.3,172.1,123.2,58.3,,https://upbit.com/service_center/notice?id=6879
+bybit,listing,STRN,2026-12-09T13:30Z,exchange,okx,0.17673,-3.7,-1.0,-12.5,-38.2,-66.7,,https://t.me/Bybit_Announcements/10268
+kraken,listing,VERONA,2026-12-11T00:00Z,exchange,bybit,0.08856,-0.8,0.4,0.4,-3.0,-5.5,,https://blog.kraken.com/product/asset-listings/verona-is-available-for-trading
+bithumb,delisting,WAVES,2026-12-11T07:00Z,exchange,bybit,0.1256,-9.6,5.7,-11.1,-18.6,-31.3,,https://feed.bithumb.com/notice/1656127
+bithumb,delisting,MAPO,2026-12-11T07:00Z,exchange,kucoin,0.0005561,-0.4,0.1,-17.7,-27.9,-43.3,,https://feed.bithumb.com/notice/1656127
+upbit,delisting,WAVES,2026-12-11T07:00Z,exchange,bybit,0.1256,-9.6,5.7,-11.1,-18.6,-31.3,,https://upbit.com/service_center/notice?id=6887
+bybit,listing,PREDICT,2026-12-11T11:30Z,exchange,binance,0.7809,7.5,22.9,20.4,0.4,-5.0,,https://t.me/Bybit_Announcements/10280
+coinbase,delisting,MOG,2026-12-11T17:07Z,exchange,bybit,6.568e-08,0.2,0.8,-1.0,-32.0,-10.1,,https://status.exchange.coinbase.com/incidents/51q931yxhbp2
+kucoin,delisting,ACE,2026-12-12T05:53Z,exchange,binance,0.0738,0.1,0.3,-0.4,-0.7,-7.7,,https://www.kucoin.com/announcement/en-kucoin-announcement-on-the-resolution-plan-and-delisting-of-fusionist-ace?lang=en_US
+bithumb,listing,MEME,2026-12-15T01:51Z,exchange,binance,0.000318,36.2,43.1,25.8,10.1,5.3,,https://feed.bithumb.com/notice/1656182
+bithumb,listing,QNT,2026-12-15T01:51Z,exchange,binance,109.93,3.4,4.2,3.6,3.6,6.2,,https://feed.bithumb.com/notice/1656182
+upbit,listing,BNB,2026-12-15T02:23Z,exchange,binance,433.68,0.4,0.6,0.2,-0.4,2.1,,https://upbit.com/service_center/notice?id=6895
+upbit,listing,BANK,2026-12-15T02:23Z,exchange,binance,0.0098,14.3,22.4,15.3,22.4,23.5,,https://upbit.com/service_center/notice?id=6895
+upbit,listing,ZEST,2026-12-15T02:23Z,exchange,kucoin,0.10294,8.1,24.4,9.9,3.6,-12.7,,https://upbit.com/service_center/notice?id=6895
+binance,delisting,PNUT,2026-12-15T20:23Z,exchange,binance,0.0141,-2.1,0.7,0.0,,,,https://www.binance.com/en/support/announcement/22be6a6edc4a482987fb477e2d33b6da
+upbit,listing,NOT,2026-12-17T02:30Z,exchange,binance,0.000225,117.8,135.6,113.8,34.2,29.3,,https://upbit.com/service_center/notice?id=6908
+upbit,listing,AEON,2026-12-17T02:30Z,exchange,okx,0.0128,4.6,29.0,27.6,16.3,6.8,,https://upbit.com/service_center/notice?id=6908
+upbit,listing,COOKIE,2026-12-17T02:30Z,exchange,binance,0.00545,12.8,28.4,15.8,11.2,13.2,,https://upbit.com/service_center/notice?id=6908
+bithumb,listing,GEN,2026-12-17T03:15Z,exchange,kucoin,0.0287,14.6,21.0,12.1,-5.5,-1.3,,https://feed.bithumb.com/notice/1656260
+bithumb,delisting,CVC,2026-12-18T07:00Z,exchange,binance,0.01111,-14.7,0.0,-11.6,-4.1,-10.2,,https://feed.bithumb.com/notice/1656271
+upbit,delisting,CVC,2026-12-18T07:00Z,exchange,binance,0.01111,-14.7,0.0,-11.6,-4.1,-10.2,,https://upbit.com/service_center/notice?id=6914
+bybit,delisting,PNUT,2026-12-18T11:00Z,exchange,okx,0.00904,1.7,1.7,-0.6,-4.2,56.0,,https://announcements.bybit.com/en-US/article/notice-of-pnut-delisting--artd7568f75fb51/
+coinbase,delisting,IMX,2026-12-21T18:08Z,exchange,binance,0.0692,0.1,1.2,0.6,-10.1,,,https://status.exchange.coinbase.com/incidents/p1r95d9y08q2
+upbit,listing,DIA,2026-12-23T06:50Z,exchange,binance,0.1017,122.0,265.8,181.9,107.1,,,https://upbit.com/service_center/notice?id=6930
+upbit,listing,GEN,2026-12-23T06:50Z,exchange,kucoin,0.03175,1.5,18.9,-1.5,-11.9,,,https://upbit.com/service_center/notice?id=6930
+upbit,listing,DNA,2026-12-23T06:50Z,exchange,kucoin,0.13378,9.4,22.0,4.9,3.7,,,https://upbit.com/service_center/notice?id=6930
+bithumb,listing,DGAI,2026-12-23T07:56Z,exchange,kucoin,0.73019,1.6,11.2,5.3,-1.8,,,https://feed.bithumb.com/notice/1656385
+coinbase,delisting,PNUT,2026-12-23T19:18Z,exchange,okx,0.01087,-2.9,-0.1,-9.4,-22.5,,,https://status.exchange.coinbase.com/incidents/wmj3fhnqrt9z
+coinbase,delisting,DOLO,2026-12-23T19:18Z,exchange,binance,0.01507,-1.6,-0.1,-0.9,-0.3,,,https://status.exchange.coinbase.com/incidents/wmj3fhnqrt9z
+coinbase,delisting,BLUR,2026-12-23T19:18Z,exchange,binance,0.00292,-1.7,-0.3,-1.4,0.7,,,https://status.exchange.coinbase.com/incidents/wmj3fhnqrt9z
+bithumb,listing,NOT,2026-12-24T01:37Z,exchange,binance,0.000276,6.9,14.9,4.7,2.9,,,https://feed.bithumb.com/notice/1656391
+bithumb,delisting,INIT,2026-12-24T07:00Z,exchange,binance,0.27611,-0.4,0.3,-3.3,-3.3,,,https://feed.bithumb.com/notice/1656396
+upbit,delisting,INIT,2026-12-24T07:00Z,exchange,binance,0.27611,-0.4,0.3,-3.3,-3.3,,,https://upbit.com/service_center/notice?id=6936
