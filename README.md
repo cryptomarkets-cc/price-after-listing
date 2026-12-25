@@ -6,6 +6,8 @@
 - **Binance listing:** +18.4%, +11.7% and −1.1% (41 coins, since 2023)
 - **Binance delisting:** −17.6% after an hour, −27.5% after a day, −41.5% after 7 days (133 coins, since 2023)
 
+- **Counted from 5 minutes after the notice**, when a reader has it: −5.6% after a day at Upbit, −3.4% at Binance, −17.3% after a Binance delisting
+
 All numbers are medians: half of the coins did better, half worse. In nine languages: [cryptomarkets.cc/price-after-listing](https://cryptomarkets.cc/price-after-listing)
 
 ![Median price after an exchange notice](chart.svg)
@@ -30,6 +32,24 @@ All numbers are medians: half of the coins did better, half worse. In nine langu
 | Coinbase | 88 | −0.2% | −1.1% | −8.6% | −17.5% | 27% | 2023-05-22 to 2026-12-23 |
 | Bybit | 271 | −0.8% | −6.6% | −17.1% | −15.6% | 27% | 2023-01-25 to 2026-12-18 |
 | KuCoin | 11 | −0.1% | −3.4% | −13.2% |  | 0% | 2023-11-03 to 2026-12-12 |
+
+## Counted from 5 minutes after the notice
+
+The numbers above start 10 minutes before the notice, when nobody has read it. From 5 minutes after it, the listing jump is mostly over:
+
+| Exchange, notice | 1 hour | 24 hours | Higher after 24 hours | 7 days |
+|---|---|---|---|---|
+| Upbit, listing | +1.6% | −5.6% | 25% | −13.4% |
+| Binance, listing | +0.8% | −3.4% | 39% | −14.4% |
+| Bithumb, listing | −2.2% | −10.9% | 22% | −13.9% |
+| Coinbase, listing | −0.6% | −0.9% | 46% | −10.1% |
+| Bybit, listing | +0.0% | +0.6% | 51% | −2.3% |
+| OKX, listing | −0.1% | +0.2% | 52% | −1.2% |
+| Binance, delisting | −6.1% | −17.3% | 19% | −31.8% |
+| Upbit, delisting | +2.7% | −2.9% | 43% |  |
+| Coinbase, delisting | +0.0% | −0.9% | 34% | −8.2% |
+| Bybit, delisting | −0.3% | −4.9% | 20% | −13.4% |
+| KuCoin, delisting | −0.4% | −3.5% | 18% | −13.8% |
 
 ## The data
 
